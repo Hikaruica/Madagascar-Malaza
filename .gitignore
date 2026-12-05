@@ -1,0 +1,18 @@
+# Images et rasters lourds : ne pas envoyer sur GitHub
+*.tif
+*.tiff
+*.jp2
+*.SAFE/
+*.zip
+*.rst
+*.rdc
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+# QGIS
+*.qgs~
+*.qgz~
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini

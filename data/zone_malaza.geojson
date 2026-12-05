@@ -1,0 +1,51 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "nom": "Zone d'étude Malaza (provisoire, ~3 x 3 km)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       47.3378,
+       -18.7815
+      ],
+      [
+       47.3662,
+       -18.7815
+      ],
+      [
+       47.3662,
+       -18.7545
+      ],
+      [
+       47.3378,
+       -18.7545
+      ],
+      [
+       47.3378,
+       -18.7815
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "nom": "Malaza (position approximative, à vérifier)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.352,
+     -18.768
+    ]
+   }
+  }
+ ]
+}
