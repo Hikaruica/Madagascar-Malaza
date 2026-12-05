@@ -9,6 +9,8 @@ Les **sites à fossés** des Hautes Terres de Madagascar sont d'anciens villages
 Ce dossier étudie un seul site : **Malaza**, éperon barré près de Mahitsy, au nord-ouest d'Antananarivo
 (environ 18,768° S – 47,352° E, coordonnées à vérifier sur image), occupé du XIIIe-XIVe au XIXe siècle.
 
+**Approche :** géoarchéologie, avec un angle environnemental (l'eau).
+
 **Question :** la position de Malaza s'explique-t-elle par le contrôle de l'eau et des rizières ?
 Elle reprend l'hypothèse 1 du modèle d'organisation spatiale de Sébastien Gadal (programme MADINTER),
 complétée par l'hypothèse 3 sur la disparition des forêts.
@@ -43,9 +45,11 @@ chaque notebook indique comment les télécharger.
 
 | Partie | Responsable |
 | --- | --- |
-| P1 Remote sensing | _à compléter_ |
-| P2 Geodata processing | _à compléter_ |
-| P3 Geographic knowledge | _à compléter_ |
+| P1 Remote sensing | Leila |
+| P2 Geodata processing | Martin |
+| P3 Geographic knowledge | Martin |
+
+Brief complet pour le binôme (et pour son Claude) : [`BINOME.md`](BINOME.md).
 
 ## Sources principales
 

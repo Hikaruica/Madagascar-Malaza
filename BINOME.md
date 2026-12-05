@@ -1,0 +1,116 @@
+# Brief binôme – P2 et P3 (Martin)
+
+> **Mode d'emploi :** copie tout ce fichier dans une nouvelle conversation Claude (claude.ai ou Claude Code ouvert dans le dossier du dépôt), puis écris : « Aide-moi à faire ma partie, en commençant par l'étape 1. »
+
+---
+
+## 1. Le projet en bref
+
+- **Dossier en binôme**, Master 1 Géomatique (GMS), Aix-Marseille Université. **Rendu le 4 janvier 2027.**
+- Le dossier a **3 parties, une par cours, notées séparément** : Remote sensing (P1), Geodata processing (P2), Geographic knowledge (P3).
+- **Répartition :** Leila fait **P1**, Martin fait **P2 et P3**.
+- **Approche choisie : géoarchéologie, avec un angle environnemental (l'eau).**
+- **Site étudié : uniquement Malaza**, un site à fossés (ancien village fortifié en éperon barré) près de Mahitsy, à environ 30 km au nord-ouest d'Antananarivo. Position approximative : 18,768° S – 47,352° E (à vérifier sur image). Occupé du XIIIe-XIVe au XIXe siècle, avec trois coffres funéraires.
+
+**La question commune aux 3 parties :**
+> *Le site à fossés de Malaza est-il placé pour contrôler l'eau et les rizières ?*
+
+Elle teste l'**hypothèse 1** du modèle de Sébastien Gadal (programme CNRS MADINTER) : les sources d'eau expliquent l'emplacement des sites « seigneuriaux » en hauteur. L'**hypothèse 3** (la disparition des forêts) sert de piste de discussion.
+
+### Le modèle de Gadal (à connaître pour P2 et P3)
+Gadal découpe l'espace autour d'un site en 4 unités :
+- **S1** : le replat en hauteur, avec l'habitat, les tombes, les sources et une vue à 360° ;
+- **S2** : la zone des populations « dominées » ;
+- **S3** : les cultures sèches (manioc, riz pluvial) ;
+- **S4** : les rizières irriguées en fond de vallée.
+
+Il distingue deux types de sites : **type 1**, les sites familiaux de plaine, et **type 2**, les sites « seigneuriaux » en hauteur, qui contrôlent une à trois vallées rizicoles.
+
+## 2. Comment les parties s'enchaînent
+
+**P1 fournit les données → P2 les mesure → P3 les organise en connaissances.**
+
+**Ce que Leila (P1) va fournir, vers le 11 décembre**, dans `01_remote_sensing/` ou sur Google Drive (les rasters ne vont pas sur GitHub) :
+- les composites Sentinel-2 en saison sèche et en saison humide, avec le NDVI et le MNDWI ;
+- les masques **eau** et **rizières** ;
+- la carte d'occupation du sol en 5 classes : eau, rizière, culture sèche, bois, bâti/sol nu ;
+- le **contour du site** de Malaza, digitalisé ;
+- le MNT Copernicus 30 m et la pente.
+
+**En attendant ces données, Martin peut déjà :**
+- commencer **P3**, qui ne dépend presque pas de P1 ;
+- préparer le notebook **P2** avec ce qui ne dépend pas de P1 : cours d'eau OpenStreetMap, MNT, points aléatoires.
+
+## 3. P2 – Geodata processing (Martin)
+
+**Question :** Malaza est-il placé au hasard par rapport à l'eau, aux rizières et au relief ?
+**Rendu :** un notebook Python commenté dans `02_geodata_processing/`, des graphiques et une carte.
+
+1. **Préparer les couches** dans un notebook : la zone d'étude (`data/zone_malaza.geojson`), les cours d'eau OpenStreetMap (avec `osmnx` ou un export Overpass), le MNT, puis les données de P1 quand elles arrivent. Tout reprojeter en **UTM 38S (EPSG:32738)**.
+2. **Mesurer pour Malaza :**
+   - la distance au cours d'eau le plus proche et aux rizières ;
+   - l'altitude, la pente et la position (sommet, versant ou fond de vallée) ;
+   - la surface de rizières **visible depuis le site** (analyse de visibilité, ou *viewshed*, sur le MNT).
+3. **Comparer avec le hasard :** tirer environ 500 points aléatoires dans la zone, mesurer les mêmes variables, puis situer Malaza dans la distribution (histogrammes, percentiles). *Exemple : « Malaza est plus haut que 95 % des points ».*
+4. **Unités S1 à S4 :** découper la zone avec l'altitude, la pente et la classification de P1, puis calculer la surface de chaque unité.
+5. **Option :** ajouter d'autres sites à fossés du secteur de Mahitsy, repérés par Gadal et Accima, pour ne pas tester un seul site.
+
+**Calendrier conseillé :** préparation du 7 au 11 décembre, puis mesures et test du 12 au 16 décembre.
+
+## 4. P3 – Geographic knowledge (Martin)
+
+**Question :** comment décrire Malaza et son paysage de façon formelle, pour qu'une machine puisse l'interroger ?
+**Rendu :** dans `03_geographic_knowledge/`, le schéma de l'ontologie, un fichier `.ttl` ou `.owl`, le graphe rempli, et 3 requêtes SPARQL avec leurs résultats.
+
+1. **Classes :**
+   - SiteÀFossés, avec deux sous-classes : SiteFamilial et SiteSeigneurial ;
+   - les éléments du site et du paysage : Fossé, Enceinte, Tombe, Coffre, Source, CoursDEau, Rizière, CultureSèche, Bois, Replat ;
+   - les unités S1, S2, S3, S4.
+2. **Relations :**
+   - spatiales : *estSituéSur*, *domine*, *estAdjacentÀ*, *estProcheDe* ;
+   - fonctionnelles : *alimente* (source → rizière), *contrôle* (site → rizière) ;
+   - partie-tout : *faitPartieDe*.
+3. **Attributs :** période d'occupation, forme, diamètre, usage actuel (abandonné, cultivé, habité), et les résultats chiffrés de P2 (distance à l'eau, altitude…).
+4. **Les 3 points de vue de Gadal :** sémantique (la définition), biophysique (la signature spectrale, vue en P1), morphologique (la forme et les limites).
+5. **Remplir et interroger :** créer Malaza et ses éléments comme individus, avec Protégé ou Python `rdflib`. Ensuite, écrire 3 requêtes SPARQL, par exemple :
+   - quels sites seigneuriaux dominent une vallée rizicole ?
+   - quelles rizières sont alimentées par une source située en S1 ?
+   - quels sites ont des tombes à sépultures secondaires ?
+
+**Calendrier conseillé :** classes et relations du 7 au 11 décembre ; graphe rempli et requêtes du 12 au 18 décembre, une fois les chiffres de P2 connus.
+
+## 5. Règles communes
+
+- **Projection :** UTM 38S (EPSG:32738) ; données d'entrée en WGS84.
+- **Saisons :** sèche = juillet-septembre ; humide = janvier-mars.
+- **Python :** geopandas, rasterio, matplotlib (+ osmnx, rdflib pour P3).
+- **Le mémoire de Sanley Accima** (Master 2) est un modèle de méthode : **le citer, ne rien recopier.**
+- **Bibliographie en APA 7.**
+- Chaque partie doit **se lire seule** : rappeler le sujet et Malaza en quelques lignes au début.
+- **Pas de gros fichiers sur GitHub** (images, rasters) : seulement du code, de petits vecteurs et des figures PNG.
+
+## 6. Travailler à deux sur GitHub
+
+```
+git clone https://github.com/Hikaruica/Madagascar-Malaza.git
+```
+- **Avant de travailler :** `git pull` pour récupérer le travail de l'autre.
+- **Après chaque étape qui marche :** `git add .`, puis `git commit -m "message clair"`, puis `git push`.
+- Chacun travaille dans **ses** dossiers (Leila : `01_remote_sensing/` ; Martin : `02_…` et `03_…`), ce qui évite les conflits.
+- Le fichier `CLAUDE.md` du dépôt donne le contexte à Claude Code automatiquement.
+
+## 7. Documents sources
+
+Ils ne sont pas sur GitHub (droits d'auteur). Leila les partage à part :
+- Gadal, S. – « Analyse spatiale » (modèle S1-S4, types 1-2, 4 hypothèses, ontologies géographiques) ;
+- Accima, S. – mémoire de Master 2 (ACP, MNF, NDWI, Random Forest SPOT-6, Pléiades, distances aux cours d'eau) ;
+- notes de terrain de juin 2025 (« MAHITSY NW 2025 », « MAFMAD 202507 ») et photos du secteur de Mahitsy ;
+- « Peuplement de Madagascar » (contexte historique).
+
+## 8. Consignes pour Claude (si ce fichier t'est donné)
+
+- Explique simplement, en français, et commente chaque cellule de code.
+- Avance **étape par étape** : propose un plan, attends la validation, puis code.
+- Ne pas inventer de sources ni de données : si un chiffre manque, le dire.
+- Pour P2, vérifie toujours les projections (EPSG:32738) avant de mesurer une distance.
+- Pour P3, préfère un fichier Turtle lisible et des requêtes SPARQL testées avec `rdflib`.
