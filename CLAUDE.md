@@ -10,7 +10,7 @@
 - Projection de travail : **UTM 38S (EPSG:32738)** ; données d'entrée en WGS84 (EPSG:4326).
 - Zone d'étude : `data/zone_malaza.geojson` (provisoire tant que le contour n'est pas vérifié).
 - Saisons Sentinel-2 : sèche = juillet-septembre ; humide = janvier-mars.
-- Python : environnement conda `geo` (geopandas, rasterio, matplotlib) ; Earth Engine via `earthengine-api` + `geemap`.
+- Python : environnement conda `gms` (geopandas, rasterio, matplotlib) ; Earth Engine via `earthengine-api` + `geemap`.
 - Pas d'images lourdes dans le dépôt : uniquement code, petites données vectorielles, figures PNG.
 - Le mémoire d'Accima est **cité** comme modèle de méthode, jamais recopié.
 - Bibliographie en APA 7.
