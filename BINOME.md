@@ -10,7 +10,7 @@
 - Le dossier a **3 parties, une par cours, notées séparément** : Remote sensing (P1), Geodata processing (P2), Geographic knowledge (P3).
 - **Répartition :** Leila fait **P1**, Martin fait **P2 et P3**.
 - **Approche choisie : géoarchéologie, avec un angle environnemental (l'eau).**
-- **Site étudié : uniquement Malaza**, un site à fossés (ancien village fortifié en éperon barré) près de Mahitsy, à environ 30 km au nord-ouest d'Antananarivo. Position approximative : 18,768° S – 47,352° E (à vérifier sur image). Occupé du XIIIe-XIVe au XIXe siècle, avec trois coffres funéraires.
+- **Site étudié : uniquement Malaza**, un site à fossés (ancien village fortifié en éperon barré) près de Mahitsy, à environ 30 km au nord-ouest d'Antananarivo. Centre de l'enceinte : 18,7681° S – 47,3523° E (repéré sur Sentinel-2, ±15 m ; à confirmer sur Pléiades). Occupé du XIIIe-XIVe au XIXe siècle, avec trois coffres funéraires.
 
 **La question commune aux 3 parties :**
 > *Le site à fossés de Malaza est-il placé pour contrôler l'eau et les rizières ?*

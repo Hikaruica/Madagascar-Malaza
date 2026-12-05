@@ -37,13 +37,13 @@
   {
    "type": "Feature",
    "properties": {
-    "nom": "Malaza (position approximative, à vérifier)"
+    "nom": "Malaza (centre de l'enceinte, repéré sur Sentinel-2 sèche 2025, précision ±15 m)"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     47.352,
-     -18.768
+     47.3523,
+     -18.7681
     ]
    }
   }

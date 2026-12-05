@@ -7,7 +7,7 @@ Rendu : 4 janvier 2027.
 
 Les **sites à fossés** des Hautes Terres de Madagascar sont d'anciens villages fortifiés entourés de fossés.
 Ce dossier étudie un seul site : **Malaza**, éperon barré près de Mahitsy, au nord-ouest d'Antananarivo
-(environ 18,768° S – 47,352° E, coordonnées à vérifier sur image), occupé du XIIIe-XIVe au XIXe siècle.
+(centre de l'enceinte : 18,7681° S – 47,3523° E, repéré sur Sentinel-2 à ±15 m), occupé du XIIIe-XIVe au XIXe siècle.
 
 **Approche :** géoarchéologie, avec un angle environnemental (l'eau).
 
