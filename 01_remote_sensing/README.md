@@ -2,6 +2,14 @@
 
 **Question :** que voit-on de Malaza et de son paysage depuis l'espace (eau, rizières, bois, enceinte) ?
 
+## Avant de lancer les notebooks
+- Environnement : `conda env create -f environment.yml` (à la racine du dépôt), puis `conda activate gms`.
+- Projet Earth Engine : les notebooks utilisent le projet Google Cloud indiqué dans la variable d'environnement `EE_PROJECT`, et `madagascar-516817` (projet de Lou) si elle n'existe pas. **Martin** met son propre projet une seule fois, dans un terminal :
+  ```
+  conda env config vars set EE_PROJECT=nom-de-ton-projet -n gms
+  ```
+  puis il relance l'environnement (`conda deactivate`, `conda activate gms`) et Jupyter. Pour vérifier : `python -c "import os; print(os.environ.get('EE_PROJECT'))"`.
+
 ## Étapes
 1. `01_composites_sentinel2.ipynb` : zone d'étude, composites Sentinel-2 saison sèche et saison humide, NDVI et MNDWI, MNT Copernicus GLO-30 (2024).
 2. Masques eau et rizières (section 8 : seuils MNDWI, comparaison des saisons, chronologie de l'eau, crue du 25 mars 2025).

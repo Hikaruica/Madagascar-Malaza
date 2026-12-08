@@ -1,0 +1,15 @@
+﻿name: gms
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - rasterio
+  - geopandas
+  - scikit-learn
+  - matplotlib
+  - jupyter
+  - scipy
+  - pip
+  - pip:
+      - earthengine-api
+      - geemap

@@ -86,7 +86,7 @@ Pour la v3 et le nouveau modèle rizières : intervalle de confiance de la préc
 TerrSet est installé sur ce PC. Avant de te lancer :
 
 1. Vérifie que TerrSet peut être piloté depuis Python : `pip install pywin32` dans `gms`, puis teste `win32com.client.Dispatch("IDRISI32.IdrisiAPIServer")`. Si ça ne marche pas, cherche dans le dossier d'installation de TerrSet et son aide la méthode officielle pour lancer des modules en ligne de commande (fichiers macro `.iml` ou API). **Ne modifie aucun fichier système de TerrSet.** Si tu ne trouves pas, prépare les fichiers d'entrée et la liste des clics pour Lou.
-2. Crée un projet TerrSet dans `D:\Dossier Mada\terrset\` (dossier **hors Git** : ajoute-le au `.gitignore`).
+2. Crée un projet TerrSet dans `C:\Users\molll\Madagascar-Malaza\terrset\` (dossier **hors Git** : ajoute-le au `.gitignore`).
 3. **Comparaison de classifieurs :** importe les bandes des deux saisons (GeoTIFF → `.rst`), rastérise `entrainement_p1` et `validation_p1`, puis lance **MAKESIG**, **MAXLIKE** et l'équivalent de Random Forest disponible dans TerrSet (Decision Forest), avec **ERRMAT** sur les mêmes points de validation. Compare-les à la v3 d'Earth Engine dans un tableau.
 4. **Incertitude :** MAXLIKE en sortie souple ou BAYCLASS, puis **CLU**. Carte des pixels incertains.
 5. **Earth Trends Modeler :** exporte la série NDVI mensuelle 2017-2025 (108 images, zone de 3 × 3 km) et prépare le fichier de série temporelle TerrSet. Si l'analyse harmonique et la tendance (Theil-Sen, Mann-Kendall) ne peuvent pas être lancées depuis le code, écris pas à pas les clics que Lou fera dans l'interface.
