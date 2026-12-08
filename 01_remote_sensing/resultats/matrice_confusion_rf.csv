@@ -1,0 +1,6 @@
+﻿,classé : bati_sol_nu,classé : bois,classé : culture_seche,classé : riziere,précision producteur (%)
+réel : bati_sol_nu,20.0,1.0,1.0,2.0,83.3
+réel : bois,1.0,24.0,0.0,0.0,96.0
+réel : culture_seche,0.0,0.0,6.0,1.0,85.7
+réel : riziere,0.0,0.0,1.0,12.0,92.3
+précision utilisateur (%),95.2,96.0,75.0,80.0,

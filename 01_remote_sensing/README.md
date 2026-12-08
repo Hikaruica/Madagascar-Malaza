@@ -3,11 +3,12 @@
 **Question :** que voit-on de Malaza et de son paysage depuis l'espace (eau, rizières, bois, enceinte) ?
 
 ## Étapes
-1. `01_composites_sentinel2.ipynb` : zone d'étude, composites Sentinel-2 saison sèche et saison humide, NDVI et MNDWI, MNT Copernicus.
-2. Masques eau et rizières (seuils sur MNDWI / NDVI, comparaison des deux saisons).
-3. Classification (Random Forest) en 5 classes : eau, rizière, culture sèche, bois, bâti/sol nu.
-4. Contour du site (enceinte et fossé) digitalisé sur Pléiades ou fond satellite.
-5. Validation : matrice de confusion avec des points de contrôle (photos de terrain de Mahitsy, juin 2025).
+1. `01_composites_sentinel2.ipynb` : zone d'étude, composites Sentinel-2 saison sèche et saison humide, NDVI et MNDWI, MNT Copernicus GLO-30 (2024).
+2. Masques eau et rizières (section 8 : seuils MNDWI, comparaison des saisons, chronologie de l'eau, crue du 25 mars 2025).
+3. `02_echantillons_dynamic_world.ipynb` : points d'entraînement (70 %) et de validation (30 %) tirés dans les pixels sûrs de Dynamic World (saison sèche 2025), à 100 m les uns des autres → `data/entrainement_p1.gpkg`, `data/validation_p1.gpkg`, planche de vérification sur Esri World Imagery.
+4. Classification Random Forest en 4 classes (rizière, culture sèche, bois, bâti/sol nu ; l'eau a trop peu de pixels sûrs), validation (matrice de confusion, précision globale, Kappa), surfaces : section 10 de `01_composites_sentinel2.ipynb`, tableaux dans `resultats/`.
+5. Contour du site (enceinte et fossé) digitalisé sur Pléiades ou fond satellite.
+6. Validation indépendante : vérification à l'œil des 20 points de la planche, puis points de contrôle tirés des photos de terrain de Mahitsy (juin 2025).
 
 ## Rendu
 Cartes NDVI/eau aux deux saisons, carte d'occupation du sol, contour du site, matrice de confusion, comparaison Sentinel-2 / Pléiades.
