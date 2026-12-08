@@ -16,6 +16,20 @@
 - Expliquer chaque cellule simplement (Lou débute).
 - **Code court et simple : utilise le skill `ponytail`** pour chaque nouveau notebook (le plus petit code qui résout entièrement la tâche, pas de sur-ingénierie, réutiliser ce qui existe déjà). **Avant chaque commit, passe `ponytail-review`** sur le notebook modifié et corrige ce qu'il signale. On réduit le **code**, jamais les **explications** destinées à Lou.
 
+## Règles de décision (pour décider seul, sans demander à Lou)
+
+Ces règles viennent de l'analyse d'expert. Applique-les directement et **signale simplement dans ton résumé** la décision prise et pourquoi. Ne pose une question à Lou que si aucune règle ne couvre le cas.
+
+1. **Validation indépendante, toujours.** Les points vérifiés à l'œil (les 105 de `verification_rizieres.csv`, les planches à 20 points) servent **uniquement** à la validation finale. Jamais à l'apprentissage, jamais pour régler un seuil ou un paramètre. Exclure aussi une zone de 50 m autour d'eux lors du tirage des points d'entraînement.
+2. **Choisir un seuil ou un paramètre** (seuil de probabilité, nombre d'arbres, seuil d'indice) : par validation croisée sur des **blocs spatiaux** (500 m) des données d'entraînement, en maximisant le F1 de la classe étudiée. Puis l'appliquer **une seule fois** à la validation. Jamais un seuil « vu » sur les points de validation.
+3. **Préférer une règle publiée** à un seuil inventé : la règle d'inondation de Xiao (LSWI + 0,05 ≥ EVI ou NDVI au repiquage) et la chute de VH sur Sentinel-1 pour les rizières. Chercher dans la littérature la fenêtre de repiquage et les seuils pour les Hautes Terres de Madagascar ; citer la source dans le notebook ; si rien n'est trouvé, le dire et justifier le choix.
+4. **Variables autorisées :** bandes, indices, variables temporelles et radar, et les variables issues d'une règle publiée (par exemple le nombre d'observations inondées de Xiao). **Interdites : altitude, pente et toute variable dérivée du relief** (la P2 deviendrait circulaire).
+5. **Toujours donner l'incertitude :** intervalles de confiance à 95 % (Wilson) pour la précision, le rappel et le F1 ; préciser sur combien de points.
+6. **Comparer à la version précédente** (v3 : 126 ha de rizière) dans un tableau, sans écraser les anciens fichiers.
+7. **Vérification visuelle des planches : fais toi-même la première lecture.** Ouvre la planche PNG, regarde chaque vignette et propose un verdict (1 juste, 0 faux, « ? » incertain) avec une raison courte. Repères : *rizière* = mosaïque de parcelles plates et rectangulaires avec diguettes, en fond de vallée ou en terrasses ; *tanety* = colline en herbe ou buissons, champs rouges sur pente ; *bois* = taches vert foncé granuleuses avec ombres ; *bâti* = toits, cours, routes. Écris tes verdicts dans une colonne `verdict_claude`, puis montre à Lou **seulement les 0 et les « ? »** pour qu'elle confirme ou corrige dans la colonne `correct`. Les « ? » ne servent ni à l'apprentissage ni à la validation.
+8. **Traçabilité :** tout résultat point par point est enregistré en CSV, et en GeoPackage s'il est spatial (à ouvrir dans QGIS). Rien ne doit exister seulement dans un notebook.
+9. **Commit et push à la fin de chaque étape** (après `ponytail-review` si le skill est installé), avec un message clair.
+
 ---
 
 ## Étape 0 – Préparation (15 min)
