@@ -24,6 +24,8 @@
 | Vérifier que les références existent et soutiennent la phrase | `research-desk:citation-check` |
 | Fiche de lecture d'un article (Gadal, Accima, Mille…) | `research-desk:research-litnote` |
 | Relecture critique d'une partie avant rendu | `research-desk:paper-critique` |
+| Écrire du code court, sans sur-ingénierie | `ponytail` |
+| Relire un notebook avant commit | `ponytail-review` |
 | Dernière relecture du style des textes rédigés | `humanizer` |
 
 Rappeler l'outil utile au bon moment, sans l'imposer.

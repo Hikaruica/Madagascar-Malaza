@@ -14,6 +14,7 @@
 - Chaque notebook se termine par une section « À noter pour la rédaction » avec les chiffres obtenus.
 - Figures en PNG dans `01_remote_sensing/figures/`, tableaux en CSV dans `01_remote_sensing/resultats/`.
 - Expliquer chaque cellule simplement (Lou débute).
+- **Code court et simple : utilise le skill `ponytail`** pour chaque nouveau notebook (le plus petit code qui résout entièrement la tâche, pas de sur-ingénierie, réutiliser ce qui existe déjà). **Avant chaque commit, passe `ponytail-review`** sur le notebook modifié et corrige ce qu'il signale. On réduit le **code**, jamais les **explications** destinées à Lou.
 
 ---
 
@@ -91,9 +92,37 @@ TerrSet est installé sur ce PC. Avant de te lancer :
 5. **Earth Trends Modeler :** exporte la série NDVI mensuelle 2017-2025 (108 images, zone de 3 × 3 km) et prépare le fichier de série temporelle TerrSet. Si l'analyse harmonique et la tendance (Theil-Sen, Mann-Kendall) ne peuvent pas être lancées depuis le code, écris pas à pas les clics que Lou fera dans l'interface.
 6. Exporte les résultats en PNG et CSV dans `01_remote_sensing/figures/` et `resultats/` (avec le préfixe `terrset_`).
 
-## Étape 8 – Ménage final
+## Étape 8 – Remise en forme, tri du dépôt et allègement du code
 
-1. Renomme les notebooks dans l'ordre : `01_composites_masques`, `02_echantillons_dynamic_world`, `03_classification` (section 10 sortie du notebook 01), `04_rizieres_radar_ml`, `05_signature_malaza`. Mets à jour tous les liens.
-2. Allège les notebooks : garde les sorties texte et retire les images intégrées (elles sont déjà dans `figures/`).
-3. Crée `REFERENCES.md` (APA 7) à partir de la section « Références » de l'analyse critique. Marque « à vérifier » tout ce qui n'a pas été contrôlé.
-4. Mets à jour `01_remote_sensing/README.md` : étapes réellement faites, figures retenues, limites.
+**But :** un dépôt propre, lisible par un correcteur qui le découvre, avec des notebooks courts. Fais cette étape **en dernier**, quand les résultats sont stables. **Avant de supprimer ou déplacer quoi que ce soit, montre à Lou la liste complète et attends son accord.** N'efface jamais l'historique Git.
+
+### 8a. Réduire le code des notebooks (skills `ponytail` puis `ponytail-review`)
+1. Repère le code **répété** d'un notebook à l'autre : connexion à Earth Engine, masque des nuages, composites, indices, téléchargement des vignettes, styles des figures. Regroupe-le dans **un seul petit module** `01_remote_sensing/outils_p1.py` (quelques fonctions courtes et commentées en français), importé par les notebooks.
+2. Dans chaque notebook : supprime le code mort, les cellules de test, les essais abandonnés, le code commenté et les `print` de débogage. Une cellule = une idée.
+3. **Garde toutes les explications en markdown** destinées à Lou, et la section « À noter pour la rédaction ». C'est le code qu'on raccourcit, pas le texte.
+4. Retire les images intégrées dans les sorties (elles sont dans `figures/`) et garde les sorties texte utiles (nombre d'images, surfaces, précisions).
+5. **Vérifie que chaque notebook tourne du début à la fin** après la réduction (`jupyter nbconvert --execute`, avec `LANCER_EXPORT = False`) et que les chiffres clés n'ont pas changé. Mets un tableau avant/après dans ton résumé : nombre de cellules, de lignes de code et taille du fichier.
+6. Passe `ponytail-review` sur chaque notebook et sur `outils_p1.py`, puis corrige.
+
+### 8b. Ordre et noms des notebooks
+Renomme dans l'ordre de lecture : `01_composites_masques`, `02_echantillons_dynamic_world`, `03_classification` (section 10 sortie du notebook 01), `04_rizieres_radar_ml`, `05_signature_malaza`, `06_terrset` (si l'étape 7 a été faite). Mets à jour tous les liens (README, BINOME, CLAUDE.md).
+
+### 8c. Trier les figures et les résultats
+- `figures/` et `resultats/` : seulement ce qui sert à la rédaction (la liste des figures retenues dans `01_remote_sensing/README.md`, mise à jour avec les nouveaux résultats).
+- `figures/annexes/` et `resultats/annexes/` : les versions précédentes (`_v1`, `_v2`), la chronologie de l'eau image par image, les profils MNDWI, les essais de seuils.
+- **À supprimer** (après accord de Lou) : les fichiers en double, les figures dont la conclusion est « rien de visible » et qui sont déjà résumées en une phrase, les fichiers temporaires.
+- Noms de fichiers cohérents, en minuscules, sans accents ni espaces.
+
+### 8d. Documentation
+1. `README.md` (racine) : sujet, question, approche, les 3 parties avec un lien chacune, et l'arborescence réelle du dépôt.
+2. `01_remote_sensing/README.md` : réécrit proprement. Pour chaque notebook : ce qu'il fait (2 lignes), ses entrées, ses sorties. Puis les figures retenues, numérotées comme dans la rédaction, et les limites.
+3. `BINOME.md` : à jour pour Martin (rasters disponibles, nouveaux résultats, limites).
+4. `CLAUDE.md` : la zone n'est plus « provisoire » ; ajoute `ponytail` et `ponytail-review` dans le tableau des outils ; liste des notebooks à jour.
+5. `REFERENCES.md` (APA 7) à partir de la section « Références » de l'analyse critique. Marque « à vérifier » tout ce qui n'a pas été contrôlé.
+6. Une ligne de crédit sous chaque figure qui utilise des données tierces (Esri Wayback, Copernicus Sentinel, Dynamic World, Planet NICFI).
+7. Supprime ce fichier `PLAN_AMELIORATIONS.md` à la toute fin, ou déplace-le dans `docs/` : il n'a pas sa place dans le rendu.
+
+### 8e. Vérification finale
+- `git status` propre, aucun fichier lourd ajouté par erreur.
+- Tous les liens des README fonctionnent.
+- Un résumé final pour Lou : ce qui a été supprimé, déplacé et réduit, et ce qu'il reste à faire.
