@@ -1,0 +1,7 @@
+﻿,classé : bati_sol_nu,classé : bois,classé : culture_seche,classé : herbe_arbustes,classé : riziere,précision producteur (%)
+réel : bati_sol_nu,12.0,1.0,0,9.0,2.0,50.0
+réel : bois,0.0,15.0,0,0.0,0.0,100.0
+réel : culture_seche,0.0,0.0,2,6.0,0.0,25.0
+réel : herbe_arbustes,10.0,0.0,0,17.0,3.0,56.7
+réel : riziere,0.0,0.0,0,4.0,8.0,66.7
+précision utilisateur (%),54.5,93.8,100,47.2,61.5,

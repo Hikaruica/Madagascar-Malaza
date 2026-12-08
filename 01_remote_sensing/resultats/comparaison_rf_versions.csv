@@ -1,0 +1,12 @@
+﻿,version 1,version 2,version 3
+pixels de validation,69.0,89.0,83.0
+précision globale (%),89.9,60.7,66.3
+Kappa,0.857,0.472,0.531
+surface bati_sol_nu (ha),401.4,198.8,188.9
+surface bois (ha),241.9,47.5,48.6
+surface culture_seche (ha),98.3,19.0,
+surface herbe_arbustes (ha),,520.8,
+surface riziere (ha),153.5,109.0,125.8
+surface tanety (ha),,,531.8
+surface tanety ou herbe + culture sèche (ha),,539.8,531.8
+surface totale (ha),895.1,895.1,895.1
