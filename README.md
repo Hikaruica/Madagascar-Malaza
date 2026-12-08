@@ -19,7 +19,7 @@ complétée par l'hypothèse 3 sur la disparition des forêts.
 
 | Dossier | Cours | Contenu | Rendu |
 | --- | --- | --- | --- |
-| [`01_remote_sensing/`](01_remote_sensing/) | Remote sensing | Sentinel-2 (saison sèche / humide), Pléiades, MNT ; NDVI, MNDWI ; classification ; contour du site ; validation | Cartes + matrice de confusion |
+| [`01_remote_sensing/`](01_remote_sensing/) | Remote sensing | Sentinel-2 (saison sèche / humide, 2017-2025), photos haute résolution Esri Wayback (2010-2025), MNT ; NDVI, MNDWI ; classification ; signature et évolution du site ; mesure de l'enceinte | Cartes, matrice de confusion, série d'images, mesures |
 | [`02_geodata_processing/`](02_geodata_processing/) | Geodata processing | Distances à l'eau et aux rizières, altitude, pente, visibilité ; comparaison avec des points aléatoires ; unités S1-S4 | Notebook + graphiques |
 | [`03_geographic_knowledge/`](03_geographic_knowledge/) | Geographic knowledge | Ontologie du modèle de Gadal (classes, relations), graphe rempli avec Malaza, requêtes SPARQL | Schéma + fichier Turtle/OWL + requêtes |
 

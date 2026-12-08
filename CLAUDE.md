@@ -2,7 +2,7 @@
 
 ## Qui et quoi
 - Étudiante en Master 1 Géomatique (Aix-Marseille). Explications **en français, très simples**, comme à quelqu'un qui débute. Expliquer chaque cellule de code ajoutée.
-- Dossier en binôme (P1 : Leila ; P2 et P3 : Martin – voir BINOME.md), rendu le 4 janvier 2027, en **3 parties notées séparément** (voir README.md).
+- Dossier en binôme (P1 : Lou ; P2 et P3 : Martin – voir BINOME.md), rendu le 7 janvier 2027, en **3 parties notées séparément** (voir README.md).
 - Zone : **exclusivement le site de Malaza** (près de Mahitsy, centre de l'enceinte ≈ 18,7681° S – 47,3523° E, repéré sur Sentinel-2 à ±15 m).
 - Question : la position de Malaza s'explique-t-elle par le contrôle de l'eau et des rizières ? (modèle de Gadal, hypothèses 1 et 3).
 

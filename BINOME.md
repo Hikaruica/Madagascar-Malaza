@@ -6,9 +6,9 @@
 
 ## 1. Le projet en bref
 
-- **Dossier en binôme**, Master 1 Géomatique (GMS), Aix-Marseille Université. **Rendu le 4 janvier 2027.**
+- **Dossier en binôme**, Master 1 Géomatique (GMS), Aix-Marseille Université. **Rendu le 7 janvier 2027.**
 - Le dossier a **3 parties, une par cours, notées séparément** : Remote sensing (P1), Geodata processing (P2), Geographic knowledge (P3).
-- **Répartition :** Leila fait **P1**, Martin fait **P2 et P3**.
+- **Répartition :** Lou fait **P1**, Martin fait **P2 et P3**.
 - **Approche choisie : géoarchéologie, avec un angle environnemental (l'eau).**
 - **Site étudié : uniquement Malaza**, un site à fossés (ancien village fortifié en éperon barré) près de Mahitsy, à environ 30 km au nord-ouest d'Antananarivo. Centre de l'enceinte : 18,7681° S – 47,3523° E (repéré sur Sentinel-2, ±15 m ; à confirmer sur Pléiades). Occupé du XIIIe-XIVe au XIXe siècle, avec trois coffres funéraires.
 
@@ -30,7 +30,7 @@ Il distingue deux types de sites : **type 1**, les sites familiaux de plaine, et
 
 **P1 fournit les données → P2 les mesure → P3 les organise en connaissances.**
 
-**Ce que Leila (P1) fournit – disponible depuis le 8 décembre 2026**, dans le dépôt, dossier **`data/rasters_p1/`** (tous en **UTM 38S, EPSG:32738**, emprise = la zone d'étude) :
+**Ce que Lou (P1) fournit – disponible depuis le 8 décembre 2026**, dans le dépôt, dossier **`data/rasters_p1/`** (tous en **UTM 38S, EPSG:32738**, emprise = la zone d'étude) :
 
 | Fichier | Contenu | Pixel | Valeurs | No data |
 | --- | --- | --- | --- | --- |
@@ -46,7 +46,7 @@ Les codes des classes sont aussi dans `01_remote_sensing/resultats/codes_classif
 - **La classification n'est pas parfaite :** précision globale 66 %, Kappa 0,53 (accord avec Dynamic World, pas une validation de terrain). Le bois et la rizière sont assez fiables ; le bâti / sol nu est souvent confondu avec la tanety. Détails : section 10 du notebook `01_remote_sensing/01_composites_sentinel2.ipynb`.
 - **Le masque « eau / rizières » montre surtout la zone inondable :** il vient de la crue du 25 mars 2025 (section 8h). Pour « les rizières », préférer la classe 2 de la classification.
 - **Pas d'eau permanente visible à 10 m** dans la zone : pour l'eau, utiliser les cours d'eau OpenStreetMap.
-- Encore à venir : le **contour du site** digitalisé (il faut l'image Pléiades).
+- Enceinte mesurée sur les photos haute résolution Esri Wayback (2010-2025) : **diamètre ≈ 106 m** à l'axe du fossé (105-108 m selon la date), fossé ≈ 6 m de large. Résultats : `01_remote_sensing/resultats/mesures_enceinte_malaza.csv`. Contour précis : seulement si les images Pléiades arrivent.
 
 **En attendant ces données, Martin peut déjà :**
 - commencer **P3**, qui ne dépend presque pas de P1 ;
@@ -107,12 +107,12 @@ git clone https://github.com/Hikaruica/Madagascar-Malaza.git
 ```
 - **Avant de travailler :** `git pull` pour récupérer le travail de l'autre.
 - **Après chaque étape qui marche :** `git add .`, puis `git commit -m "message clair"`, puis `git push`.
-- Chacun travaille dans **ses** dossiers (Leila : `01_remote_sensing/` ; Martin : `02_…` et `03_…`), ce qui évite les conflits.
+- Chacun travaille dans **ses** dossiers (Lou : `01_remote_sensing/` ; Martin : `02_…` et `03_…`), ce qui évite les conflits.
 - Le fichier `CLAUDE.md` du dépôt donne le contexte à Claude Code automatiquement.
 
 ## 7. Documents sources
 
-Ils ne sont pas sur GitHub (droits d'auteur). Leila les partage à part :
+Ils ne sont pas sur GitHub (droits d'auteur). Lou les partage à part :
 - Gadal, S. – « Analyse spatiale » (modèle S1-S4, types 1-2, 4 hypothèses, ontologies géographiques) ;
 - Accima, S. – mémoire de Master 2 (ACP, MNF, NDWI, Random Forest SPOT-6, Pléiades, distances aux cours d'eau) ;
 - notes de terrain de juin 2025 (« MAHITSY NW 2025 », « MAFMAD 202507 ») et photos du secteur de Mahitsy ;
