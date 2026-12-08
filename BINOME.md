@@ -30,12 +30,23 @@ Il distingue deux types de sites : **type 1**, les sites familiaux de plaine, et
 
 **P1 fournit les données → P2 les mesure → P3 les organise en connaissances.**
 
-**Ce que Leila (P1) va fournir, vers le 11 décembre**, dans `01_remote_sensing/` ou sur Google Drive (les rasters ne vont pas sur GitHub) :
-- les composites Sentinel-2 en saison sèche et en saison humide, avec le NDVI et le MNDWI ;
-- les masques **eau** et **rizières** ;
-- la carte d'occupation du sol en 5 classes : eau, rizière, culture sèche, bois, bâti/sol nu ;
-- le **contour du site** de Malaza, digitalisé ;
-- le MNT Copernicus 30 m et la pente.
+**Ce que Leila (P1) fournit – disponible depuis le 8 décembre 2026**, dans le dépôt, dossier **`data/rasters_p1/`** (tous en **UTM 38S, EPSG:32738**, emprise = la zone d'étude) :
+
+| Fichier | Contenu | Pixel | Valeurs | No data |
+| --- | --- | --- | --- | --- |
+| `classification_rf_v3_2025.tif` | occupation du sol (Random Forest v3) | 10 m | 0 bâti / sol nu, 1 bois, 2 rizière, 3 tanety (collines : herbe et cultures sèches, unité S3) | 255 |
+| `masque_eau_rizieres_2025.tif` | eau et rizières en eau (MNDWI saison humide 2025, seuil 0) | 10 m | 0 autre, 1 eau, 2 rizière | 255 |
+| `MNT_altitude_GLO30_2024.tif` | altitude, MNT Copernicus GLO-30 (version 2024) | 30 m | mètres | −9999 |
+| `pente_degres_GLO30_2024.tif` | pente calculée sur ce MNT | 30 m | degrés | −9999 |
+
+Les codes des classes sont aussi dans `01_remote_sensing/resultats/codes_classification_v3.csv`. Les autres données utiles sont dans `data/` : la position de Malaza (`zone_malaza.geojson`, centre de l'enceinte repéré à ±15 m) et un second anneau possible, à vérifier (`sites_possibles.geojson`).
+
+**À savoir avant de mesurer :**
+- **La carte des rizières est faite sans le relief.** La classification v3 n'utilise que les bandes et les indices Sentinel-2 des deux saisons, ni altitude ni pente. Mesurer « Malaza par rapport aux rizières et au relief » n'est donc pas circulaire. Seule nuance : les points d'entraînement des rizières ont été choisis sur des pentes < 3°.
+- **La classification n'est pas parfaite :** précision globale 66 %, Kappa 0,53 (accord avec Dynamic World, pas une validation de terrain). Le bois et la rizière sont assez fiables ; le bâti / sol nu est souvent confondu avec la tanety. Détails : section 10 du notebook `01_remote_sensing/01_composites_sentinel2.ipynb`.
+- **Le masque « eau / rizières » montre surtout la zone inondable :** il vient de la crue du 25 mars 2025 (section 8h). Pour « les rizières », préférer la classe 2 de la classification.
+- **Pas d'eau permanente visible à 10 m** dans la zone : pour l'eau, utiliser les cours d'eau OpenStreetMap.
+- Encore à venir : le **contour du site** digitalisé (il faut l'image Pléiades).
 
 **En attendant ces données, Martin peut déjà :**
 - commencer **P3**, qui ne dépend presque pas de P1 ;

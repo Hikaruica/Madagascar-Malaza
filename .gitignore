@@ -16,3 +16,6 @@ __pycache__/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Exception : les petits rasters exportés de la P1 (moins de 5 Mo chacun), utiles à la P2
+!data/rasters_p1/*.tif
