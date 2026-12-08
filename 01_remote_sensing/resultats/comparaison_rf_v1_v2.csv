@@ -1,0 +1,10 @@
+﻿,version 1,version 2,écart
+pixels de validation,69.0,89.0,20.0
+précision globale (%),89.9,60.7,-29.2
+Kappa,0.857,0.472,-0.4
+surface bati_sol_nu (ha),401.4,198.8,-202.6
+surface bois (ha),241.9,47.5,-194.4
+surface culture_seche (ha),98.3,19.0,-79.3
+surface herbe_arbustes (ha),,520.8,
+surface riziere (ha),153.5,109.0,-44.5
+surface total (ha),895.1,895.1,0.0

@@ -1,0 +1,21 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "nom": "site_2_possible",
+    "statut": "à vérifier",
+    "indice": "anneau visible sur la vignette n° 1 de la planche de vérification v1 (Esri World Imagery)",
+    "date_ajout": "2026-12-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.3502,
+     -18.7795
+    ]
+   }
+  }
+ ]
+}
