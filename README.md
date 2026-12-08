@@ -1,7 +1,7 @@
 # Madagascar – Malaza : site à fossés, eau et rizières
 
 Dossier en binôme – Master 1 Géomatique (GMS), Aix-Marseille Université, 2026-2027.
-Rendu : 4 janvier 2027.
+Rendu : 7janvier 2027.
 
 ## Sujet
 
