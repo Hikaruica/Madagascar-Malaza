@@ -16,11 +16,12 @@
 3. `02_echantillons_dynamic_world.ipynb` : points d'entraînement (70 %) et de validation (30 %) tirés dans les pixels sûrs de Dynamic World (saison sèche 2025), à 100 m les uns des autres → `data/entrainement_p1.gpkg`, `data/validation_p1.gpkg`, planche de vérification sur Esri World Imagery.
 4. Classification Random Forest (version 3) en 4 classes : rizière, **tanety** (collines : herbe et cultures sèches, unité S3 de Gadal), bois, bâti/sol nu (l'eau a trop peu de pixels sûrs). Variables : bandes et indices des deux saisons seulement (ni altitude ni pente, pour que la P2 ne soit pas circulaire). Validation (matrice de confusion, précision globale, Kappa), surfaces, comparaison des versions 1 à 3 : section 10 de `01_composites_sentinel2.ipynb`, tableaux dans `resultats/` (fichiers `_v1`, `_v2` = versions précédentes). Exports Drive (dossier `malaza_p1`, EPSG:32738) : classification v3, masque eau/rizières, MNT, pente ; copies dans `data/rasters_p1/` (voir plus bas).
 5. `02_signature_malaza.ipynb` : la signature du site lui-même. Profils en travers de l'enceinte (est et sud, 300 m : NDVI, MNDWI des deux saisons, altitude), NDVI mois par mois 2017-2025 dans l'enceinte et sur un anneau de tanety, vignettes Esri World Imagery Wayback (photos de 2010 à 2025), mesure automatique du diamètre de l'enceinte (≈ 105-108 m à l'axe du fossé) et de la largeur du fossé (≈ 6 m). Figures `profils_malaza.png`, `ndvi_mensuel_malaza.png`, `wayback_malaza.png`, `mesure_enceinte_malaza.png` ; tableaux dans `resultats/`.
+5 bis. `03_rizieres_radar_ml.ipynb` : modèle dédié aux rizières. Radar Sentinel-1 (VH « en V » au repiquage) + Sentinel-2 + règle d'inondation de Xiao, 2022-2025 ; 120 candidats vérifiés à l'œil (105 gardés, validation seulement) ; Random Forest apprise sur les zones « sûres » de la règle, seuil choisi par validation croisée sur blocs de 500 m. Précision globale 0,98 sur les 105 points (v3 : 0,90). Sorties : `data/rasters_p1/riziere_rf_s1s2_2022_2025.tif`, `probabilite_riziere_rf_s1s2_2022_2025.tif`, tableaux `resultats/verification_rizieres*.csv`, `validation_rizieres_versions.csv`, `surfaces_rizieres_versions.csv`, figure `comparaison_rizieres_4_panneaux.png`.
 6. Un autre anneau possible, à environ 1,2 km au sud, est seulement **signalé** dans `data/sites_possibles.geojson` : l'étude porte uniquement sur Malaza. Les images Pléiades n'ont pas été reçues : le contour précis de l'enceinte n'est pas digitalisé, la mesure vient des photos Esri Wayback (étape 5).
 7. Validation indépendante : vérification à l'œil des 20 points de la planche (colonne `correct` de `resultats/verification_20_points.csv`, **à remplir**). Option : quelques points de contrôle tirés des photos de terrain de Mahitsy (juin 2025).
 
 ## Rasters pour la P2 (Martin)
-Les 4 rasters exportés sont dans **`data/rasters_p1/`** (moins de 60 Ko chacun : exception dans `.gitignore` pour ce dossier seulement). Tous en **UTM 38S (EPSG:32738)**, sur l'emprise de la zone d'étude.
+Les 6 rasters exportés sont dans **`data/rasters_p1/`** (moins de 60 Ko chacun : exception dans `.gitignore` pour ce dossier seulement). Tous en **UTM 38S (EPSG:32738)**, sur l'emprise de la zone d'étude.
 
 | Fichier | Pixel | Valeurs | No data |
 | --- | --- | --- | --- |
@@ -28,6 +29,8 @@ Les 4 rasters exportés sont dans **`data/rasters_p1/`** (moins de 60 Ko chacun 
 | `masque_eau_rizieres_2025.tif` | 10 m | 0 autre, 1 eau, 2 rizière (MNDWI humide, seuil 0) | 255 |
 | `MNT_altitude_GLO30_2024.tif` | 30 m | altitude (m) | −9999 |
 | `pente_degres_GLO30_2024.tif` | 30 m | pente (degrés) | −9999 |
+| `riziere_rf_s1s2_2022_2025.tif` | 10 m | 0 autre, 1 rizière (modèle rizières, à préférer) | 255 |
+| `probabilite_riziere_rf_s1s2_2022_2025.tif` | 10 m | probabilité de rizière (%) | 255 |
 
 Légende des classes : `resultats/codes_classification_v3.csv`. Limites à garder en tête : voir `BINOME.md`, section 2.
 
