@@ -1,7 +1,7 @@
-﻿,RF optique + radar
+﻿,"RF optique + radar, 60 points"
 points tranchés (rizière prédite / non-rizière prédite),27 / 27
 précision globale,0.828 ± 0.109
 précision rizière (Wilson),0.370 [0.215 ; 0.558] (n = 27)
-rappel rizière (bootstrap),0.307 [0.138 ; 1.000]
+rappel rizière,0.307
 surface de rizière sur la carte (ha),105.7
 surface de rizière corrigée (ha),127.5 ± 98.1

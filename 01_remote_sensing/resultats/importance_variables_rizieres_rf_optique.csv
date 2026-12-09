@@ -1,0 +1,7 @@
+﻿,importance,source
+ndvi_p50,-0.0015,optique
+ndvi_p10,-0.0006,optique
+ndvi_p90,0.0007,optique
+ndvi_diff,0.0013,optique
+ndvi_amplitude,0.0097,optique
+mndwi_max,0.4472,optique

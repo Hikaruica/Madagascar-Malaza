@@ -1,61 +1,61 @@
 ﻿n°,x_utm,y_utm,classe_carte,classe_v3,longitude,latitude,proba_rf,correct,remarque,reference_claude,raison_claude,correct_claude,correct_final,reference_finale
-1,748635.0,7923345.0,riziere,bati_sol_nu,47.358529,-18.766649,0.765,,,non_riziere,colline en herbe,0,0,non_riziere
-2,749285.0,7922835.0,riziere,bati_sol_nu,47.364756,-18.771176,0.91,,,?,bordure entre parcelles et ligne d'arbres,?,?,?
-3,747425.0,7922425.0,non_riziere,riziere,47.347174,-18.775101,0.19,,,riziere,parcelles plates avec diguettes,0,0,riziere
-4,748275.0,7924285.0,non_riziere,bati_sol_nu,47.354999,-18.758204,0.0,,,non_riziere,bâtiments et clôture,1,1,non_riziere
-5,747735.0,7924325.0,riziere,tanety,47.349875,-18.757907,0.83,,,non_riziere,tanety avec arbres,0,0,non_riziere
-6,749095.0,7924345.0,non_riziere,tanety,47.362764,-18.757564,0.0,,,non_riziere,herbe,1,1,non_riziere
-7,748795.0,7922735.0,non_riziere,bati_sol_nu,47.360123,-18.772138,0.0,,,?,"petites parcelles sur pente, peut-être en terrasses",?,?,?
-8,748055.0,7924005.0,non_riziere,tanety,47.352948,-18.760758,0.01,,,non_riziere,champs rouges et sol nu,1,1,non_riziere
+1,748635.0,7923345.0,riziere,bati_sol_nu,47.358529,-18.766649,0.0,,,non_riziere,colline en herbe,0,0,non_riziere
+2,749285.0,7922835.0,riziere,bati_sol_nu,47.364756,-18.771176,0.13,,,?,bordure entre parcelles et ligne d'arbres,?,?,?
+3,747425.0,7922425.0,non_riziere,riziere,47.347174,-18.775101,1.0,,,riziere,parcelles plates avec diguettes,0,0,riziere
+4,748275.0,7924285.0,non_riziere,bati_sol_nu,47.354999,-18.758204,0.25,,,non_riziere,bâtiments et clôture,1,1,non_riziere
+5,747735.0,7924325.0,riziere,tanety,47.349875,-18.757907,0.06,,,non_riziere,tanety avec arbres,0,0,non_riziere
+6,749095.0,7924345.0,non_riziere,tanety,47.362764,-18.757564,0.075,,,non_riziere,herbe,1,1,non_riziere
+7,748795.0,7922735.0,non_riziere,bati_sol_nu,47.360123,-18.772138,0.015,,,?,"petites parcelles sur pente, peut-être en terrasses",?,?,?
+8,748055.0,7924005.0,non_riziere,tanety,47.352948,-18.760758,0.0,,,non_riziere,champs rouges et sol nu,1,1,non_riziere
 9,746435.0,7922475.0,riziere,riziere,47.337782,-18.774767,1.0,,,riziere,parcelles plates avec diguettes,1,1,riziere
-10,748855.0,7923805.0,non_riziere,bois,47.360557,-18.762469,0.005,,,non_riziere,arbres et buissons,1,1,non_riziere
-11,749075.0,7923535.0,non_riziere,tanety,47.362677,-18.76488,0.16,,,non_riziere,colline en herbe,1,1,non_riziere
-12,749175.0,7922155.0,non_riziere,bati_sol_nu,47.363798,-18.77733,0.0,,,non_riziere,village,1,1,non_riziere
-13,748265.0,7922555.0,non_riziere,riziere,47.355121,-18.773827,0.21,,,riziere,parcelles plates avec diguettes,0,0,riziere
-14,749195.0,7923505.0,riziere,tanety,47.363818,-18.765137,0.785,,,non_riziere,chemin sur versant en herbe,0,0,non_riziere
-15,747795.0,7923475.0,non_riziere,tanety,47.35055,-18.765575,0.0,,,non_riziere,ravine boisée,1,1,non_riziere
-16,748605.0,7924125.0,riziere,bati_sol_nu,47.358147,-18.759609,0.975,,,non_riziere,bâti,0,0,non_riziere
-17,747685.0,7923145.0,riziere,tanety,47.349548,-18.768568,0.895,,,non_riziere,versant raviné,0,0,non_riziere
-18,749035.0,7924575.0,riziere,tanety,47.362167,-18.755494,0.76,,,non_riziere,arbre près d'une piste,0,0,non_riziere
-19,749255.0,7923625.0,non_riziere,tanety,47.364372,-18.764046,0.0,,,non_riziere,herbe et arbres épars,1,1,non_riziere
-20,747365.0,7924305.0,riziere,riziere,47.34637,-18.758131,1.0,,,riziere,parcelles plates avec diguettes,1,1,riziere
-21,749015.0,7924095.0,non_riziere,bati_sol_nu,47.362037,-18.759831,0.005,,,non_riziere,cour de village,1,1,non_riziere
-22,748885.0,7922155.0,riziere,bati_sol_nu,47.361049,-18.777365,0.835,,,non_riziere,village,0,0,non_riziere
-23,748985.0,7923325.0,non_riziere,tanety,47.36185,-18.766788,0.0,,,non_riziere,ravine boisée,1,1,non_riziere
+10,748855.0,7923805.0,non_riziere,bois,47.360557,-18.762469,0.03,,,non_riziere,arbres et buissons,1,1,non_riziere
+11,749075.0,7923535.0,non_riziere,tanety,47.362677,-18.76488,0.1,,,non_riziere,colline en herbe,1,1,non_riziere
+12,749175.0,7922155.0,non_riziere,bati_sol_nu,47.363798,-18.77733,0.05,,,non_riziere,village,1,1,non_riziere
+13,748265.0,7922555.0,non_riziere,riziere,47.355121,-18.773827,0.99,,,riziere,parcelles plates avec diguettes,0,0,riziere
+14,749195.0,7923505.0,riziere,tanety,47.363818,-18.765137,0.005,,,non_riziere,chemin sur versant en herbe,0,0,non_riziere
+15,747795.0,7923475.0,non_riziere,tanety,47.35055,-18.765575,0.005,,,non_riziere,ravine boisée,1,1,non_riziere
+16,748605.0,7924125.0,riziere,bati_sol_nu,47.358147,-18.759609,0.725,,,non_riziere,bâti,0,0,non_riziere
+17,747685.0,7923145.0,riziere,tanety,47.349548,-18.768568,0.05,,,non_riziere,versant raviné,0,0,non_riziere
+18,749035.0,7924575.0,riziere,tanety,47.362167,-18.755494,0.005,,,non_riziere,arbre près d'une piste,0,0,non_riziere
+19,749255.0,7923625.0,non_riziere,tanety,47.364372,-18.764046,0.01,,,non_riziere,herbe et arbres épars,1,1,non_riziere
+20,747365.0,7924305.0,riziere,riziere,47.34637,-18.758131,0.995,,,riziere,parcelles plates avec diguettes,1,1,riziere
+21,749015.0,7924095.0,non_riziere,bati_sol_nu,47.362037,-18.759831,0.015,,,non_riziere,cour de village,1,1,non_riziere
+22,748885.0,7922155.0,riziere,bati_sol_nu,47.361049,-18.777365,0.0,,,non_riziere,village,0,0,non_riziere
+23,748985.0,7923325.0,non_riziere,tanety,47.36185,-18.766788,0.055,,,non_riziere,ravine boisée,1,1,non_riziere
 24,747015.0,7922995.0,non_riziere,tanety,47.343215,-18.770003,0.0,,,non_riziere,arbres,1,1,non_riziere
-25,748635.0,7924585.0,riziere,tanety,47.358374,-18.755451,0.53,,,non_riziere,herbe,0,0,non_riziere
+25,748635.0,7924585.0,riziere,tanety,47.358374,-18.755451,0.0,,,non_riziere,herbe,0,0,non_riziere
 26,749205.0,7924355.0,non_riziere,tanety,47.363806,-18.75746,0.0,,,non_riziere,herbe et sol nu,1,1,non_riziere
-27,746835.0,7923455.0,riziere,tanety,47.341452,-18.76587,0.885,,,non_riziere,ravine et ombre,0,0,non_riziere
-28,748375.0,7924075.0,riziere,tanety,47.355973,-18.760088,1.0,,,riziere,parcelles plates avec diguettes,1,1,riziere
-29,748295.0,7922885.0,riziere,tanety,47.355364,-18.770843,0.825,,,?,petites parcelles en terrasses mêlées d'arbres,?,?,?
-30,746875.0,7924285.0,non_riziere,tanety,47.341727,-18.75837,0.03,,,non_riziere,champs rouges,1,1,non_riziere
-31,748375.0,7921935.0,riziere,bati_sol_nu,47.356242,-18.779413,0.9,,,non_riziere,village,0,0,non_riziere
-32,746715.0,7922265.0,riziere,bati_sol_nu,47.340462,-18.776631,0.51,,,riziere,parcelles plates avec diguettes,1,1,riziere
-33,749215.0,7924585.0,riziere,tanety,47.363872,-18.755382,0.795,,,non_riziere,bois,0,0,non_riziere
-34,746975.0,7921745.0,non_riziere,tanety,47.342992,-18.781295,0.0,,,non_riziere,champ rouge et arbres,1,1,non_riziere
-35,746535.0,7922145.0,riziere,riziere,47.338771,-18.777736,0.87,,,riziere,parcelles plates avec diguettes,1,1,riziere
-36,748865.0,7924625.0,non_riziere,tanety,47.360549,-18.755063,0.0,,,non_riziere,champ rouge et herbe,1,1,non_riziere
-37,747545.0,7923135.0,non_riziere,tanety,47.348222,-18.768675,0.035,,,non_riziere,herbe et piste,1,1,non_riziere
+27,746835.0,7923455.0,riziere,tanety,47.341452,-18.76587,0.0,,,non_riziere,ravine et ombre,0,0,non_riziere
+28,748375.0,7924075.0,riziere,tanety,47.355973,-18.760088,0.95,,,riziere,parcelles plates avec diguettes,1,1,riziere
+29,748295.0,7922885.0,riziere,tanety,47.355364,-18.770843,0.01,,,?,petites parcelles en terrasses mêlées d'arbres,?,?,?
+30,746875.0,7924285.0,non_riziere,tanety,47.341727,-18.75837,0.07,,,non_riziere,champs rouges,1,1,non_riziere
+31,748375.0,7921935.0,riziere,bati_sol_nu,47.356242,-18.779413,0.11,,,non_riziere,village,0,0,non_riziere
+32,746715.0,7922265.0,riziere,bati_sol_nu,47.340462,-18.776631,1.0,,,riziere,parcelles plates avec diguettes,1,1,riziere
+33,749215.0,7924585.0,riziere,tanety,47.363872,-18.755382,0.015,,,non_riziere,bois,0,0,non_riziere
+34,746975.0,7921745.0,non_riziere,tanety,47.342992,-18.781295,0.025,,,non_riziere,champ rouge et arbres,1,1,non_riziere
+35,746535.0,7922145.0,riziere,riziere,47.338771,-18.777736,0.205,,,riziere,parcelles plates avec diguettes,1,1,riziere
+36,748865.0,7924625.0,non_riziere,tanety,47.360549,-18.755063,0.03,,,non_riziere,champ rouge et herbe,1,1,non_riziere
+37,747545.0,7923135.0,non_riziere,tanety,47.348222,-18.768675,0.075,,,non_riziere,herbe et piste,1,1,non_riziere
 38,748105.0,7922925.0,non_riziere,tanety,47.353558,-18.770505,0.0,,,?,"petites parcelles entre les arbres, sur pente",?,?,?
-39,747645.0,7924005.0,non_riziere,bati_sol_nu,47.349062,-18.760807,0.015,,,non_riziere,versant en herbe,1,1,non_riziere
-40,749105.0,7923955.0,riziere,bati_sol_nu,47.362908,-18.761084,0.88,,,non_riziere,herbe près de la route,0,0,non_riziere
-41,748595.0,7924445.0,non_riziere,tanety,47.358012,-18.75672,0.015,,,non_riziere,cour de village,1,1,non_riziere
-42,748345.0,7922795.0,riziere,bati_sol_nu,47.355849,-18.77165,0.765,,,?,"versant aménagé en terrasses, sans eau visible",?,?,?
-43,746875.0,7921755.0,riziere,riziere,47.342043,-18.781217,1.0,,,riziere,parcelles plates avec diguettes,1,1,riziere
-44,747605.0,7924305.0,riziere,tanety,47.348645,-18.758103,0.785,,,non_riziere,herbe et piste,0,0,non_riziere
-45,748475.0,7922915.0,non_riziere,tanety,47.357067,-18.770551,0.0,,,non_riziere,arbres,1,1,non_riziere
-46,747355.0,7923575.0,non_riziere,tanety,47.346366,-18.764725,0.005,,,non_riziere,champs rouges,1,1,non_riziere
+39,747645.0,7924005.0,non_riziere,bati_sol_nu,47.349062,-18.760807,0.175,,,non_riziere,versant en herbe,1,1,non_riziere
+40,749105.0,7923955.0,riziere,bati_sol_nu,47.362908,-18.761084,0.0,,,non_riziere,herbe près de la route,0,0,non_riziere
+41,748595.0,7924445.0,non_riziere,tanety,47.358012,-18.75672,0.075,,,non_riziere,cour de village,1,1,non_riziere
+42,748345.0,7922795.0,riziere,bati_sol_nu,47.355849,-18.77165,0.01,,,?,"versant aménagé en terrasses, sans eau visible",?,?,?
+43,746875.0,7921755.0,riziere,riziere,47.342043,-18.781217,0.95,,,riziere,parcelles plates avec diguettes,1,1,riziere
+44,747605.0,7924305.0,riziere,tanety,47.348645,-18.758103,0.005,,,non_riziere,herbe et piste,0,0,non_riziere
+45,748475.0,7922915.0,non_riziere,tanety,47.357067,-18.770551,0.01,,,non_riziere,arbres,1,1,non_riziere
+46,747355.0,7923575.0,non_riziere,tanety,47.346366,-18.764725,0.05,,,non_riziere,champs rouges,1,1,non_riziere
 47,746995.0,7922765.0,non_riziere,bati_sol_nu,47.343054,-18.772082,0.0,,,non_riziere,jardins arborés,1,1,non_riziere
-48,747415.0,7921775.0,riziere,riziere,47.34716,-18.780972,0.995,,,riziere,parcelles plates avec diguettes,1,1,riziere
+48,747415.0,7921775.0,riziere,riziere,47.34716,-18.780972,1.0,,,riziere,parcelles plates avec diguettes,1,1,riziere
 49,748675.0,7924295.0,non_riziere,tanety,47.358789,-18.758065,0.01,,,?,champs secs plats près de maisons,?,?,?
-50,747995.0,7923415.0,riziere,tanety,47.352453,-18.766093,0.895,,,non_riziere,herbe et arbres épars,0,0,non_riziere
-51,746705.0,7921865.0,riziere,riziere,47.340417,-18.780244,1.0,,,riziere,parcelles plates avec diguettes,1,1,riziere
-52,748165.0,7923855.0,riziere,tanety,47.35401,-18.7621,0.985,,,riziere,parcelles plates avec diguettes,1,1,riziere
-53,749285.0,7923415.0,non_riziere,bois,47.364682,-18.765939,0.0,,,non_riziere,bois,1,1,non_riziere
-54,749395.0,7921995.0,riziere,tanety,47.365904,-18.778749,0.89,,,non_riziere,jardins et rangées d'arbres,0,0,non_riziere
-55,747325.0,7924665.0,riziere,bati_sol_nu,47.345946,-18.754885,0.875,,,non_riziere,bâti,0,0,non_riziere
+50,747995.0,7923415.0,riziere,tanety,47.352453,-18.766093,0.095,,,non_riziere,herbe et arbres épars,0,0,non_riziere
+51,746705.0,7921865.0,riziere,riziere,47.340417,-18.780244,0.995,,,riziere,parcelles plates avec diguettes,1,1,riziere
+52,748165.0,7923855.0,riziere,tanety,47.35401,-18.7621,0.585,,,riziere,parcelles plates avec diguettes,1,1,riziere
+53,749285.0,7923415.0,non_riziere,bois,47.364682,-18.765939,0.34,,,non_riziere,bois,1,1,non_riziere
+54,749395.0,7921995.0,riziere,tanety,47.365904,-18.778749,0.2,,,non_riziere,jardins et rangées d'arbres,0,0,non_riziere
+55,747325.0,7924665.0,riziere,bati_sol_nu,47.345946,-18.754885,0.005,,,non_riziere,bâti,0,0,non_riziere
 56,747255.0,7923005.0,non_riziere,tanety,47.345489,-18.769884,0.005,,,non_riziere,herbe,1,1,non_riziere
-57,748155.0,7924135.0,riziere,tanety,47.35388,-18.759572,1.0,,,riziere,parcelles plates avec diguettes,1,1,riziere
-58,749155.0,7921985.0,riziere,tanety,47.36363,-18.778868,0.9,,,non_riziere,champs secs autour des maisons,0,0,non_riziere
-59,748005.0,7924385.0,non_riziere,bati_sol_nu,47.352427,-18.757333,0.22,,,riziere,parcelles plates avec diguettes,0,0,riziere
-60,746745.0,7923815.0,non_riziere,tanety,47.340553,-18.76263,0.0,,,non_riziere,champ rouge et bâtiment,1,1,non_riziere
+57,748155.0,7924135.0,riziere,tanety,47.35388,-18.759572,0.96,,,riziere,parcelles plates avec diguettes,1,1,riziere
+58,749155.0,7921985.0,riziere,tanety,47.36363,-18.778868,0.185,,,non_riziere,champs secs autour des maisons,0,0,non_riziere
+59,748005.0,7924385.0,non_riziere,bati_sol_nu,47.352427,-18.757333,0.995,,,riziere,parcelles plates avec diguettes,0,0,riziere
+60,746745.0,7923815.0,non_riziere,tanety,47.340553,-18.76263,0.01,,,non_riziere,champ rouge et bâtiment,1,1,non_riziere

@@ -3,5 +3,5 @@ masque MNDWI 2025 (rizière en eau),22.9
 v3 (classe rizière),126.6
 règle de Xiao (≥ 1 image inondée),218.0
 règle stricte (Xiao + chute de VH),57.4
-RF optique seule (seuil 0.45),195.7
-RF optique + radar (seuil 0.5),105.7
+RF optique seule (seuil 0.45) — principale,195.7
+RF optique + radar (seuil 0.5) — annexe,105.7

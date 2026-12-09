@@ -1,0 +1,7 @@
+﻿,"RF optique seule, 40 points"
+points tranchés (rizière prédite / non-rizière prédite),14 / 19
+précision globale,0.912 ± 0.094
+précision rizière (Wilson),0.786 [0.524 ; 0.924] (n = 14)
+rappel rizière,0.805
+surface de rizière sur la carte (ha),195.7
+surface de rizière corrigée (ha),190.9 ± 84.9
