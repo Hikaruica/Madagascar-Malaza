@@ -1,31 +1,31 @@
 ﻿n°,x_utm,y_utm,classe_v3,longitude,latitude,n_inonde,correct,remarque,verdict_claude,raison_claude,verdict_final,proba_rf
 1,747955.0,7922205.0,riziere,47.352226,-18.777025,3,,,1,parcelles plates avec diguettes,1,1.0
-2,746735.0,7923685.0,tanety,47.340475,-18.763805,1,,,0,sol rouge et arbres épars : tanety,0,0.905
+2,746735.0,7923685.0,tanety,47.340475,-18.763805,1,0,,0,sol rouge et arbres épars : tanety,0,0.75
 3,746745.0,7922585.0,riziere,47.340707,-18.773737,7,,,1,parcelles plates avec diguettes,1,1.0
 4,749185.0,7921815.0,bati_sol_nu,47.363936,-18.780399,4,,,1,parcelles plates avec diguettes,1,1.0
 5,746525.0,7922535.0,riziere,47.338627,-18.774215,6,,,1,parcelles plates avec diguettes,1,1.0
-6,746565.0,7924325.0,tanety,47.338784,-18.758046,1,,,?,bordure entre champ clair et sol rouge,?,0.925
-7,749355.0,7922405.0,riziere,47.365473,-18.775051,5,,,1,parcelles plates avec diguettes,1,1.0
-8,749465.0,7924655.0,bati_sol_nu,47.366233,-18.75472,4,,,0,grand bâtiment et sa cour,0,0.885
-9,749305.0,7922635.0,riziere,47.36497,-18.77298,6,,,1,parcelles plates avec diguettes,1,0.99
-10,749185.0,7923035.0,tanety,47.363782,-18.769382,1,,,?,petites parcelles mêlées d'arbres,?,0.975
-11,747615.0,7922425.0,riziere,47.348975,-18.775079,6,,,1,parcelles plates avec diguettes,1,1.0
+6,746565.0,7924325.0,tanety,47.338784,-18.758046,1,0,,?,bordure entre champ clair et sol rouge,0,0.88
+7,749355.0,7922405.0,riziere,47.365473,-18.775051,5,,,1,parcelles plates avec diguettes,1,0.985
+8,749465.0,7924655.0,bati_sol_nu,47.366233,-18.75472,4,0,,0,grand bâtiment et sa cour,0,0.7
+9,749305.0,7922635.0,riziere,47.36497,-18.77298,6,,,1,parcelles plates avec diguettes,1,1.0
+10,749185.0,7923035.0,tanety,47.363782,-18.769382,1,?,,?,petites parcelles mêlées d'arbres,?,0.96
+11,747615.0,7922425.0,riziere,47.348975,-18.775079,6,,,1,parcelles plates avec diguettes,1,0.995
 12,746625.0,7922065.0,riziere,47.339634,-18.778447,8,,,1,parcelles plates avec diguettes,1,1.0
 13,748015.0,7922085.0,riziere,47.35281,-18.778101,4,,,1,parcelles plates avec diguettes,1,1.0
 14,747895.0,7922315.0,riziere,47.351643,-18.776038,8,,,1,parcelles plates avec diguettes,1,1.0
 15,748025.0,7922325.0,riziere,47.352874,-18.775933,6,,,1,parcelles plates avec diguettes,1,1.0
-16,747175.0,7922055.0,bati_sol_nu,47.34485,-18.778472,3,,,1,parcelles plates avec diguettes,1,0.975
+16,747175.0,7922055.0,bati_sol_nu,47.34485,-18.778472,3,,,1,parcelles plates avec diguettes,1,1.0
 17,748205.0,7921895.0,riziere,47.354635,-18.779794,4,,,1,parcelles plates avec diguettes,1,1.0
 18,746855.0,7922275.0,riziere,47.341788,-18.776524,4,,,1,parcelles plates avec diguettes,1,1.0
 19,749345.0,7921905.0,riziere,47.365442,-18.779567,6,,,1,parcelles plates avec diguettes,1,1.0
-20,747995.0,7921975.0,riziere,47.352634,-18.779097,2,,,0,berge de canal avec buissons,0,0.98
+20,747995.0,7921975.0,riziere,47.352634,-18.779097,2,0,,0,berge de canal avec buissons,0,0.97
 21,747125.0,7922315.0,riziere,47.344343,-18.77613,3,,,1,parcelles plates avec diguettes,1,0.995
-22,746525.0,7921905.0,tanety,47.338706,-18.779904,2,,,1,parcelles plates avec diguettes,1,0.99
-23,747455.0,7921905.0,riziere,47.347523,-18.779793,12,,,1,parcelles plates avec diguettes,1,1.0
-24,747315.0,7924415.0,riziere,47.345882,-18.757144,3,,,1,parcelles plates avec diguettes,1,0.995
+22,746525.0,7921905.0,tanety,47.338706,-18.779904,2,,,1,parcelles plates avec diguettes,1,0.98
+23,747455.0,7921905.0,riziere,47.347523,-18.779793,12,,,1,parcelles plates avec diguettes,1,0.995
+24,747315.0,7924415.0,riziere,47.345882,-18.757144,3,,,1,parcelles plates avec diguettes,1,0.99
 25,747185.0,7924185.0,bois,47.344678,-18.759236,1,,,1,parcelles plates avec diguettes,1,0.995
-26,747085.0,7922555.0,riziere,47.343934,-18.773968,2,,,1,parcelles plates avec diguettes,1,0.995
+26,747085.0,7922555.0,riziere,47.343934,-18.773968,2,,,1,parcelles plates avec diguettes,1,1.0
 27,749175.0,7922695.0,tanety,47.36373,-18.772454,4,,,1,parcelles plates avec diguettes,1,1.0
-28,746515.0,7922395.0,riziere,47.33855,-18.77548,4,,,0,lit de la rivière,0,1.0
+28,746515.0,7922395.0,riziere,47.33855,-18.77548,4,0,,0,lit de la rivière,0,1.0
 29,749425.0,7921735.0,riziere,47.366221,-18.781093,5,,,1,parcelles plates avec diguettes,1,1.0
-30,748215.0,7921765.0,bati_sol_nu,47.354746,-18.780967,1,,,?,limite entre tanety rouge et parcelle,?,0.985
+30,748215.0,7921765.0,bati_sol_nu,47.354746,-18.780967,1,?,,?,limite entre tanety rouge et parcelle,?,0.945

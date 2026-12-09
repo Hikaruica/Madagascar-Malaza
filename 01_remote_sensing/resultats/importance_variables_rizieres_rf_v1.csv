@@ -1,0 +1,16 @@
+﻿,importance,source
+vh_min,0.0,radar
+vh_max,0.0,radar
+vh_amplitude,0.0,radar
+vh_mois_min,0.0,radar
+vh_moy,0.0,radar
+vh_et,0.0,radar
+vv_moy,0.0,radar
+vv_et,0.0,radar
+ndvi_p10,0.0,optique
+ndvi_p50,0.0,optique
+ndvi_p90,0.0,optique
+ndvi_amplitude,0.0,optique
+mndwi_max,0.0,optique
+ndvi_diff,0.0,optique
+n_inonde,0.4625,Xiao
