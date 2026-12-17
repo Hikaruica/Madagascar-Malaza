@@ -16,6 +16,8 @@ Le professeur a précisé : ce serait **une erreur grave** de ne travailler que 
 - **En attendant l'inventaire**, Martin peut écrire le code de la P2 sur les sites déjà connus : Malaza et les candidats de `data/sites_possibles.geojson`.
 - **Entraide :** échanger les inventaires de sites avec les autres groupes, avec le même format de colonnes que `sites_inventaire.gpkg`, en citant la source.
 
+**Où en est le projet et ce que tu dois faire maintenant : voir `SUIVI.md`** (mis à jour à chaque étape).
+
 Le reste de ce fichier décrit le cadre initial (Malaza seul) : les méthodes restent valables, à appliquer à l'ensemble des sites.
 
 ## 1. Le projet en bref

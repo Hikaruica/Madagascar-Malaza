@@ -2,6 +2,8 @@
 
 > Ce fichier résume tout. Lis-le à la place de README, BINOME et des plans. N'ouvre un autre fichier que pour un détail précis (la section de ton étape dans `01_remote_sensing/PLAN_SYSTEME_TERRITORIAL.md`, un notebook à réutiliser). Ne relis jamais un fichier déjà lu dans la session.
 
+Avancement et reste à faire : `SUIVI.md`. **Mets `SUIVI.md` à jour à la fin de chaque étape.**
+
 ## Projet
 Master 1 Géomatique, binôme, rendu le **7 janvier 2027**. P1 télédétection : Lou. P2 et P3 : Martin.
 **Sujet :** le **système territorial des sites à fossés autour de Malaza** (Mahitsy, Madagascar). Malaza (18,7681° S – 47,3523° E) = site de référence, double enceinte de ≈ 106 m. **Jamais « Malaza seul ».**
