@@ -1,4 +1,4 @@
-# Suivi du projet – où on en est (mis à jour le 17/12/2026)
+# Suivi du projet – où on en est (mis à jour le 18/12/2026)
 
 > **À lire en reprenant le travail**, par Lou, Martin ou un Claude, après une pause ou quand la limite d'utilisation est atteinte. Le détail des règles est dans `BRIEF_AGENTS.md` ; l'état de chaque production dans `etat_projet.json`.
 
@@ -20,8 +20,8 @@
 - Organisation : sous-agents (`.claude/agents/`), exigence des 80 % de confiance mesurée, `BRIEF_AGENTS.md`, `etat_projet.json`.
 
 ## Ce qui RESTE (P1, Lou), dans l'ordre
-1. **B – inventaire des sites** (sous-agent `detecteur-sites`) : candidats connus dans `data/sites_possibles.geojson` (site 2 à 1,2 km au sud, anneaux des vignettes 28 et 58). Lou confirme seulement les vignettes 0 et « ? ».
-2. **G – rizières et eau sur 6 × 6 km** (sous-agent `rizieres-eau`, en parallèle de B) : tester aussi JRC Global Surface Water pour les plans d'eau / lacs artificiels.
+1. **B – inventaire des sites** (sous-agent `detecteur-sites`, notebook `06_inventaire_sites`) : **produit mais pas fini**. 61 candidats dans `data/sites_candidats.gpkg` (32 « 1 », 17 « ? », 12 « 0 »), planches `planche_sites_candidats_aveugle_0N.png`. Détection automatique (Hough) : précision 1,0 [0,70 ; 1,0] mais rappel 0,28 [0,16 ; 0,45], sous les 80 %. Les anneaux de NDVI (Sentinel-2, 10 m) ne trouvent rien. Reste : Lou confirme les 0 et les « ? », une nouvelle approche pour le rappel, puis le `verificateur`, puis `data/sites_inventaire.gpkg`.
+2. **G – rizières et eau sur 6 × 6 km** (sous-agent `rizieres-eau`, notebook `05_rizieres_eau_systeme`) : **produit, chiffres PROVISOIRES**, sous-agent encore en cours le 18/12 à 00 h 39. Rizières : 869 ha sur la carte, 834 ha [715 ; 953] corrigés, précision 0,97 [0,94 ; 1,0] (103 points lus par Claude seul). Eau permanente : 0 ha ; 23 plans d'eau candidats (`data/plans_eau_candidats.gpkg`). Reste : relecture des 120 points (vérificateur ou Lou) puis `publier_final()`, confirmation des plans d'eau par Lou, puis le `verificateur`.
 3. **C – formes**, **D – spectre et usages**, **E – typologie**.
 4. **F – livraison à Martin** (`data/sites_inventaire.gpkg` + mise à jour de `BINOME.md`).
 5. **Rangement** (étape 8 de `PLAN_AMELIORATIONS.md`) puis **rédaction de la P1**.
