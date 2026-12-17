@@ -17,14 +17,15 @@
   - évolution 2010-2025 (11 photos Wayback) : champs qui avancent, arbres coupés ;
   - relief : replat ≈ 1 355 m, bas-fond 70 m plus bas à 300 m au sud.
 - **Étape A du nouveau plan** : zone du système, **6 × 6 km** (`data/zone_systeme.geojson`, notebook `04_zone_systeme`), acceptée par le vérificateur.
+- **Étape G – rizières et eau sur 6 × 6 km** (notebook `05_rizieres_eau_systeme`) : **acceptée par le vérificateur** (commit 3636aba). Rizières : 869,4 ha sur la carte, **851,2 ha [731,7 ; 970,8]** corrigés (Stehman) ; précision globale **0,975 [0,942 ; 1,0]** sur 100 points où le producteur et le vérificateur (lecture à l'aveugle) concordent. Eau permanente : 0 ha (confirmé par JRC, WorldCover, Dynamic World, OSM) ; 23 plans d'eau candidats (`data/plans_eau_candidats.gpkg`). Facultatif pour Lou : trancher les 20 « ? » (colonne `correct_lou`) et les plans d'eau n° 16, 18, 19, 22, 23.
 - Organisation : sous-agents (`.claude/agents/`), exigence des 80 % de confiance mesurée, `BRIEF_AGENTS.md`, `etat_projet.json`.
 
 ## Ce qui RESTE (P1, Lou), dans l'ordre
 1. **B – inventaire des sites** (sous-agent `detecteur-sites`, notebook `06_inventaire_sites`) : **produit mais pas fini**. 61 candidats dans `data/sites_candidats.gpkg` (32 « 1 », 17 « ? », 12 « 0 »), planches `planche_sites_candidats_aveugle_0N.png`. Détection automatique (Hough) : précision 1,0 [0,70 ; 1,0] mais rappel 0,28 [0,16 ; 0,45], sous les 80 %. Les anneaux de NDVI (Sentinel-2, 10 m) ne trouvent rien. Reste : Lou confirme les 0 et les « ? », une nouvelle approche pour le rappel, puis le `verificateur`, puis `data/sites_inventaire.gpkg`.
-2. **G – rizières et eau sur 6 × 6 km** (sous-agent `rizieres-eau`, notebook `05_rizieres_eau_systeme`) : **produit, chiffres PROVISOIRES**, sous-agent encore en cours le 18/12 à 00 h 39. Rizières : 869 ha sur la carte, 834 ha [715 ; 953] corrigés, précision 0,97 [0,94 ; 1,0] (103 points lus par Claude seul). Eau permanente : 0 ha ; 23 plans d'eau candidats (`data/plans_eau_candidats.gpkg`). Reste : relecture des 120 points (vérificateur ou Lou) puis `publier_final()`, confirmation des plans d'eau par Lou, puis le `verificateur`.
-3. **C – formes**, **D – spectre et usages**, **E – typologie**.
-4. **F – livraison à Martin** (`data/sites_inventaire.gpkg` + mise à jour de `BINOME.md`).
-5. **Rangement** (étape 8 de `PLAN_AMELIORATIONS.md`) puis **rédaction de la P1**.
+   Le vérificateur a rendu `bloque` pour la détection automatique (3 approches différentes, rappel 0,28) ; précision de la liste relue par lui : 0,91 [0,78 ; 0,97]. **Décision de Lou attendue** : (a) balayage à l'œil comme méthode principale, mesure = liste relue par une autre personne ; (b) inventaires de Gadal ou d'Accima ; ou les deux.
+2. **C – formes**, **D – spectre et usages**, **E – typologie**.
+3. **F – livraison à Martin** (`data/sites_inventaire.gpkg` + mise à jour de `BINOME.md`).
+4. **Rangement** (étape 8 de `PLAN_AMELIORATIONS.md`) puis **rédaction de la P1**.
 - Abandonné faute de temps : TerrSet, Planet NICFI.
 - Toujours en attente : images Pléiades (Alexis).
 
@@ -32,7 +33,7 @@
 - `git pull`, puis lire **`BINOME.md`, section 0** (changement de cadre). Donner `BINOME.md` à son Claude.
 - **Dès maintenant**, sans attendre l'inventaire complet : écrire le code de la P2 avec Malaza et les candidats de `data/sites_possibles.geojson` ; commencer la P3 (classes et relations du système : site, enceinte, `emboîtéDans`, vallée, rizière, source, village ; `contrôle`, `domine`, `alimente`).
 - **P2 = l'organisation territoriale** : répartition des sites (plus proche voisin, Ripley, DBSCAN), territoire de chaque site (zones d'influence, temps de marche), **nombre de vallées rizicoles contrôlées par chaque site**, sources probables tirées du relief, visibilité, comparaison avec le hasard.
-- **Données à utiliser** : `data/rasters_p1/riziere_rf_optique_2022_2025.tif` (surface à citer : 175 ha [125 ; 237]) puis la version 6 × 6 km quand elle sera livrée ; MNT et pente ; cours d'eau OpenStreetMap.
+- **Données à utiliser** : `data/rasters_p1/riziere_rf_optique_2022_2025.tif` (surface à citer : 175 ha [125 ; 237]) puis la version 6 × 6 km, désormais validée : `data/rasters_p1/riziere_rf_optique_systeme.tif` (surface à citer : 851 ha [732 ; 971]) ; MNT et pente ; cours d'eau OpenStreetMap.
 - **Prévenir Lou** si un résultat de P2 dépend des rizières de versant (mal détectées).
 
 ## Pour tous
