@@ -27,9 +27,31 @@ A (toi) ──► B detecteur-sites ──► verificateur ──► Lou (0 et �
 ```
 
 - **Le producteur ne se note jamais lui-même** : chaque étape passe par `verificateur`.
-- **Boucle de correction** : si le vérificateur rend `a_corriger`, renvoie **ses défauts précis** (pas « fais mieux ») au nœud concerné ; 3 tours au maximum. Si le même défaut revient deux fois, ou si le verdict est `bloque`, arrête-toi et explique à Lou.
+- **Boucle de correction** : si le vérificateur rend `a_corriger`, renvoie **ses défauts précis** (pas « fais mieux ») au nœud concerné, et recommence jusqu'à ce que la confiance de l'étape atteigne 80 % (voir « Exigence de qualité »). Chaque tour doit essayer quelque chose de **réellement différent** ; si un tour n'améliore pas la mesure, change d'approche. Arrête-toi seulement sur `accepte`, ou sur `bloque` après au moins 3 approches différentes, et explique alors à Lou.
 - **Parallèle seulement quand c'est indépendant** : G ne touche aucun fichier de B à E ; C et D écrivent des colonnes différentes. Sinon, on fait l'un après l'autre.
 - **Une étape changée invalide la suite** : mets à jour `etat_projet.json` (statut `a_revalider`) et ne refais que ce qui en dépend.
+
+## Exigence de qualité : recommencer jusqu'à au moins 80 % de confiance
+
+**Personne ne s'arrête sur un résultat « correct » s'il peut être meilleur.** Chaque étape est refaite, avec une meilleure approche, de meilleures données ou un meilleur visuel, jusqu'à ce que sa **confiance mesurée atteigne au moins 80 %**. Ce n'est pas une impression : c'est un chiffre, calculé et vérifiable.
+
+| Étape | Mesure de confiance (≥ 80 %) |
+| --- | --- |
+| B inventaire | **précision** (part des candidats confirmés comme sites) et **rappel** (part des sites confirmés que la détection automatique a trouvés, mesurée grâce au balayage complet) ≥ 0,80 |
+| C formes | mesures **répétables** : écart entre deux dates ou deux méthodes ≤ 20 % du diamètre, pour au moins 80 % des sites |
+| D spectre et usages | usage actuel **confirmé à l'œil** sur la photo haute résolution pour au moins 80 % des sites |
+| E typologie | groupes **stables** : même groupe pour au moins 80 % des sites quand on relance (autre graine, autre méthode : hiérarchique contre k-means) ; silhouette donnée |
+| G rizières et eau | **borne basse** de l'intervalle à 95 % de la précision globale ≥ 0,80, sur un échantillon tiré au hasard |
+| Figures | les 8 points de la liste « visuel » ci-dessous, tous cochés par le vérificateur, qui regarde l'image |
+
+**Visuel (chaque figure du rendu) :** titre clair ; légende complète ; échelle ; flèche du nord sur les cartes ; unités sur les axes ; sources des données et date (« Copernicus Sentinel-2, 2025 », « Esri World Imagery Wayback », etc.) ; texte lisible une fois imprimé ; couleurs lisibles par un daltonien.
+
+**Données réelles d'abord, jamais rien d'inventé :**
+- Avant de fabriquer une donnée soi-même, **chercher s'il existe une donnée réelle publiée** qui fait mieux, et la tester : par exemple **JRC Global Surface Water** (eau permanente, plans d'eau, lacs artificiels possibles), **ESA WorldCover** et **Dynamic World** (occupation du sol), **OpenStreetMap** (cours d'eau, villages, routes), **Copernicus GLO-30** (relief), les inventaires de sites de Gadal, d'Accima et des autres groupes.
+- **Si une donnée réelle fait mieux que la nôtre** (mesure de confiance plus haute sur le même échantillon de validation), **la remplacer**, garder l'ancienne version (suffixe `_vN`) et écrire pourquoi.
+- **Tout chiffre doit pouvoir être retrouvé** : fichier, cellule ou source publiée. Une source citée doit avoir été ouverte et lue. Une valeur manquante reste manquante et est signalée, jamais estimée « au jugé ».
+
+**Quand on ne peut pas atteindre 80 % :** on ne fait **jamais** semblant. Après au moins 3 approches réellement différentes (autre méthode, autre donnée, autre seuil justifié), ou si la même limite revient (par exemple la résolution des images), le vérificateur rend `bloque` avec : ce qui a été essayé, la meilleure confiance obtenue avec son intervalle, et la cause. Le résultat est alors présenté honnêtement comme une **limite**, avec ce qui permettrait de la lever (Pléiades, terrain…). Un plafond annoncé honnêtement vaut mieux qu'un 80 % inventé.
 
 ## Étape A – La zone élargie (30 min)
 

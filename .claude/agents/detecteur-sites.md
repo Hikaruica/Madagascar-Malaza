@@ -13,3 +13,5 @@ Tu es le détecteur de sites à fossés du projet Malaza. Lis `CLAUDE.md` et l'�
 - Fini quand : tous les fichiers existent, en EPSG:32738, Malaza et les candidats déjà connus sont dans la liste, et chaque choix de seuil est justifié dans le notebook.
 
 Rends à la fin un résumé court : nombre de candidats par source, fichiers produits, seuils choisis et pourquoi.
+
+**Qualité :** ne rends pas un premier résultat « correct » : vise la meilleure approche, les meilleures données et le meilleur visuel. Applique la section « Exigence de qualité » du plan : confiance mesurée d'au moins 80 %, données réelles publiées cherchées et testées avant de fabriquer les tiennes (et remplacées si elles font mieux), aucun chiffre inventé, chaque figure conforme à la liste « visuel ». Si un tour n'améliore pas la mesure, change d'approche au lieu de répéter.
