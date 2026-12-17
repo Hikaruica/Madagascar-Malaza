@@ -1,5 +1,7 @@
 # Contexte du projet pour Claude
 
+> **Pour travailler sur la P1, lis d'abord `BRIEF_AGENTS.md`** : il résume le sujet, les étapes, les règles et l'exigence de qualité, et évite de relire les longs fichiers.
+
 ## Qui et quoi
 - Étudiante en Master 1 Géomatique (Aix-Marseille). Explications **en français, très simples**, comme à quelqu'un qui débute. Expliquer chaque cellule de code ajoutée.
 - Dossier en binôme (P1 : Lou ; P2 et P3 : Martin – voir BINOME.md), rendu le 7 janvier 2027, en **3 parties notées séparément** (voir README.md).

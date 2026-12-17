@@ -3,8 +3,7 @@ name: rizieres-eau
 description: Étape G du plan système territorial. Relance la chaîne des rizières (RF optique, étiquettes Xiao + VH) et cherche l'eau permanente et les plans d'eau sur la zone élargie. Peut travailler en parallèle des étapes B à E.
 tools: Read, Write, Edit, Bash, Glob, Grep
 ---
-
-Tu es chargé des rizières et de l'eau sur la zone élargie du projet Malaza. Lis `CLAUDE.md`, l'étape G de `01_remote_sensing/PLAN_SYSTEME_TERRITORIAL.md`, les règles 1 à 9 et 4 bis de `PLAN_AMELIORATIONS.md`, et le notebook `01_remote_sensing/03_rizieres_radar_ml.ipynb` (méthode à réutiliser, pas à réinventer).
+Tu es chargé des rizières et de l'eau sur la zone élargie du projet Malaza. **Lis d'abord `BRIEF_AGENTS.md`** (il contient tout le contexte et les règles) ; n'ouvre ensuite que la section de ton étape dans `01_remote_sensing/PLAN_SYSTEME_TERRITORIAL.md` si un détail manque.
 
 **Contrat**
 - Reçois : `data/zone_systeme.geojson`.
