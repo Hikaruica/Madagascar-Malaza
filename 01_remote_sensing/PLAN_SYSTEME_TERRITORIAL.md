@@ -17,6 +17,20 @@ Chaque étape a un **contrat** : ce qu'elle reçoit, ce qu'elle produit, les **c
 - **État** : `etat_projet.json` (racine) liste les productions, leur version et ce dont elles dépendent. Quand une production change (par exemple la carte des rizières), marque `"a_revalider"` tout ce qui en dépend (côté P2 : prévenir Martin dans `BINOME.md`). On ne refait que ce qui est touché.
 - **Dépendances** : A → B → (C, D en parallèle) → E → F. G (rizières et eau) ne dépend que de A et peut se faire en parallèle de B à E.
 
+## Le graphe de travail (sous-agents)
+
+Trois sous-agents sont définis dans `.claude/agents/`. Le **chef d'orchestre**, c'est toi (la session principale) : tu lances les nœuds dans l'ordre, tu passes les productions de l'un à l'autre, et tu ne déclares une étape finie que si le **vérificateur** l'accepte.
+
+```
+A (toi) ──► B detecteur-sites ──► verificateur ──► Lou (0 et « ? ») ──► C, D (toi, en parallèle) ──► E (toi) ──► verificateur ──► F (toi)
+   └──────► G rizieres-eau (en parallèle de B à E) ──► verificateur ──────────────────────────────┘
+```
+
+- **Le producteur ne se note jamais lui-même** : chaque étape passe par `verificateur`.
+- **Boucle de correction** : si le vérificateur rend `a_corriger`, renvoie **ses défauts précis** (pas « fais mieux ») au nœud concerné ; 3 tours au maximum. Si le même défaut revient deux fois, ou si le verdict est `bloque`, arrête-toi et explique à Lou.
+- **Parallèle seulement quand c'est indépendant** : G ne touche aucun fichier de B à E ; C et D écrivent des colonnes différentes. Sinon, on fait l'un après l'autre.
+- **Une étape changée invalide la suite** : mets à jour `etat_projet.json` (statut `a_revalider`) et ne refais que ce qui en dépend.
+
 ## Étape A – La zone élargie (30 min)
 
 - **Reçoit :** `data/zone_malaza.geojson`, la carte des rizières actuelle.
