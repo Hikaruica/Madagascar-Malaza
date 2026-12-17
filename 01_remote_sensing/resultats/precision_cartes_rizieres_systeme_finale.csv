@@ -1,0 +1,7 @@
+﻿,statut,surface_carte_ha,precision_globale,pg_ic95_bas,pg_ic95_haut,pg_ic95_haut_coupe,pg_boot_bas,pg_boot_haut,precision_riziere,pr_ic95_bas,pr_ic95_haut,rappel_riziere,ra_ic95_bas,ra_ic95_haut
+"RF optique, zone 6 × 6 km (carte de l'étape G)",final,869.4,0.975,0.942,1,True,0.935,1.0,0.961,0.902,1.0,0.934,0.818,1.0
+Règle de Xiao (≥ 1 image inondée),final,1030.8,0.975,0.942,1,True,0.937,1.0,0.98,0.935,1.0,0.914,0.783,1.0
+Rizières sûres (Xiao + chute de VH),final,276.6,0.881,0.836,0.925,False,0.836,0.923,1.0,1.0,1.0,0.495,0.362,0.646
+OpenStreetMap (crop=rice),final,845.2,0.905,0.854,0.957,False,0.845,0.955,0.847,0.667,1.0,0.733,0.604,0.85
+ESA WorldCover 2021 (cultures),final,1823.0,0.661,0.552,0.769,False,0.546,0.771,0.409,0.33,0.519,0.981,0.936,1.0
+Dynamic World 2022-2025 (cultures ou végétation inondée),final,419.8,0.845,0.801,0.888,False,0.8,0.887,1.0,1.0,1.0,0.343,0.218,0.489

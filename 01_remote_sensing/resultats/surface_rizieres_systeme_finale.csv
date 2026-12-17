@@ -1,0 +1,11 @@
+﻿,valeur
+statut des chiffres,final
+estimateur,"Stehman (2014), strates = carte préliminaire ; erreur type de la surface : Olofsson et al. (2014, éq. 10)"
+points tirés / tranchés (sans les « ? »),120 / 100
+points tranchés par strate (rizière / non-rizière),51 / 49
+poids des strates W (rizière / non-rizière),0.230 / 0.770
+strate rizière : part de vraies rizières (Wilson),0.961 [0.868 ; 0.989] (n = 51)
+strate non-rizière : part de non-rizières (Wilson),0.980 [0.893 ; 0.996] (n = 49)
+surface de rizière sur la carte (ha),869.4
+surface de rizière corrigée (ha) [IC 95 %],851.2 [731.7 ; 970.8]
+part de la zone en rizière (corrigée),23.6% ± 3.3%
