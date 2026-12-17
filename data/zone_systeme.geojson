@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "zone_systeme",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::32738" } },
+"features": [
+{ "type": "Feature", "properties": { "nom": "Zone du système territorial de Malaza (6 x 6 km)" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 750975.888840622967109, 7926193.030610334128141 ], [ 750975.888840622967109, 7920193.030610334128141 ], [ 744975.888840622967109, 7920193.030610334128141 ], [ 744975.888840622967109, 7926193.030610334128141 ], [ 750975.888840622967109, 7926193.030610334128141 ] ] ] } }
+]
+}

@@ -6,7 +6,7 @@
     "zone_malaza": {"fichier": "data/zone_malaza.geojson", "version": "v2", "statut": "valide", "depend_de": []},
     "classification_v3": {"fichier": "data/rasters_p1/classification_rf_v3_2025.tif", "version": "v3", "statut": "valide", "depend_de": ["zone_malaza"]},
     "rizieres_malaza": {"fichier": "data/rasters_p1/riziere_rf_optique_2022_2025.tif", "version": "v3", "statut": "valide", "depend_de": ["zone_malaza"], "note": "175 ha [125 ; 237], 100 points au hasard"},
-    "zone_systeme": {"fichier": "data/zone_systeme.geojson", "version": null, "statut": "a_faire", "depend_de": ["zone_malaza"]},
+    "zone_systeme": {"fichier": "data/zone_systeme.geojson", "version": "v1", "statut": "valide", "depend_de": ["zone_malaza"], "note": "carré 6 x 6 km centré sur Malaza (36 km²), notebook 04_zone_systeme, vérificateur : accepte 6/6"},
     "inventaire_sites": {"fichier": "data/sites_inventaire.gpkg", "version": null, "statut": "a_faire", "depend_de": ["zone_systeme"]},
     "criteres_morphologiques": {"fichier": "data/sites_inventaire.gpkg", "version": null, "statut": "a_faire", "depend_de": ["inventaire_sites"]},
     "criteres_spectraux_usages": {"fichier": "data/sites_inventaire.gpkg", "version": null, "statut": "a_faire", "depend_de": ["inventaire_sites", "classification_v3", "rizieres_systeme"]},
