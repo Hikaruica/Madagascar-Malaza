@@ -1,4 +1,4 @@
-# Madagascar – Malaza : site à fossés, eau et rizières
+# Madagascar – Le système territorial des sites à fossés autour de Malaza : eau et rizières
 
 Dossier en binôme – Master 1 Géomatique (GMS), Aix-Marseille Université, 2026-2027.
 Rendu : 7 janvier 2027.
@@ -6,22 +6,33 @@ Rendu : 7 janvier 2027.
 ## Sujet
 
 Les **sites à fossés** des Hautes Terres de Madagascar sont d'anciens villages fortifiés entourés de fossés.
-Ce dossier étudie un seul site : **Malaza**, éperon barré près de Mahitsy, au nord-ouest d'Antananarivo
-(centre de l'enceinte : 18,7681° S – 47,3523° E, repéré sur Sentinel-2 à ±15 m), occupé du XIIIe-XIVe au XIXe siècle.
+Ils ne fonctionnent pas isolément : ils forment une **organisation territoriale** qui contrôle les villages,
+les espaces rizicoles et, pour certains, les ressources en eau (sources, parfois lacs artificiels).
+
+Ce dossier étudie **l'ensemble des sites à fossés autour de Malaza** (secteur de Mahitsy, au nord-ouest d'Antananarivo).
+**Malaza** (centre de l'enceinte : 18,7681° S – 47,3523° E, occupé du XIIIe-XIVe au XIXe siècle) sert de **site de référence** :
+c'est une double enceinte (anneaux emboîtés), étudiée en détail.
 
 **Approche :** géoarchéologie, avec un angle environnemental (l'eau).
 
-**Question :** la position de Malaza s'explique-t-elle par le contrôle de l'eau et des rizières ?
-Elle reprend l'hypothèse 1 du modèle d'organisation spatiale de Sébastien Gadal (programme MADINTER),
-complétée par l'hypothèse 3 sur la disparition des forêts.
+**Question :** comment les sites à fossés autour de Malaza s'organisent-ils pour contrôler l'eau et les rizières ?
+- quels **critères spectraux et morphologiques** (« hyper-paramètres ») permettent de les repérer, de les classer et de décrire leurs usages passés et actuels ?
+- sites **emboîtés** (« poupées russes ») ou **uniques**, et **combien de vallées rizicoles** chacun contrôle-t-il (une à trois) ?
+
+Elle reprend les hypothèses du modèle d'organisation spatiale de Sébastien Gadal (programme MADINTER) :
+l'hypothèse 1 (les sources expliquent l'emplacement des sites), et en discussion les hypothèses 3 (forêts) et 4 (urbanisation).
+
+**Changement de cadre (17 décembre 2026) :** le dossier portait d'abord sur Malaza seul. Il s'élargit au système de sites,
+après l'indication du professeur qu'un site isolé ne permet pas d'étudier une organisation territoriale.
+Le travail fait sur Malaza (rizières, signature, forme, évolution) reste la base de la partie 1.
 
 ## Les 3 parties (une par cours, notées séparément)
 
 | Dossier | Cours | Contenu | Rendu |
 | --- | --- | --- | --- |
-| [`01_remote_sensing/`](01_remote_sensing/) | Remote sensing | Sentinel-2 (saison sèche / humide, 2017-2025), photos haute résolution Esri Wayback (2010-2025), MNT ; NDVI, MNDWI ; classification ; signature et évolution du site ; mesure de l'enceinte | Cartes, matrice de confusion, série d'images, mesures |
-| [`02_geodata_processing/`](02_geodata_processing/) | Geodata processing | Distances à l'eau et aux rizières, altitude, pente, visibilité ; comparaison avec des points aléatoires ; unités S1-S4 | Notebook + graphiques |
-| [`03_geographic_knowledge/`](03_geographic_knowledge/) | Geographic knowledge | Ontologie du modèle de Gadal (classes, relations), graphe rempli avec Malaza, requêtes SPARQL | Schéma + fichier Turtle/OWL + requêtes |
+| [`01_remote_sensing/`](01_remote_sensing/) | Remote sensing | Inventaire des sites à fossés ; critères spectraux et morphologiques ; usages actuels ; typologie ; carte des rizières et de l'eau ; Malaza en détail (signature, forme, évolution) | Inventaire, cartes, matrices de confusion, typologie |
+| [`02_geodata_processing/`](02_geodata_processing/) | Geodata processing | Organisation territoriale : répartition des sites, territoire et vallées contrôlées par chaque site, sources probables, visibilité, comparaison avec le hasard | Notebook + graphiques + cartes |
+| [`03_geographic_knowledge/`](03_geographic_knowledge/) | Geographic knowledge | Ontologie du système territorial (classes, relations : contrôle, domine, emboîté dans, alimente), graphe rempli avec tous les sites, requêtes SPARQL | Schéma + fichier Turtle/OWL + requêtes |
 
 P1 fournit les données, P2 les mesure, P3 les organise en connaissances.
 

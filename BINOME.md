@@ -4,6 +4,20 @@
 
 ---
 
+## 0. IMPORTANT – Changement de cadre (17 décembre 2026)
+
+Le professeur a précisé : ce serait **une erreur grave** de ne travailler que sur un site. Il faut étudier **un ensemble de sites à fossés formant une organisation territoriale** : contrôle des villages, des espaces rizicoles et des ressources en eau (sources, parfois lacs artificiels). Certains sites sont **emboîtés** (« poupées russes »), d'autres **uniques** et contrôlent **une à trois vallées rizicoles**. Il faut des **critères spectraux et morphologiques** pour les repérer, les classer et décrire leurs usages passés et actuels. Il ne répondra à aucune question : **nos choix doivent être argumentés**. Il encourage l'entraide entre groupes.
+
+**Ce que ça change :**
+- **Nouvelle question :** comment les sites à fossés autour de Malaza s'organisent-ils pour contrôler l'eau et les rizières ? Malaza devient le **site de référence** (c'est une double enceinte).
+- **P1 (Lou)** : inventaire des sites sur une zone élargie, critères de chaque site, usages actuels, typologie, rizières et eau sur la zone élargie. Livraison prévue : `data/sites_inventaire.gpkg` (un point par site + ses caractères) et les rasters élargis dans `data/rasters_p1/`.
+- **P2 (Martin)** : l'**organisation territoriale** : répartition des sites (plus proche voisin, Ripley, DBSCAN), territoire de chaque site (zones d'influence, temps de marche), **nombre de vallées rizicoles contrôlées par chaque site**, sources probables tirées du relief, visibilité, comparaison avec le hasard. Les étapes de la section 3 restent valables, mais pour **tous** les sites.
+- **P3 (Martin)** : l'ontologie du **système** : sites, enceintes emboîtées (`emboîtéDans`), vallées, rizières, sources, villages ; relations `contrôle`, `domine`, `alimente`. Requêtes possibles : « quels sites contrôlent plus d'une vallée ? », « quels sites sont emboîtés ? », « quelles sources sont dans le territoire d'un site emboîté ? ».
+- **En attendant l'inventaire**, Martin peut écrire le code de la P2 sur les sites déjà connus : Malaza et les candidats de `data/sites_possibles.geojson`.
+- **Entraide :** échanger les inventaires de sites avec les autres groupes, avec le même format de colonnes que `sites_inventaire.gpkg`, en citant la source.
+
+Le reste de ce fichier décrit le cadre initial (Malaza seul) : les méthodes restent valables, à appliquer à l'ensemble des sites.
+
 ## 1. Le projet en bref
 
 - **Dossier en binôme**, Master 1 Géomatique (GMS), Aix-Marseille Université. **Rendu le 7 janvier 2027.**
@@ -13,7 +27,7 @@
 - **Site étudié : uniquement Malaza**, un site à fossés (ancien village fortifié en éperon barré) près de Mahitsy, à environ 30 km au nord-ouest d'Antananarivo. Centre de l'enceinte : 18,7681° S – 47,3523° E (repéré sur Sentinel-2, ±15 m ; à confirmer sur Pléiades). Occupé du XIIIe-XIVe au XIXe siècle, avec trois coffres funéraires.
 
 **La question commune aux 3 parties :**
-> *Le site à fossés de Malaza est-il placé pour contrôler l'eau et les rizières ?*
+> *Comment les sites à fossés autour de Malaza s'organisent-ils pour contrôler l'eau et les rizières ?* (avant le 17/12 : « Malaza est-il placé pour contrôler l'eau et les rizières ? »)
 
 Elle teste l'**hypothèse 1** du modèle de Sébastien Gadal (programme CNRS MADINTER) : les sources d'eau expliquent l'emplacement des sites « seigneuriaux » en hauteur. L'**hypothèse 3** (la disparition des forêts) sert de piste de discussion.
 

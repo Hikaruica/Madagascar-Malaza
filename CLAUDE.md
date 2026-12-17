@@ -3,12 +3,13 @@
 ## Qui et quoi
 - Étudiante en Master 1 Géomatique (Aix-Marseille). Explications **en français, très simples**, comme à quelqu'un qui débute. Expliquer chaque cellule de code ajoutée.
 - Dossier en binôme (P1 : Lou ; P2 et P3 : Martin – voir BINOME.md), rendu le 7 janvier 2027, en **3 parties notées séparément** (voir README.md).
-- Zone : **exclusivement le site de Malaza** (près de Mahitsy, centre de l'enceinte ≈ 18,7681° S – 47,3523° E, repéré sur Sentinel-2 à ±15 m).
-- Question : la position de Malaza s'explique-t-elle par le contrôle de l'eau et des rizières ? (modèle de Gadal, hypothèses 1 et 3).
+- Zone : **l'ensemble des sites à fossés autour de Malaza** (secteur de Mahitsy). Malaza (centre de l'enceinte ≈ 18,7681° S – 47,3523° E) est le site de référence, étudié en détail. Changement de cadre le 17/12/2026 : ne jamais revenir à « Malaza seul ».
+- Question : comment les sites à fossés autour de Malaza s'organisent-ils pour contrôler l'eau et les rizières ? Critères spectraux et morphologiques pour les repérer, classer, décrire leurs usages ; sites emboîtés ou uniques ; vallées contrôlées (modèle de Gadal, hypothèse 1 ; 3 et 4 en discussion).
+- Plan de travail actuel : `01_remote_sensing/PLAN_SYSTEME_TERRITORIAL.md` (remplace les étapes 2 à 7 de `PLAN_AMELIORATIONS.md`, dont les règles de décision restent valables).
 
 ## Conventions
 - Projection de travail : **UTM 38S (EPSG:32738)** ; données d'entrée en WGS84 (EPSG:4326).
-- Zone d'étude : `data/zone_malaza.geojson` (provisoire tant que le contour n'est pas vérifié).
+- Zone d'étude : `data/zone_malaza.geojson` (3 × 3 km, travail initial) ; zone élargie : `data/zone_systeme.geojson` (créée à l'étape A du plan).
 - Saisons Sentinel-2 : sèche = juillet-septembre ; humide = janvier-mars.
 - Python : environnement conda `gms` (geopandas, rasterio, matplotlib) ; Earth Engine via `earthengine-api` + `geemap`.
 - Pas d'images lourdes dans le dépôt : uniquement code, petites données vectorielles, figures PNG.

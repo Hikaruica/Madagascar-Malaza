@@ -1,0 +1,19 @@
+{
+  "mis_a_jour": "2026-12-17",
+  "cadre": "système territorial des sites à fossés autour de Malaza (depuis le 17/12/2026)",
+  "regle": "quand une production change, toutes celles qui en dépendent passent à 'a_revalider'",
+  "productions": {
+    "zone_malaza": {"fichier": "data/zone_malaza.geojson", "version": "v2", "statut": "valide", "depend_de": []},
+    "classification_v3": {"fichier": "data/rasters_p1/classification_rf_v3_2025.tif", "version": "v3", "statut": "valide", "depend_de": ["zone_malaza"]},
+    "rizieres_malaza": {"fichier": "data/rasters_p1/riziere_rf_optique_2022_2025.tif", "version": "v3", "statut": "valide", "depend_de": ["zone_malaza"], "note": "175 ha [125 ; 237], 100 points au hasard"},
+    "zone_systeme": {"fichier": "data/zone_systeme.geojson", "version": null, "statut": "a_faire", "depend_de": ["zone_malaza"]},
+    "inventaire_sites": {"fichier": "data/sites_inventaire.gpkg", "version": null, "statut": "a_faire", "depend_de": ["zone_systeme"]},
+    "criteres_morphologiques": {"fichier": "data/sites_inventaire.gpkg", "version": null, "statut": "a_faire", "depend_de": ["inventaire_sites"]},
+    "criteres_spectraux_usages": {"fichier": "data/sites_inventaire.gpkg", "version": null, "statut": "a_faire", "depend_de": ["inventaire_sites", "classification_v3", "rizieres_systeme"]},
+    "typologie": {"fichier": "01_remote_sensing/resultats/typologie.csv", "version": null, "statut": "a_faire", "depend_de": ["criteres_morphologiques", "criteres_spectraux_usages"]},
+    "rizieres_systeme": {"fichier": "data/rasters_p1/riziere_rf_optique_systeme.tif", "version": null, "statut": "a_faire", "depend_de": ["zone_systeme"]},
+    "eau_systeme": {"fichier": "data/rasters_p1/eau_permanente_systeme.tif", "version": null, "statut": "a_faire", "depend_de": ["zone_systeme"]},
+    "P2_organisation_territoriale": {"fichier": "02_geodata_processing/", "version": null, "statut": "a_faire", "depend_de": ["inventaire_sites", "typologie", "rizieres_systeme", "eau_systeme"], "responsable": "Martin"},
+    "P3_ontologie": {"fichier": "03_geographic_knowledge/", "version": null, "statut": "a_faire", "depend_de": ["inventaire_sites", "typologie", "P2_organisation_territoriale"], "responsable": "Martin"}
+  }
+}

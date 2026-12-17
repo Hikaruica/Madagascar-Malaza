@@ -16,6 +16,38 @@
      -18.7795
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "nom": "anneau_vignette_28",
+    "statut": "à vérifier",
+    "indice": "anneau visible sur la vignette n° 28 des candidats rizière (centre de la vignette ; l'anneau peut être décalé de quelques dizaines de mètres)",
+    "date_ajout": "2026-12-17"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.352174,
+     -18.780096
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "nom": "anneau_vignette_58",
+    "statut": "à vérifier",
+    "indice": "anneau visible sur la vignette n° 58 des candidats rizière (centre de la vignette ; l'anneau peut être décalé de quelques dizaines de mètres)",
+    "date_ajout": "2026-12-17"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.338106,
+     -18.757061
+    ]
+   }
   }
  ]
 }
