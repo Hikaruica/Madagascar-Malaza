@@ -1,0 +1,25 @@
+{
+ "requete": "[out:json];(nwr[\"historic\"](-18.7955,47.3235,-18.7406,47.3811);nwr[\"archaeological_site\"](-18.7955,47.3235,-18.7406,47.3811););out center tags;",
+ "date": "2026-12-18T00:27:27",
+ "serveur": "https://overpass-api.de/api/interpreter",
+ "reponse": {
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+   "timestamp_osm_base": "2026-12-17T23:26:04Z",
+   "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+   {
+    "type": "node",
+    "id": 2389991765,
+    "lat": -18.7482163,
+    "lon": 47.3454025,
+    "tags": {
+     "historic": "memorial",
+     "name": "26 juin 1960"
+    }
+   }
+  ]
+ }
+}

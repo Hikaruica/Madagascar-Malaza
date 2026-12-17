@@ -1,0 +1,121 @@
+﻿n°,x_utm,y_utm,strate,longitude,latitude,correct_lou,remarque,reference_claude,raison_claude,reference_finale,proba_rf,carte_rf,carte_xiao,carte_osm,reference_verificateur,reference_calcul
+1,750295.0,7920615.0,riziere,47.374611,-18.791102,,,non_riziere,herbe sèche à côté d'une enceinte,?,0.795,riziere,riziere,non_riziere,?,non_riziere
+2,750265.0,7920195.0,riziere,47.37438,-18.794898,,,?,"parcelles pâles en terrasses, en bordure",?,0.29,non_riziere,non_riziere,non_riziere,riziere,?
+3,745385.0,7924855.0,riziere,47.327532,-18.753399,,,riziere,parcelles plates avec diguettes en fond de vallée,?,0.995,riziere,riziere,riziere,riziere,riziere
+4,750325.0,7921055.0,riziere,47.37484,-18.787125,,,riziere,parcelles plates avec diguettes en fond de vallée (légumes de contre-saison à côté),?,0.99,riziere,riziere,non_riziere,riziere,riziere
+5,747495.0,7925725.0,riziere,47.347425,-18.745293,,,riziere,parcelles plates avec diguettes en fond de vallée,?,1.0,riziere,riziere,riziere,riziere,riziere
+6,747905.0,7925045.0,non_riziere,47.351396,-18.751385,,,non_riziere,bourg,?,0.05,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+7,748775.0,7920745.0,non_riziere,47.360184,-18.790111,,,non_riziere,"tanety en herbe sèche, pistes",?,0.165,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+8,750475.0,7921775.0,riziere,47.376171,-18.780605,,,riziere,parcelles plates avec diguettes en fond de vallée,?,0.995,riziere,riziere,non_riziere,riziere,riziere
+9,748225.0,7922755.0,riziere,47.354717,-18.772026,,,riziere,rizières en terrasses,?,0.77,riziere,riziere,riziere,riziere,riziere
+10,746095.0,7924125.0,non_riziere,47.334353,-18.759908,,,non_riziere,"village, arbres et champs rouges",?,0.02,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+11,748505.0,7920965.0,riziere,47.357596,-18.788156,,,riziere,parcelles plates avec diguettes en fond de vallée,?,0.995,riziere,riziere,non_riziere,riziere,riziere
+12,748465.0,7920675.0,non_riziere,47.357253,-18.79078,,,non_riziere,versant avec ravine,?,0.14,non_riziere,non_riziere,riziere,non_riziere,non_riziere
+13,745055.0,7922765.0,riziere,47.324662,-18.772312,,,riziere,parcelle en eau dans la plaine,?,0.775,riziere,riziere,riziere,riziere,riziere
+14,745135.0,7920745.0,riziere,47.325671,-18.790544,,,riziere,parcelles plates avec diguettes en fond de vallée,?,0.995,riziere,riziere,riziere,riziere,riziere
+15,749675.0,7921905.0,non_riziere,47.36857,-18.779528,,,non_riziere,bosquet d'arbres,?,0.01,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+16,745705.0,7923505.0,non_riziere,47.330733,-18.765553,,,non_riziere,arbres en bord de village,?,0.0,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+17,745475.0,7925495.0,non_riziere,47.328306,-18.747609,,,non_riziere,cour de village,?,0.005,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+18,745755.0,7924665.0,riziere,47.331063,-18.755071,,,riziere,parcelles plates avec diguettes en fond de vallée,?,1.0,riziere,riziere,riziere,riziere,riziere
+19,746805.0,7923945.0,non_riziere,47.341106,-18.761449,,,non_riziere,piste et canal sur tanety,?,0.01,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+20,747815.0,7920605.0,non_riziere,47.351099,-18.79149,,,?,berge de ruisseau entre terrasses et sol rouge,?,0.33,non_riziere,riziere,non_riziere,?,?
+21,748025.0,7921515.0,non_riziere,47.352976,-18.783247,,,non_riziere,bâtiments,?,0.01,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+22,746115.0,7925375.0,riziere,47.334387,-18.748617,,,riziere,parcelles plates avec diguettes en fond de vallée,?,1.0,riziere,riziere,riziere,riziere,riziere
+23,746245.0,7922515.0,riziere,47.335975,-18.774429,,,riziere,parcelles plates avec diguettes en fond de vallée (canal à côté),?,0.99,riziere,riziere,riziere,riziere,riziere
+24,748005.0,7925055.0,non_riziere,47.352343,-18.751282,,,non_riziere,bourg,?,0.055,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+25,748535.0,7920375.0,riziere,47.357955,-18.793481,,,?,"pied de versant en herbe, près des parcelles",?,0.54,riziere,non_riziere,non_riziere,?,?
+26,749095.0,7921605.0,riziere,47.363109,-18.782306,,,riziere,parcelles plates avec diguettes en fond de vallée,?,0.995,riziere,riziere,non_riziere,riziere,riziere
+27,746055.0,7925595.0,riziere,47.333791,-18.746638,,,riziere,parcelles plates avec diguettes en fond de vallée,?,0.865,riziere,riziere,riziere,riziere,riziere
+28,746325.0,7923675.0,non_riziere,47.336589,-18.763944,,,riziere,parcelles plates avec diguettes en fond de vallée (légumes de contre-saison à côté),?,0.025,non_riziere,non_riziere,riziere,riziere,riziere
+29,749635.0,7925565.0,non_riziere,47.367729,-18.746482,,,non_riziere,versant en herbe et buissons,?,0.0,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+30,747295.0,7920505.0,non_riziere,47.346181,-18.792455,,,?,"herbe entre bosquets, au bord du ruisseau",?,0.175,non_riziere,non_riziere,non_riziere,non_riziere,?
+31,748735.0,7924845.0,riziere,47.359289,-18.753092,,,?,planches de légumes en lignes en fond de vallée,?,0.995,riziere,riziere,riziere,riziere,?
+32,745605.0,7921415.0,non_riziere,47.330044,-18.784438,,,non_riziere,colline en herbe,?,0.125,non_riziere,non_riziere,non_riziere,?,non_riziere
+33,745105.0,7922185.0,riziere,47.325208,-18.777544,,,riziere,parcelles plates avec diguettes en fond de vallée,?,1.0,riziere,riziere,riziere,riziere,riziere
+34,750865.0,7922885.0,non_riziere,47.379728,-18.770535,,,non_riziere,village et jardins,?,0.035,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+35,745985.0,7924005.0,riziere,47.333325,-18.761004,,,riziere,parcelles plates avec diguettes en fond de vallée,?,1.0,riziere,riziere,riziere,riziere,riziere
+36,746915.0,7923045.0,non_riziere,47.342261,-18.769563,,,non_riziere,buissons et sol rouge,?,0.015,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+37,746115.0,7922955.0,riziere,47.334688,-18.770471,,,riziere,parcelles plates avec diguettes en fond de vallée,?,1.0,riziere,riziere,riziere,riziere,riziere
+38,746565.0,7926005.0,riziere,47.338575,-18.742875,,,riziere,parcelles plates avec diguettes en fond de vallée,?,0.995,riziere,riziere,riziere,riziere,riziere
+39,748235.0,7925945.0,non_riziere,47.354411,-18.743218,,,non_riziere,village et pistes,?,0.265,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+40,745545.0,7923025.0,riziere,47.329276,-18.769906,,,riziere,parcelles plates avec diguettes en fond de vallée,?,1.0,riziere,riziere,riziere,riziere,riziere
+41,746775.0,7925365.0,riziere,47.340645,-18.748629,,,riziere,parcelles plates avec diguettes en fond de vallée,?,1.0,riziere,riziere,riziere,riziere,riziere
+42,746165.0,7925085.0,riziere,47.334897,-18.75123,,,riziere,parcelles plates avec diguettes en fond de vallée,?,0.985,riziere,riziere,riziere,riziere,riziere
+43,750045.0,7924115.0,non_riziere,47.371799,-18.759527,,,non_riziere,tanety sèche et arbres,?,0.175,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+44,745425.0,7925795.0,riziere,47.327795,-18.744906,,,riziere,parcelles plates avec diguettes en fond de vallée,?,1.0,riziere,riziere,non_riziere,riziere,riziere
+45,745605.0,7921255.0,non_riziere,47.330064,-18.785883,,,?,"sol nu en bordure de parcelles, dans un anneau d'arbres",?,0.095,non_riziere,non_riziere,non_riziere,non_riziere,?
+46,746825.0,7924595.0,non_riziere,47.341215,-18.755577,,,non_riziere,champ sur tanety rouge,?,0.07,non_riziere,non_riziere,riziere,non_riziere,non_riziere
+47,746385.0,7925655.0,riziere,47.336912,-18.746057,,,riziere,parcelles plates avec diguettes en fond de vallée,?,1.0,riziere,riziere,riziere,riziere,riziere
+48,748715.0,7921415.0,non_riziere,47.35953,-18.784068,,,?,terrain plat pâle et sec (anciennes parcelles ?),?,0.0,non_riziere,non_riziere,non_riziere,non_riziere,?
+49,750385.0,7923265.0,non_riziere,47.375129,-18.767161,,,non_riziere,arbres et maisons le long de la voie ferrée,?,0.195,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+50,747135.0,7926185.0,riziere,47.343955,-18.741182,,,riziere,parcelles plates avec diguettes en fond de vallée,?,0.99,riziere,riziere,riziere,riziere,riziere
+51,745405.0,7925085.0,riziere,47.327693,-18.75132,,,riziere,parcelles plates avec diguettes en fond de vallée,?,1.0,riziere,riziere,riziere,riziere,riziere
+52,750045.0,7921405.0,riziere,47.372141,-18.783998,,,riziere,parcelles plates avec diguettes en fond de vallée,?,1.0,riziere,riziere,non_riziere,riziere,riziere
+53,750805.0,7925275.0,riziere,47.378856,-18.74896,,,riziere,parcelles plates avec diguettes en fond de vallée,?,0.98,riziere,riziere,riziere,riziere,riziere
+54,747545.0,7925415.0,non_riziere,47.347937,-18.748086,,,non_riziere,bourg et arbres,?,0.015,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+55,746015.0,7925915.0,riziere,47.333372,-18.743753,,,riziere,parcelles plates avec diguettes en fond de vallée,?,0.995,riziere,riziere,non_riziere,riziere,riziere
+56,750635.0,7925695.0,non_riziere,47.377192,-18.745188,,,non_riziere,colline en herbe,?,0.005,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+57,746825.0,7921605.0,riziere,47.341588,-18.782577,,,riziere,parcelles plates avec diguettes en fond de vallée,?,0.985,riziere,riziere,riziere,riziere,riziere
+58,750675.0,7921295.0,riziere,47.378128,-18.784915,,,riziere,parcelles plates avec diguettes en fond de vallée,?,0.985,riziere,riziere,non_riziere,riziere,riziere
+59,746525.0,7921515.0,non_riziere,47.338754,-18.783426,,,non_riziere,tanety rouge et bâtiment,?,0.01,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+60,747545.0,7924905.0,non_riziere,47.348001,-18.752692,,,non_riziere,bourg et arbres,?,0.125,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+61,745115.0,7921605.0,non_riziere,47.325375,-18.78278,,,non_riziere,plateau en herbe sèche,?,0.04,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+62,750495.0,7920845.0,riziere,47.376479,-18.789001,,,?,bordure entre parcelles et talus arboré,?,0.995,riziere,riziere,non_riziere,riziere,?
+63,746335.0,7925235.0,riziere,47.33649,-18.749855,,,riziere,parcelles plates avec diguettes en fond de vallée,?,0.985,riziere,riziere,non_riziere,riziere,riziere
+64,748825.0,7924985.0,non_riziere,47.360124,-18.751817,,,non_riziere,village,?,0.035,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+65,748935.0,7921035.0,non_riziere,47.361664,-18.787473,,,non_riziere,herbe sèche et sol nu,?,0.0,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+66,746265.0,7925515.0,riziere,47.335792,-18.747335,,,riziere,parcelles plates avec diguettes en fond de vallée,?,1.0,riziere,riziere,riziere,riziere,riziere
+67,745445.0,7924615.0,riziere,47.32813,-18.75556,,,riziere,parcelles plates avec diguettes en fond de vallée,?,0.995,riziere,riziere,riziere,riziere,riziere
+68,750165.0,7924795.0,non_riziere,47.37285,-18.753372,,,?,ravine et buissons en bord de vallée,?,0.01,non_riziere,non_riziere,non_riziere,non_riziere,?
+69,745615.0,7924975.0,riziere,47.329697,-18.752289,,,riziere,parcelles plates avec diguettes en fond de vallée,?,0.995,riziere,riziere,riziere,riziere,riziere
+70,745665.0,7924165.0,riziere,47.330272,-18.759597,,,riziere,parcelles plates avec diguettes en fond de vallée,?,0.655,riziere,riziere,riziere,riziere,riziere
+71,746495.0,7925295.0,riziere,47.337999,-18.749295,,,riziere,parcelles plates avec diguettes en fond de vallée,?,1.0,riziere,riziere,riziere,riziere,riziere
+72,745195.0,7920405.0,non_riziere,47.326282,-18.793607,,,non_riziere,herbe sèche près du village,?,0.01,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+73,749915.0,7921385.0,riziere,47.370911,-18.784194,,,riziere,parcelles plates avec diguettes en fond de vallée,?,0.995,riziere,riziere,non_riziere,riziere,riziere
+74,745265.0,7924165.0,non_riziere,47.32648,-18.759644,,,?,bord du lit de la rivière,?,0.365,non_riziere,riziere,riziere,riziere,?
+75,746205.0,7920625.0,non_riziere,47.335831,-18.791501,,,non_riziere,herbe sèche (grande enceinte à côté),?,0.045,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+76,748505.0,7923105.0,non_riziere,47.357327,-18.768832,,,non_riziere,"versant, buissons et piste",?,0.015,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+77,745665.0,7924325.0,riziere,47.330252,-18.758152,,,riziere,parcelles plates avec diguettes en fond de vallée,?,0.985,riziere,riziere,riziere,riziere,riziere
+78,745725.0,7922915.0,riziere,47.330996,-18.770878,,,riziere,parcelles plates avec diguettes en fond de vallée,?,0.965,riziere,riziere,riziere,riziere,riziere
+79,749065.0,7924725.0,non_riziere,47.362432,-18.754136,,,non_riziere,versant sec et buissons,?,0.04,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+80,745065.0,7924725.0,riziere,47.324515,-18.754611,,,riziere,parcelles plates avec diguettes en fond de vallée,?,1.0,riziere,riziere,riziere,riziere,riziere
+81,748915.0,7921355.0,non_riziere,47.361434,-18.784585,,,?,berge ravinée en bord de parcelles,?,0.035,non_riziere,riziere,non_riziere,non_riziere,?
+82,747265.0,7921535.0,non_riziere,47.345768,-18.783157,,,non_riziere,"tanety broussailleuse, piste",?,0.015,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+83,746875.0,7924725.0,non_riziere,47.341672,-18.754397,,,non_riziere,village et champs rouges,?,0.0,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+84,746275.0,7923765.0,non_riziere,47.336104,-18.763137,,,?,talus rouge entre village et parcelle,?,0.325,non_riziere,riziere,riziere,?,?
+85,748165.0,7923245.0,non_riziere,47.354086,-18.767608,,,non_riziere,"tanety, piste et fossé",?,0.005,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+86,745145.0,7922365.0,riziere,47.325565,-18.775913,,,riziere,parcelles plates avec diguettes en fond de vallée,?,1.0,riziere,riziere,riziere,riziere,riziere
+87,750725.0,7922085.0,riziere,47.378502,-18.777776,,,?,planches de légumes près du village,?,0.715,riziere,riziere,non_riziere,riziere,?
+88,745215.0,7923195.0,riziere,47.326126,-18.76841,,,riziere,parcelles plates avec diguettes en fond de vallée,?,1.0,riziere,riziere,riziere,riziere,riziere
+89,747025.0,7923865.0,non_riziere,47.343202,-18.762145,,,non_riziere,sol nu près du village,?,0.01,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+90,746465.0,7926015.0,riziere,47.337625,-18.742796,,,riziere,parcelles plates avec diguettes en fond de vallée,?,1.0,riziere,riziere,riziere,riziere,riziere
+91,749155.0,7925935.0,non_riziere,47.363133,-18.743198,,,non_riziere,versant boisé,?,0.005,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+92,750855.0,7921925.0,riziere,47.379755,-18.779205,,,riziere,parcelles plates avec diguettes en fond de vallée,?,0.985,riziere,riziere,non_riziere,riziere,riziere
+93,750235.0,7922285.0,non_riziere,47.373831,-18.776029,,,non_riziere,hôtel et bâtiments,?,0.005,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+94,750555.0,7921095.0,riziere,47.377016,-18.786736,,,?,planches de légumes en lignes en fond de vallée,?,0.995,riziere,riziere,non_riziere,riziere,?
+95,747135.0,7920465.0,non_riziere,47.344669,-18.792835,,,non_riziere,sol nu dans la tanety,?,0.11,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+96,747775.0,7920465.0,non_riziere,47.350737,-18.792759,,,non_riziere,"versant, champs rouges et herbe",?,0.0,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+97,746235.0,7924805.0,riziere,47.335596,-18.75375,,,riziere,parcelles plates avec diguettes en fond de vallée,?,0.685,riziere,non_riziere,riziere,riziere,riziere
+98,748395.0,7921095.0,riziere,47.356537,-18.786996,,,?,champ labouré en bas de versant,?,0.97,riziere,riziere,non_riziere,?,?
+99,749635.0,7920635.0,non_riziere,47.368351,-18.791001,,,non_riziere,herbe et piste,?,0.005,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+100,745805.0,7925635.0,riziere,47.331417,-18.746306,,,riziere,parcelles plates avec diguettes en fond de vallée,?,0.975,riziere,riziere,non_riziere,riziere,riziere
+101,750045.0,7924015.0,riziere,47.371811,-18.76043,,,non_riziere,tanety rouge et herbe,?,0.76,riziere,non_riziere,non_riziere,non_riziere,non_riziere
+102,750115.0,7920695.0,riziere,47.372895,-18.790401,,,?,talus arboré entre herbe et parcelle,?,0.965,riziere,riziere,non_riziere,?,?
+103,745705.0,7925475.0,riziere,47.330488,-18.747763,,,riziere,parcelles plates avec diguettes en fond de vallée,?,0.935,riziere,riziere,riziere,riziere,riziere
+104,745515.0,7925025.0,riziere,47.328743,-18.751849,,,non_riziere,lit sableux de la rivière,?,0.935,riziere,riziere,non_riziere,non_riziere,non_riziere
+105,749395.0,7920485.0,non_riziere,47.366095,-18.792384,,,non_riziere,"versant en herbe, piste",?,0.0,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+106,749355.0,7923515.0,non_riziere,47.365333,-18.765028,,,non_riziere,versant en herbe et arbres,?,0.01,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+107,746745.0,7924805.0,non_riziere,47.34043,-18.75369,,,non_riziere,sol rouge et buissons près du village,?,0.0,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+108,746815.0,7923335.0,non_riziere,47.341277,-18.766956,,,non_riziere,versant et ravine,?,0.015,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+109,747655.0,7924805.0,non_riziere,47.349056,-18.753582,,,non_riziere,arbres et maisons en bord de bourg,?,0.005,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+110,747205.0,7921015.0,non_riziere,47.345264,-18.78786,,,non_riziere,arbres et piste,?,0.015,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+111,746385.0,7921175.0,non_riziere,47.33747,-18.786513,,,?,terrain plat sec avec anciennes limites de parcelles,?,0.0,non_riziere,non_riziere,non_riziere,?,?
+112,745095.0,7925985.0,non_riziere,47.324643,-18.743229,,,non_riziere,arbres et jardin sur versant,?,0.025,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+113,750055.0,7921305.0,riziere,47.372249,-18.7849,,,riziere,parcelles plates avec diguettes en fond de vallée,?,1.0,riziere,riziere,non_riziere,riziere,riziere
+114,746545.0,7922925.0,non_riziere,47.338768,-18.770691,,,non_riziere,village et jardins,?,0.025,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+115,748335.0,7924895.0,non_riziere,47.355491,-18.752688,,,non_riziere,bourg,?,0.035,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+116,750895.0,7920295.0,non_riziere,47.380341,-18.793919,,,non_riziere,terrain nu dans une enceinte,?,0.005,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+117,746035.0,7924805.0,riziere,47.3337,-18.753774,,,riziere,parcelles plates avec diguettes en fond de vallée,?,0.99,riziere,riziere,riziere,riziere,riziere
+118,749425.0,7926005.0,non_riziere,47.365684,-18.742534,,,non_riziere,colline broussailleuse avec fossé,?,0.055,non_riziere,non_riziere,non_riziere,non_riziere,non_riziere
+119,746185.0,7926105.0,riziere,47.33496,-18.742017,,,riziere,parcelles plates avec diguettes en fond de vallée,?,1.0,riziere,riziere,non_riziere,riziere,riziere
+120,745415.0,7921995.0,non_riziere,47.328171,-18.779223,,,non_riziere,jardins arborés près du village,?,0.01,non_riziere,non_riziere,non_riziere,?,non_riziere

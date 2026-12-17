@@ -1,0 +1,10 @@
+﻿,surface_ha
+règle S1 + S2 (MNDWI médian > 0 et VH < −20 dB tous les mois),0.0
+Sentinel-2 seul (MNDWI médian > 0),0.33
+Sentinel-1 seul (VH < −20 dB tous les mois),78.18
+JRC GSW : eau 12 mois sur 12,0.0
+JRC GSW : eau plus de la moitié du temps (occurrence ≥ 50 %),0.0
+JRC GSW : eau au moins 10 % du temps,3.92
+ESA WorldCover 2021 : eau,0.11
+Dynamic World 2022-2025 : eau (classe la plus fréquente),0.97
+OpenStreetMap : plans d'eau et retenues,0.0

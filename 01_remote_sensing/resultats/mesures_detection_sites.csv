@@ -1,0 +1,9 @@
+mesure,role,valeur,ic95_bas,ic95_haut,k,n,detail
+rappel_auto (v1 retenue),validation (ne règle ni seuil ni choix),0.281,0.156,0.454,9,32,sites de référence trouvés par Hough ou NDVI
+precision_auto (v1 retenue),validation (ne règle ni seuil ni choix),1.0,0.701,1.0,9,9,candidats Hough lus 1 / lus 1 ou 0
+rappel_balayage_borne_optimiste,validation (ne règle ni seuil ni choix),0.938,0.799,0.983,30,32,"borne optimiste, non indépendante : la référence est la lecture de l agent elle-même"
+rappel_ndvi,validation (ne règle ni seuil ni choix),0.0,0.0,0.107,0,32,aucun candidat NDVI au seuil a contrario
+rappel_v2,validation (ne règle ni seuil ni choix),0.562,0.393,0.718,18,32,506 candidats
+precision_max_v2,validation (ne règle ni seuil ni choix),0.047,0.032,0.07,24,506,"borne haute calculée par la distance (<= 50 m d un candidat lu 1 ou ?), pas une lecture"
+rappel_v3,validation (ne règle ni seuil ni choix),0.375,0.229,0.547,12,32,242 candidats
+precision_max_v3,validation (ne règle ni seuil ni choix),0.07,0.044,0.11,17,242,"borne haute calculée par la distance (<= 50 m d un candidat lu 1 ou ?), pas une lecture"

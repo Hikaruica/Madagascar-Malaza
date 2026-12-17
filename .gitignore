@@ -19,3 +19,6 @@ desktop.ini
 
 # Exception : les petits rasters exportés de la P1 (moins de 5 Mo chacun), utiles à la P2
 !data/rasters_p1/*.tif
+
+# Étape B : fond haute résolution et calculs intermédiaires (lourds, recalculables)
+data/lourd/
