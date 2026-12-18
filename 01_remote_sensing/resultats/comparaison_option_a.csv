@@ -1,0 +1,45 @@
+etiquette,lou,ver,id,lecture_agent,source,verdict_commun
+A01,1,1,B008,1,balayage,1
+A02,1,1,B055,1,balayage,1
+A03,0,0,B009,0,balayage,0
+A04,0,?,B029,0,balayage,à trancher
+A05,1,1,B061,1,balayage,1
+A06,1,1,B059,1,balayage,1
+A07,1,1,B020,1,balayage,1
+A08,0,0,B032,0,balayage,0
+A09,0,?,B019,?,balayage,à trancher
+A10,1,1,B036,1,balayage,1
+A11,?,1,B023,1,balayage,à trancher
+A12,0,?,B025,?,balayage,à trancher
+A13,1,1,B024,1,balayage+hough,1
+A14,0,0,B006,0,balayage,0
+A15,0,?,B057,?,balayage,à trancher
+A16,?,1,B047,?,balayage,à trancher
+A17,0,0,B030,0,balayage,0
+A18,1,1,B048,1,balayage,1
+A19,1,1,B026,1,balayage,1
+A20,0,0,B050,?,balayage,0
+A21,0,?,B034,0,balayage,à trancher
+A22,1,1,B028,?,balayage,1
+A23,0,0,B002,0,balayage,0
+A24,0,1,B001,1,balayage,à trancher
+A25,?,1,B046,?,balayage,à trancher
+A26,0,0,B038,?,balayage,0
+A27,1,1,B017,1,balayage,1
+A28,0,1,B043,?,balayage,à trancher
+A29,0,0,B033,0,balayage,0
+A30,0,0,B016,0,balayage,0
+A31,0,?,B044,?,balayage,à trancher
+A32,0,?,B015,?,balayage,à trancher
+A33,?,1,B010,1,balayage,à trancher
+A34,1,1,B056,1,balayage+hough,1
+A35,?,1,B011,?,balayage,à trancher
+A36,0,?,B054,0,balayage,à trancher
+A37,0,1,B005,?,balayage,à trancher
+A38,1,1,B060,1,balayage,1
+A39,0,1,B039,?,balayage,à trancher
+A40,0,1,B004,?,balayage,à trancher
+A41,?,1,B058,?,balayage,à trancher
+A42,0,?,B022,0,balayage,à trancher
+A43,0,0,B040,0,balayage,0
+A44,0,?,B037,?,hough,à trancher

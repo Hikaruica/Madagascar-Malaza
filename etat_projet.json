@@ -42,7 +42,7 @@
       "depend_de": [
         "zone_systeme"
       ],
-      "note": "Décision de Lou (18/12) : détection v1+v2 = pré-tri seulement, chaque candidat confirmé à l'œil (vérificateur puis Lou). Test Mahitsy NW (n = 8, gadal_1 = terrain_1) : rappel 7/8 = 0,875 [0,53 ; 0,98], hasard 0,357, p = 0,004 ; précision sur accord 11/48 = 0,23 [0,13 ; 0,37] ; kappa 0,81 [0,46 ; 1,0] sans « ? », 0,25 [0,00 ; 0,47] avec ; 2 sites hors référence (M021, M037). En attente : lectures de Lou (M013/M014, option (a) 44 vignettes) ; double lecture des 491 candidats Z de la zone 6x6 (data/candidats_v1v2_systeme.gpkg) ; inventaire final = Z confirmés ∪ B confirmés (v1+v2 manque 8 des 32 « 1 » de B, tous du balayage)."
+      "note": "Décision de Lou (18/12) : détection v1+v2 = pré-tri seulement, chaque candidat confirmé à l'œil (vérificateur puis Lou). Test Mahitsy NW (n = 8, gadal_1 = terrain_1) : rappel 7/8 = 0,875 [0,53 ; 0,98], hasard 0,357, p = 0,004 ; précision sur accord 11/48 = 0,23 [0,13 ; 0,37] ; kappa 0,81 [0,46 ; 1,0] sans « ? », 0,25 [0,00 ; 0,47] avec ; 2 sites hors référence (M021, M037). En attente : lectures de Lou (M013/M014, option (a) 44 vignettes) ; double lecture des 491 candidats Z de la zone 6x6 (data/candidats_v1v2_systeme.gpkg) ; inventaire final = Z confirmés ∪ B confirmés (v1+v2 manque 8 des 32 « 1 » de B, tous du balayage). Option (a) faite : kappa Lou/vérificateur 0,30 [0,14 ; 0,46] (0,65 [0,38 ; 0,92] sans « ? ») ; « 1 » de l'agent confirmés 12/12 [0,76 ; 1,00] ; 21 vignettes à trancher. M013/M014 : lecture de Lou manquante."
     },
     "criteres_morphologiques": {
       "fichier": "data/sites_inventaire.gpkg",

@@ -1,5 +1,7 @@
 """Accord Lou / vérificateur sur les 61 candidats hors référence de Mahitsy NW (kappa de Cohen + IC bootstrap)."""
-import re, zipfile, numpy as np, pandas as pd
+import re, sys, zipfile, numpy as np, pandas as pd
+sys.path.insert(0, __file__.rsplit("scripts", 1)[0] + "scripts")
+from stats_accord import kappa, kappa_ic, wilson
 R = '01_remote_sensing/resultats/'
 
 def lire_xlsx(f):  # openpyxl absent de l'environnement : lecture directe du XML
@@ -29,16 +31,6 @@ if os.path.exists(fl) and os.path.exists(fv):
             cv[['id', 'code', 'direction', 'distance_m', 'commentaire']].add_suffix('_ver').rename(columns={'id_ver': 'id'}), on='id', validate='1:1')], ignore_index=True)
 t['code_lou'], t['code_ver'] = norm(t.code_lou), norm(t.code_ver)
 
-def kappa(a, b):
-    cats = sorted(set(a) | set(b)); po = np.mean(a == b)
-    pe = sum(np.mean(a == c) * np.mean(b == c) for c in cats)
-    return (po - pe) / (1 - pe) if pe < 1 else np.nan
-
-def kappa_ic(a, b, n=10000, graine=0):
-    rng = np.random.default_rng(graine); a, b = np.asarray(a), np.asarray(b)
-    bs = [kappa(a[i], b[i]) for i in rng.integers(0, len(a), (n, len(a)))]
-    return kappa(a, b), *np.nanpercentile(bs, [2.5, 97.5])
-
 t = t.fillna('')
 print(pd.crosstab(t.code_lou, t.code_ver, margins=True, rownames=['Lou'], colnames=['vérificateur']))
 res = []
@@ -54,10 +46,6 @@ print(t[(t.code_lou == 'D') | (t.code_ver == 'D')].to_string(index=False))
 # --- D repositionnés : centres relus à l'œil sur le fond Esri 1 m avec une grille UTM de 20 m (± 10 m) ---
 import geopandas as gpd
 from shapely.geometry import Point
-def wilson(k, n, z=1.96):
-    c, h = (k + z * z / 2) / (n + z * z), z * np.sqrt(k * (n - k) / n + z * z / 4) / (n + z * z)
-    return c - h, c + h
-assert np.allclose(wilson(7, 8), (0.529, 0.978), atol=1e-3)  # valeur du vérificateur : 7/8 -> [0,53 ; 0,98]
 cand = gpd.read_file('data/candidats_fenetre_mahitsy_nw.gpkg')
 ref = gpd.read_file('data/sites_reference_gadal_accima.gpkg').to_crs(32738)
 D = pd.DataFrame([
