@@ -2,6 +2,28 @@
 
 > **À lire en reprenant le travail**, par Lou, Martin ou un Claude, après une pause ou quand la limite d'utilisation est atteinte. Le détail des règles est dans `BRIEF_AGENTS.md` ; l'état de chaque production dans `etat_projet.json`.
 
+## ▶ REPRENDRE ICI (arrêt le 18/12/2026, soir)
+État : A et G **validées**. B **en cours** : test de la détection automatique sur la fenêtre Mahitsy NW (commit c2d156b, non vérifié).
+
+**À dire à Claude** : « Fais `git pull`, lis `SUIVI.md` (section REPRENDRE ICI) et `BRIEF_AGENTS.md`, puis reprends à l'étape 1 ci-dessous. »
+
+1. **`git status`** : le sous-agent `detecteur-sites` tournait encore à l'arrêt et a pu modifier `06_inventaire_sites.ipynb` ou les fichiers Mahitsy NW après le commit. S'il y a des changements, relancer le notebook 06 (avec le cache `data/lourd/cache_b/`, qui n'est pas dans Git) pour vérifier que les cellules Mahitsy NW tournent et que `verifier_etape_B()` affiche OK.
+2. **Vérificateur sur le test Mahitsy NW** (sous-agent `verificateur`), avec ces points précis :
+   - doublon possible : `gadal_1` et `terrain_1` sont à 94 m → même site ? si oui n = 8, recalculer ;
+   - la tolérance (erreur de position + rayon) a-t-elle été écrite **avant** les résultats ? le critère de choix de v2 aussi ?
+   - comparer au hasard (72 candidats au hasard → rappel 0,35) ;
+   - lire à l'aveugle les 72 candidats de `data/candidats_fenetre_mahitsy_nw.gpkg` (planches `planche_hors_reference_mahitsy_nw_0N.png`) pour une vraie précision ;
+   - seuil de B (règle de Lou) : **valeur mesurée ≥ 0,80**, pas la borne basse ; écrire l'IC avec « n = 9 ».
+   - Une seule version supplémentaire de la détection était permise (v2 déjà utilisée) : **ne pas en faire d'autre**.
+3. **Option (a), à faire ensuite** : planche à l'aveugle avec les 29 candidats à confirmer (17 « ? » : B004, B005, B011, B015, B019, B025, B028, B037, B038, B039, B043, B044, B046, B047, B050, B057, B058 ; 12 « 0 » : B002, B006, B009, B016, B022, B029, B030, B032, B033, B034, B040, B054) + **15 « 1 » tirés au hasard** (graine écrite) → lecture du vérificateur puis de Lou → taux d'accord entre lecteurs (Wilson).
+4. Appliquer v1+v2 (si acceptée) à la zone 6 × 6 km, puis écrire **`data/sites_inventaire.gpkg`** (sites confirmés : id, x, y, source) ; `etat_projet.json` : `inventaire_sites` → valide.
+5. **C – formes**, **D – spectre et usages** (C et D en parallèle), **E – typologie**, puis **F – livraison à Martin**.
+6. À chaque étape : vérificateur → commit + push → `etat_projet.json` → mise à jour de cette section.
+
+**Ce que Lou peut faire seule** (facultatif) : trancher les 20 « ? » de G (colonne `correct_lou` de `01_remote_sensing/resultats/verification_120_points_systeme.csv`) et les plans d'eau n° 16, 18, 19, 22, 23.
+
+**Sources Gadal / Accima** (hors dépôt, sur l'ordinateur de Lou) : `OneDrive\Documents\Dossier Madagascar\` → `Notes-documents-photos-Devoir-Master 1 GMS-2026\Juin-2025-Terrain\GADAL 20251210\` (`MAHITSY NW 2025.docx`, `Validations sites\Rapport préliminaire.xlsx`, photos géolocalisées dans `Photos validations sites\Mahitsy`) ; mémoire `Sanley ACCIMA-etu_M2_En_tr.pdf` (seule coordonnée de site : annexe 1, p. 49). `pymupdf` installé dans l'environnement `gms` pour lire les PDF.
+
 ## Rendu : 7 janvier 2027
 
 ## Cadre (depuis le 17/12)
