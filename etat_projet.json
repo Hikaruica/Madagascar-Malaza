@@ -46,21 +46,23 @@
     },
     "criteres_morphologiques": {
       "fichier": "data/sites_inventaire.gpkg",
-      "version": null,
-      "statut": "a_faire",
+      "version": "v1 provisoire (13 sites)",
+      "statut": "en_cours",
       "depend_de": [
         "inventaire_sites"
-      ]
+      ],
+      "note": "formes_sites.py ; répétabilité : deux dates 0,62 ; deux méthodes 0,92 ; œil 0,85 (optimiste) ; anneaux à l'œil ; vérificateur a_corriger, corrigé"
     },
     "criteres_spectraux_usages": {
       "fichier": "data/sites_inventaire.gpkg",
-      "version": null,
-      "statut": "a_faire",
+      "version": "v2 provisoire (13 sites)",
+      "statut": "en_cours",
       "depend_de": [
         "inventaire_sites",
         "classification_v3",
         "rizieres_systeme"
-      ]
+      ],
+      "note": "spectre_usages.py ; usage auto v1 0,46, v2 0,62 contre l'œil ; approche 3 (lecture à l'œil par deux lecteurs) au point 4"
     },
     "typologie": {
       "fichier": "01_remote_sensing/resultats/typologie.csv",
@@ -99,7 +101,7 @@
         "rizieres_systeme",
         "eau_systeme"
       ],
-      "note": "étape H, demandes de Gadal (18/12)"
+      "note": "PARAMETRES.md rédigé (18/12) ; sensibilité ±20 % à faire après E"
     },
     "P2_organisation_territoriale": {
       "fichier": "02_geodata_processing/",

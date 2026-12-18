@@ -2,6 +2,7 @@
 Usage : python formes_sites.py <gpkg> <couche> <sortie_csv>   (lancé depuis la racine du dépôt)
 
 Pour chaque site, sur deux images de dates différentes (Esri 2025 à 1 m, et une photo Wayback plus ancienne) :
+0. centre de départ cherché à ± 20 m (anneau le plus complet) ;
 1. 36 rayons depuis le centre (un tous les 10°), luminosité lue tous les 0,5 m de 8 à 95 m ;
 2. sur chaque rayon, tous les creux sombres nets (contraste ≥ 8 niveaux de gris avec les deux bords, à 6-12 m) ;
 3. un ANNEAU = un rayon (± 4 m) où au moins 40 % des 36 rayons ont un creux ; anneaux séparés d'au moins 10 m ;
@@ -9,6 +10,9 @@ Pour chaque site, sur deux images de dates différentes (Esri 2025 à 1 m, et un
    le centre est recalé deux fois sur ce cercle ; diamètre à l'axe du fossé ;
 5. largeur du fossé = largeur du creux à mi-profondeur (médiane des rayons) ;
 6. entrée = au moins 2 rayons voisins (≥ 20°) sans creux sur l'anneau principal ; orientation = azimut du milieu ;
+6 bis. nombre d'anneaux = anneau principal + anneaux secondaires formant un arc continu ≥ 90° (9 rayons) au même rayon ± 4 m à chaque date
+   disponible (un fossé partiel compte, un creux isolé non) ; sur la photo ancienne, on mesure l'anneau le plus proche
+   de l'anneau principal de 2025 (sinon on comparerait deux anneaux différents) ;
 7. répétabilité (contrat C) : |D 2025 − D ancienne| / D 2025 ≤ 0,20.
 Relief (GLO-30, 30 m) : altitude, pente, TPI (altitude − moyenne de 150 à 500 m), dénivelé et distance à la rizière la plus proche
 (carte RF optique validée, étape G). Règle de position : TPI > +5 m sommet ; TPI < −5 m bas de pente ou fond ; sinon replat si pente < 5°, versant sinon."""
@@ -47,7 +51,10 @@ def profils(gris, cx, cy, mpp):
     return [map_coordinates(gris, [cy - RAYONS / mpp * np.cos(np.radians(a)), cx + RAYONS / mpp * np.sin(np.radians(a))], order=1) for a in AZ]
 
 def anneaux(P):
-    """Rayons (m) des anneaux : présents sur ≥ 40 % des rayons à ± 4 m."""
+    return anneaux_seuil(P, 0.40)
+
+def anneaux_seuil(P, seuil):
+    """Rayons (m) des anneaux : présents sur ≥ seuil des rayons à ± 4 m."""
     h = np.zeros(len(RAYONS))
     for p in P:
         m = np.zeros(len(RAYONS))
@@ -55,16 +62,29 @@ def anneaux(P):
         h += m
     h = h / len(P); pics = []
     for i in np.argsort(-h):
-        if h[i] < 0.40: break
+        if h[i] < seuil: break
         if all(abs(RAYONS[i] - RAYONS[j]) >= 10 for j in pics): pics.append(i)
     return sorted((RAYONS[i], h[i]) for i in pics)
 
-def mesurer(gris, mpp, cx, cy):
-    """Anneaux et cercle principal autour de (cx, cy) en pixels ; recentrage 2 fois."""
+def arc_max(P, r):
+    """Plus long arc continu (en rayons de 10°) où un creux est présent à r ± 4 m (le cercle est fermé)."""
+    ok = [any(abs(RAYONS[i] - r) <= 4 for i, *_ in creux(p)) for p in P]
+    if all(ok): return len(ok)
+    best = run = 0
+    for v in ok + ok:
+        run = run + 1 if v else 0; best = max(best, run)
+    return min(best, len(ok))
+
+def mesurer(gris, mpp, cx, cy, R_cible=None):
+    """Anneaux et cercle principal autour de (cx, cy) en pixels ; recentrage 2 fois.
+    R_cible (photo ancienne) : on mesure l'anneau le plus proche de celui de 2025 (même anneau), pas forcément le plus marqué."""
+    # centre de départ : celui (± 20 m, pas de 4 m) où un anneau est le plus complet (photos anciennes décalées d'≈ 10 m, points des sites à ± 10-20 m)
+    grille = [(cx + dx / mpp, cy + dy / mpp) for dx in range(-20, 21, 4) for dy in range(-20, 21, 4)]
+    cx, cy = max(grille, key=lambda c: max([h for _, h in anneaux(profils(gris, c[0], c[1], mpp))], default=0))
     for _ in range(3):
         P = profils(gris, cx, cy, mpp); A = anneaux(P)
         if not A: return None
-        R0 = max(A, key=lambda a: a[1])[0]
+        R0 = max(A, key=lambda a: a[1])[0] if R_cible is None else min(A, key=lambda a: abs(a[0] - R_cible))[0]
         pts, larg, trous = [], [], []
         for a, p in zip(AZ, P):
             c = [k for k in creux(p) if abs(RAYONS[k[0]] - R0) <= 8]
@@ -77,8 +97,9 @@ def mesurer(gris, mpp, cx, cy):
         xc, yc = -aa / 2, -bb / 2; R = math.sqrt(max(xc ** 2 + yc ** 2 - cc, 1))
         cx, cy = cx + xc / mpp, cy - yc / mpp                        # recentrage sur le cercle ajusté
     ec = np.hypot(pts[:, 0] - xc, pts[:, 1] - yc) - R
+    P = profils(gris, cx, cy, mpp)
     return dict(R=R, cx=cx, cy=cy, n_rayons=len(pts), ecart_type=float(ec.std()), largeur=float(np.median(larg)),
-                anneaux=A, trous=trous)
+                anneaux=A, trous=trous, P=P, candidats=[r for r, h in anneaux_seuil(P, 0.25)])
 
 def entrees(trous):
     """Groupes d'au moins 2 rayons voisins sans creux (le cercle est fermé : 350° touche 0°)."""
@@ -97,9 +118,9 @@ def gris_esri(x, y, cote=230):
     return gaussian_filter(a.astype(float).mean(0), 1), 1.0
 
 # --- Wayback (photo ancienne), tuiles du zoom 17 comme dans le notebook 02 ---
-def tel(url):
-    for _ in range(3):
-        try: return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60).read()
+def tel(url, essais=3, delai=60):
+    for _ in range(essais):
+        try: return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=delai).read()
         except Exception: pass
     return b''
 CONFIG = None
@@ -114,6 +135,10 @@ def lonlat_px(lon, lat, z=17):
     return (lon + 180) / 360 * n, (1 - math.asinh(math.tan(math.radians(lat))) / math.pi) / 2 * n
 
 def gris_wayback(lon, lat, cote=230):
+    img, mpp, d, sat = image_wayback(lon, lat, cote)
+    return gaussian_filter(np.asarray(img, float).mean(2), 1), mpp, d, sat
+
+def image_wayback(lon, lat, cote=230):
     v = version_wayback(); mpp = 156543.03392 * math.cos(math.radians(lat)) / 2 ** 17
     demi = int(cote / 2 / mpp); px, py = lonlat_px(lon, lat)
     tx0, ty0, tx1, ty1 = int((px - demi) // 256), int((py - demi) // 256), int((px + demi) // 256), int((py + demi) // 256)
@@ -126,9 +151,9 @@ def gris_wayback(lon, lat, cote=230):
     img = mos.crop((int(cx - demi), int(cy - demi), int(cx + demi), int(cy + demi)))
     q = urllib.parse.urlencode({'geometry': f'{lon},{lat}', 'geometryType': 'esriGeometryPoint', 'inSR': 4326, 'spatialRel': 'esriSpatialRelIntersects',
                                 'outFields': 'SRC_DATE,SRC_DESC', 'returnGeometry': 'false', 'f': 'json'})
-    a = ((json.loads(tel(f"{v['metadataLayerUrl']}/6/query?{q}") or b'{}').get('features') or [{}])[0]).get('attributes', {})
+    a = ((json.loads(tel(f"{v['metadataLayerUrl']}/6/query?{q}", 1, 15) or b'{}').get('features') or [{}])[0]).get('attributes', {})
     d = str(a.get('SRC_DATE') or '')
-    return gaussian_filter(np.asarray(img, float).mean(2), 1), mpp, (f'{d[:4]}-{d[4:6]}-{d[6:]}' if len(d) == 8 else ''), a.get('SRC_DESC') or ''
+    return img, mpp, (f'{d[:4]}-{d[4:6]}-{d[6:]}' if len(d) == 8 else ''), a.get('SRC_DESC') or ''
 
 def relief(g):
     with rasterio.open(MNT) as r: z = r.read(1); T = r.transform; res = r.res[0]
@@ -162,8 +187,20 @@ def un_site(row):
                    entrees_azimuts=' ; '.join(str(a) for a in entrees(A['trous'])), n_entrees=len(entrees(A['trous'])))
     lon, lat = gpd.GeoSeries([row.geometry], crs=32738).to_crs(4326).iloc[0].coords[0]
     gB, mB, dateB, satB = gris_wayback(lon, lat)
-    B = mesurer(gB, mB, gB.shape[1] / 2, gB.shape[0] / 2) if gB.std() > 1 else None
-    res.update(date_ancienne=dateB, satellite_ancienne=satB, diametre_ancien_m=round(2 * B['R'], 1) if B else np.nan)
+    B = mesurer(gB, mB, gB.shape[1] / 2, gB.shape[0] / 2, R_cible=A['R'] if A else None) if gB.std() > 1 else None
+    M = A or B                                   # mesure 2025, sinon photo ancienne
+    if M:
+        # anneau principal + anneaux secondaires : arc continu ≥ 90° (9 rayons) au même rayon ± 4 m, à chacune des dates disponibles
+        ann = [M['R']]
+        for r in sorted(set(round(r) for r in (A['candidats'] if A else []) + (B['candidats'] if B else []))):
+            if all(abs(r - q) >= 10 for q in ann) and all(arc_max(X['P'], r) >= 9 for X in (A, B) if X): ann.append(r)
+        ann = sorted(ann)
+        res.update(n_anneaux=len(ann), rayons_anneaux_m=' ; '.join(f'{r:.0f}' for r in ann), diametre_ext_m=round(2 * ann[-1], 1),
+                   anneaux_deux_dates=bool(A and B))
+    if B and not A:                              # pas de mesure 2025 : on garde celle de la photo ancienne (décalée d'≈ 10 m)
+        res.update(x_centre=round(x + (B['cx'] - gB.shape[1] / 2) * mB, 1), y_centre=round(y - (B['cy'] - gB.shape[0] / 2) * mB, 1), diametre_ancien_seul=True, largeur_fosse_m=round(B['largeur'], 1), n_entrees=len(entrees(B['trous'])),
+                   entrees_azimuts=' ; '.join(str(a) for a in entrees(B['trous'])), circularite=round(1 - B['ecart_type'] / B['R'], 3))
+    res.update(date_ancienne=dateB or 'inconnue (serveur de métadonnées Esri injoignable le 18/12/2026)', satellite_ancienne=satB, diametre_ancien_m=round(2 * B['R'], 1) if B else np.nan)
     if A and B: res['ecart_relatif_dates'] = round(abs(2 * B['R'] - 2 * A['R']) / (2 * A['R']), 3)
     return res
 
@@ -175,7 +212,21 @@ if __name__ == '__main__':
     pts = gpd.GeoDataFrame(t, geometry=gpd.points_from_xy(t.x_centre.fillna(pd.Series(g.geometry.x)), t.y_centre.fillna(pd.Series(g.geometry.y))), crs=32738)
     t = pd.concat([t, relief(pts)], axis=1)
     t['repetable'] = t.ecart_relatif_dates <= 0.20
+    # approche 2 (autre méthode, même image) : rayon de l'anneau Hough v1 le plus marqué à ± 10 m du centre (cache du notebook 06 :
+    # score et rayon par pixel de 2 m sur l'image Esri 2025 ; rayons 18 à 90 m, pas de 4 m)
+    S, Rh = np.load('data/lourd/cache_b/score_n.npy', mmap_mode='r'), np.load('data/lourd/cache_b/rayon_n.npy', mmap_mode='r')
+    with rasterio.open(ESRI) as r: X0, Y1 = r.bounds.left, r.bounds.top
+    dh = []
+    for x, y in zip(t.x_centre.fillna(pd.Series(g.geometry.x)), t.y_centre.fillna(pd.Series(g.geometry.y))):
+        l, c = int((Y1 - y) / 2), int((x - X0) / 2); w = np.asarray(S[l - 5:l + 6, c - 5:c + 6])
+        i, j = np.unravel_index(np.argmax(w), w.shape); dh.append(2 * float(Rh[l - 5 + i, c - 5 + j]))
+    t['diametre_hough_m'] = dh
+    t['ecart_relatif_methodes'] = ((t.diametre_hough_m - t.diametre_m).abs() / t.diametre_m).round(3)
+    t['repetable_methodes'] = t.ecart_relatif_methodes <= 0.20
+    t['diametre_retenu_m'] = t.diametre_m.fillna(t.diametre_ancien_m).fillna(t.diametre_hough_m)
+    t['methode_diametre'] = np.select([t.diametre_m.notna(), t.diametre_ancien_m.notna()], ['36 rayons (Esri 2025)', '36 rayons (photo ancienne)'], 'Hough v1')
     t.to_csv(sortie, index=False)
     print(t[['id', 'diametre_m', 'n_anneaux', 'rayons_anneaux_m', 'largeur_fosse_m', 'n_entrees', 'date_ancienne', 'diametre_ancien_m', 'ecart_relatif_dates', 'position']].to_string(index=False))
     ok = t.repetable.sum(); n = t.ecart_relatif_dates.notna().sum()
-    print(f'répétables (≤ 20 %) : {ok}/{len(t)} sites ; mesurables aux deux dates : {n} ; sans mesure 2025 : {t.diametre_m.isna().sum()}')
+    print(f'approche 1, deux dates : répétables (≤ 20 %) {ok}/{len(t)} sites ; mesurables aux deux dates : {n} ; sans mesure 2025 : {t.diametre_m.isna().sum()}')
+    print(f'approche 2, deux méthodes : {t.repetable_methodes.sum()}/{len(t)} sites', t[['id', 'diametre_m', 'diametre_hough_m', 'ecart_relatif_methodes']].to_string(index=False))

@@ -2,42 +2,24 @@
 
 > **À lire en reprenant le travail**, par Lou, Martin ou un Claude, après une pause ou quand la limite d'utilisation est atteinte. Le détail des règles est dans `BRIEF_AGENTS.md` ; l'état de chaque production dans `etat_projet.json`.
 
-## ▶ REPRENDRE ICI (mis à jour le 18/12/2026, soir : corrections faites, option (a) et planches 6 × 6 km prêtes)
-État : A et G **validées**. B **en cours** : la détection ne sert plus qu'à **pré-trier** (décision de Lou, 18/12) ; chaque candidat est confirmé à l'œil (vérificateur puis Lou). **C'est au tour de Lou de lire.**
+## ▶ REPRENDRE ICI (18/12/2026, nuit) – EN ATTENTE DE LA LECTURE DE LOU (étape 3, seul arrêt)
+Objectif de Lou (18/12) : finir toute l'analyse de la P1 (pas la rédaction). Règle : une étape sous 80 % après 3 approches réellement différentes → `bloque` avec la meilleure valeur mesurée et la cause, puis on continue.
 
-**À dire à Claude** : « Fais `git pull`, lis `SUIVI.md` (section REPRENDRE ICI) et `BRIEF_AGENTS.md`, puis reprends à l'étape 1 ci-dessous. »
+**À dire à Claude** : « Fais `git pull`, lis `SUIVI.md` (REPRENDRE ICI) et `BRIEF_AGENTS.md`. J'ai rempli `4_LOU_A_REMPLIR_zone_6x6.csv` : reprends au point 3. »
 
-**Fichiers de Lou** : planches dans `01_remote_sensing/figures/`, tableaux à remplir dans `01_remote_sensing/resultats/`, tous nommés `1_LOU_…`, `2_LOU_…`, `3_LOU_…` (ordre de lecture). **Le vérificateur ne doit ouvrir aucun fichier `*LOU*` ni `lecture_lou*`** (à écrire dans chaque demande de lecture à l'aveugle).
+**Fichiers de Lou** : planches dans `01_remote_sensing/figures/`, tableaux dans `01_remote_sensing/resultats/`, nommés `N_LOU_…`. **Le vérificateur ne doit ouvrir aucun fichier `*LOU*`, `lecture_lou*` ni `cle_*`** (à écrire dans chaque demande de lecture à l'aveugle).
 
-**Décision de Lou (18/12)** : v1+v2 = pré-tri seulement ; chaque candidat confirmé à l'œil (lecture du vérificateur, puis de Lou ; codes 1 / D + direction / 0 / ?). Dans le rendu : **les deux kappas** (0,81 sans les « ? », 0,22 avec, après M013/M014) et **les 2 sites hors de la référence de Gadal** (anneaux sous M021 et M037).
-
-**Test Mahitsy NW, chiffres à citer** (notebook 06 parties 9-10, script `01_remote_sensing/scripts/accord_lecteurs_mahitsy_nw.py`, CSV dans `resultats/`) :
-- Référence : **8 sites** (`gadal_1` = `terrain_1`, colonne `meme_site_que`). 72 candidats bruts → **69 après fusion à 50 m** (M003, M028, M055 absorbés ; identifiants inchangés, colonne `fusionne_dans`).
-- **Rappel** v1+v2 = **7/8 = 0,875 [0,53 ; 0,98]** ; v1 seul 2/8 = 0,25 [0,07 ; 0,59]. Hasard (69 points) : 0,357 ; P(au moins 7/8 au hasard) = **0,004** (calculé dans le script).
-- **Kappa** Lou / vérificateur (bootstrap, 10 000 tirages, graine 0) : 4 codes, n = 63 (M013, M014 compris) : **0,22 [−0,03 ; 0,43]** ; « ? » exclus, n = 41 : **0,81 [0,46 ; 1,0]**. Valeurs définitives (M013 et M014 : Lou 0, vérificateur ? → exclus de la précision, qui ne change pas).
-- **Précision** (accord des deux lecteurs, « ? » exclus, D = faux, 9 candidats sur la référence comptés justes) : **11/48 = 0,23 [0,13 ; 0,37]** → sous 0,80, d'où le pré-tri. Elle compte des candidats, pas des sites (M018/M022 et M043/M048 : deux candidats sur un même site).
-- **D repositionnés** (`data/d_repositionnes_mahitsy_nw.gpkg`) : M023+M025 → anneau sous M021 (hors référence) ; M039 → terrain_4 (référence) ; M044 → anneau sous M037 (hors référence) ; M017 → pas d'anneau net.
-- Antériorité de la tolérance et du protocole **non prouvée** (même commit) et léger biais de sélection du choix v1+v2 : écrit dans le notebook, à redire dans le rendu.
-- Corrections du vérificateur (point 2 d'avant) : **faites et contrôlées** (2e passage, 18/12 soir : `a_corriger` pour des détails, corrigés ensuite : chiffre périmé cellule 52, étiquettes de la carte, libellés du script, p calculé).
-
-1. **Lou lit (à l'aveugle, sans ouvrir les lectures du vérificateur ni `cle_2_LOU_A_LIRE_option_a.csv`)** :
-   - **M013, M014 : FAIT** (Lou : 0 et 0 ; vérificateur : ? et ?). Kappas et précision recalculés.
-   - **Option (a) : FAITE (18/12)** (script `scripts/accord_option_a.py`, `resultats/accord_option_a.csv`, `comparaison_option_a.csv`). Lou / vérificateur sur 44 vignettes : accord 23/44 = 0,52 [0,38 ; 0,66], **kappa 0,30 [0,14 ; 0,46]** ; « ? » exclus (n = 28) : accord 0,82 [0,64 ; 0,92], **kappa 0,65 [0,38 ; 0,92]**. Les « 1 » de l'agent confirmés par les deux lecteurs : **12/12 = 1,00 [0,76 ; 1,00]** (3 à trancher) ; « 0 » de l'agent : 8 confirmés, 4 à trancher, aucun devenu « 1 » ; « ? » de l'agent : 2 → 0, 1 → 1, 14 à trancher. **21 vignettes à trancher**, dont 5 vrais désaccords 1 contre 0 (B001, B043, B005, B039, B004 : tous issus du balayage ; Lou dit 0, le vérificateur 1). Lou est plus stricte : 25 « 0 » contre 10.
-   - Reste : **trancher les 21** (à deux, sur un agrandissement), puis verdict final de chaque candidat B.
-2. **Zone 6 × 6 km, v1+v2** (notebook 06 partie 12) : **491 candidats Z001…Z491** (`data/candidats_v1v2_systeme.gpkg`), **20 planches** `figures/3_LOU_APRES_VERIFICATEUR_zone_6x6_01..20.png` (identifiant seul). Double lecture : **vérificateur d'abord**, puis Lou (`resultats/3_LOU_APRES_VERIFICATEUR_zone_6x6.csv`). Malaza est retrouvé (candidat à 5 m).
-   ⚠️ v1+v2 ne retrouve que **24 des 32 « 1 »** de la liste B à moins de 100 m ; les 8 manqués viennent tous du balayage à l'œil. **L'inventaire final = Z confirmés ∪ B confirmés** (sinon on perd des sites).
-3. Écrire **`data/sites_inventaire.gpkg`** (sites confirmés par les deux lecteurs : id, x, y, source ; fusion à 50 m) avec la confiance mesurée (accord entre lecteurs) ; vérificateur ; `etat_projet.json` : `inventaire_sites` → valide.
-5. **C – formes**, **D – spectre et usages** (C et D en parallèle), **E – typologie**, **H – robustesse**, puis **F – livraison à Martin**.
-6. À chaque étape : vérificateur → commit + push → `etat_projet.json` → mise à jour de cette section.
-
-**Décisions du 18/12 (Lou)** :
-- **Zone : on garde le 6 × 6 km.** Mahitsy NW reste une zone test (validation de la détection), hors du système étudié.
-- **Lecture de Lou** des 61 candidats hors référence de Mahitsy NW : tableau `01_remote_sensing/resultats/lecture_lou_mahitsy_nw.csv` (codes : `1` site sous la croix ; `D` site à côté, direction dans la colonne `direction` ; `0` pas de site ; `?` incertain). Ne pas lui montrer la lecture du vérificateur avant. Ensuite : chaque `D` repositionné sur le vrai anneau et comparé aux sites de référence, puis kappa Lou / vérificateur.
-- **Étape H – Robustesse** ajoutée au plan (demandes de Gadal : paramètres documentés, sensibilité ±20 %, données non validées justifiées, dépôt complet), à faire après E et avant F.
-
-**Ce que Lou peut faire seule** (facultatif) : trancher les 20 « ? » de G (colonne `correct_lou` de `01_remote_sensing/resultats/verification_120_points_systeme.csv`) et les plans d'eau n° 16, 18, 19, 22, 23.
-
-**Sources Gadal / Accima** (hors dépôt, sur l'ordinateur de Lou) : `OneDrive\Documents\Dossier Madagascar\` → `Notes-documents-photos-Devoir-Master 1 GMS-2026\Juin-2025-Terrain\GADAL 20251210\` (`MAHITSY NW 2025.docx`, `Validations sites\Rapport préliminaire.xlsx`, photos géolocalisées dans `Photos validations sites\Mahitsy`) ; mémoire `Sanley ACCIMA-etu_M2_En_tr.pdf` (seule coordonnée de site : annexe 1, p. 49). `pymupdf` installé dans l'environnement `gms` pour lire les PDF.
+1. **Fin de l'option (a) : FAIT.** Règle de Lou sans arbitrage : confirmé = « 1 » des deux lecteurs ; possible = « 1 » d'un seul (à part, hors statistiques) ; sinon rejeté. `data/sites_inventaire_provisoire.gpkg` : couche `sites` = **13 confirmés** (dont Malaza B024), couche `a_part` = 11 possibles + 17 non relus (script `scripts/inventaire_provisoire.py`). `BINOME.md` section 0 bis : Martin peut commencer. Vérificateur : `a_corriger` (détails corrigés).
+2. **Lecture du vérificateur (4 vérificateurs en parallèle) : FAIT.** 491 candidats Z (`resultats/lecture_verificateur_zone_6x6_part1..4.csv`) : **33 « 1 », 22 « D », 45 « ? », 391 « 0 »**. Les 17 B non relus (planche R, positifs seulement, sans leurres) : 17 « 1 » (`lecture_verificateur_b_non_relus.csv`).
+   **C et D sur les 13 sites provisoires : en cours (vérificateur : `a_corriger`).**
+   - C (`scripts/formes_sites.py`, `resultats/formes_sites_provisoire.csv`) : approche 1, deux dates (Esri 2025 / Wayback < 2017) : 8/13 = 0,62 [0,36 ; 0,82] ; approche 2, 36 rayons contre Hough (même image, peu indépendante) : 12/13 = 0,92 [0,67 ; 0,99] ; approche 3, diamètre retenu contre l'œil du vérificateur : 11/13 = 0,85 [0,58 ; 0,96] après correction du repli de B061 (optimiste : même lecture que celle qui a signalé le défaut). Nombre d'anneaux : l'automatique ne voit pas le 2e anneau de Malaza → **le nombre d'anneaux retenu sera celui lu à l'œil** (accord auto / œil 11/13). Date des photos Wayback : serveur de métadonnées Esri injoignable le 18/12 (limite écrite).
+   - D (`scripts/spectre_usages.py`, `resultats/spectre_usages_provisoire.csv`) : indices aux deux saisons OK. Usage actuel automatique : v1 (classe modale Dynamic World, seuils 15/40/40 %) 6/13 = 0,46 ; v2 (Google Open Buildings + probabilités Dynamic World, classe majoritaire) 8/13 = 0,62. **Approche 3 prévue au point 4** : usage lu à l'œil sur l'image à 1 m par deux lecteurs indépendants, confiance = leur accord.
+   - Planches de contrôle : `figures/planche_controle_sites_provisoire_01..03.png` ; lecture à l'œil : `resultats/controle_oeil_sites_provisoire.csv`.
+3. **⏸ LECTURE DE LOU (en attente)** : `figures/4_LOU_A_LIRE_01..07.png` (157 vignettes L001…L157, mélangées : 100 « 1/D/? » du vérificateur + 40 de ses « 0 » tirés au hasard, graine 20261220 + les 17 B non relus) → remplir `resultats/4_LOU_A_REMPLIR_zone_6x6.csv` (codes `1` / `D` + direction / `0` / `?`). Clé : `resultats/cle_planche_4_lou.csv` (ne pas l'ouvrir). Script : `scripts/planche_4_lou.py`.
+   Ensuite (Claude) : kappa avec et sans « ? » ; taux de sites ratés dans les « 0 » du vérificateur (Wilson, sur les 40 tirés) ; D repositionnés ; règle confirmé / possible / rejeté.
+4. Inventaire final `data/sites_inventaire.gpkg` = Z confirmés ∪ B confirmés, fusion à 50 m, source et confiance par site ; C et D pour tous ; lecture à l'œil (usage, anneaux, diamètre) par deux nouveaux lecteurs à l'aveugle.
+5. E – typologie ; H – robustesse (`PARAMETRES.md` déjà rédigé, sensibilité ±20 % à faire) ; F – livraison à Martin.
+6. Tableau récapitulatif des chiffres à citer + liste des étapes `bloque`.
 
 ## Rendu : 7 janvier 2027
 
