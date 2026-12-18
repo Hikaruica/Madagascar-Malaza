@@ -9,19 +9,19 @@
 
 **Fichiers de Lou** : planches dans `01_remote_sensing/figures/`, tableaux à remplir dans `01_remote_sensing/resultats/`, tous nommés `1_LOU_…`, `2_LOU_…`, `3_LOU_…` (ordre de lecture). **Le vérificateur ne doit ouvrir aucun fichier `*LOU*` ni `lecture_lou*`** (à écrire dans chaque demande de lecture à l'aveugle).
 
-**Décision de Lou (18/12)** : v1+v2 = pré-tri seulement ; chaque candidat confirmé à l'œil (lecture du vérificateur, puis de Lou ; codes 1 / D + direction / 0 / ?). Dans le rendu : **les deux kappas** (0,81 sans les « ? », 0,25 avec) et **les 2 sites hors de la référence de Gadal** (anneaux sous M021 et M037).
+**Décision de Lou (18/12)** : v1+v2 = pré-tri seulement ; chaque candidat confirmé à l'œil (lecture du vérificateur, puis de Lou ; codes 1 / D + direction / 0 / ?). Dans le rendu : **les deux kappas** (0,81 sans les « ? », 0,22 avec, après M013/M014) et **les 2 sites hors de la référence de Gadal** (anneaux sous M021 et M037).
 
 **Test Mahitsy NW, chiffres à citer** (notebook 06 parties 9-10, script `01_remote_sensing/scripts/accord_lecteurs_mahitsy_nw.py`, CSV dans `resultats/`) :
 - Référence : **8 sites** (`gadal_1` = `terrain_1`, colonne `meme_site_que`). 72 candidats bruts → **69 après fusion à 50 m** (M003, M028, M055 absorbés ; identifiants inchangés, colonne `fusionne_dans`).
 - **Rappel** v1+v2 = **7/8 = 0,875 [0,53 ; 0,98]** ; v1 seul 2/8 = 0,25 [0,07 ; 0,59]. Hasard (69 points) : 0,357 ; P(au moins 7/8 au hasard) = **0,004** (calculé dans le script).
-- **Kappa** Lou / vérificateur (bootstrap, 10 000 tirages, graine 0) : 4 codes, n = 61 : **0,25 [0,00 ; 0,47]** ; « ? » exclus, n = 41 : **0,81 [0,46 ; 1,0]**. À recalculer quand M013/M014 seront lus (le script les ajoute tout seul).
+- **Kappa** Lou / vérificateur (bootstrap, 10 000 tirages, graine 0) : 4 codes, n = 63 (M013, M014 compris) : **0,22 [−0,03 ; 0,43]** ; « ? » exclus, n = 41 : **0,81 [0,46 ; 1,0]**. Valeurs définitives (M013 et M014 : Lou 0, vérificateur ? → exclus de la précision, qui ne change pas).
 - **Précision** (accord des deux lecteurs, « ? » exclus, D = faux, 9 candidats sur la référence comptés justes) : **11/48 = 0,23 [0,13 ; 0,37]** → sous 0,80, d'où le pré-tri. Elle compte des candidats, pas des sites (M018/M022 et M043/M048 : deux candidats sur un même site).
 - **D repositionnés** (`data/d_repositionnes_mahitsy_nw.gpkg`) : M023+M025 → anneau sous M021 (hors référence) ; M039 → terrain_4 (référence) ; M044 → anneau sous M037 (hors référence) ; M017 → pas d'anneau net.
 - Antériorité de la tolérance et du protocole **non prouvée** (même commit) et léger biais de sélection du choix v1+v2 : écrit dans le notebook, à redire dans le rendu.
 - Corrections du vérificateur (point 2 d'avant) : **faites et contrôlées** (2e passage, 18/12 soir : `a_corriger` pour des détails, corrigés ensuite : chiffre périmé cellule 52, étiquettes de la carte, libellés du script, p calculé).
 
 1. **Lou lit (à l'aveugle, sans ouvrir les lectures du vérificateur ni `cle_2_LOU_A_LIRE_option_a.csv`)** :
-   - **M013, M014 : PAS ENCORE REMPLI** (le fichier Excel trouvé était vide) (planche `figures/1_LOU_A_LIRE_M013_M014_01.png`) → `resultats/1_LOU_A_REMPLIR_M013_M014.csv`. Puis relancer le script d'accord : kappas et précision définitifs.
+   - **M013, M014 : FAIT** (Lou : 0 et 0 ; vérificateur : ? et ?). Kappas et précision recalculés.
    - **Option (a) : FAITE (18/12)** (script `scripts/accord_option_a.py`, `resultats/accord_option_a.csv`, `comparaison_option_a.csv`). Lou / vérificateur sur 44 vignettes : accord 23/44 = 0,52 [0,38 ; 0,66], **kappa 0,30 [0,14 ; 0,46]** ; « ? » exclus (n = 28) : accord 0,82 [0,64 ; 0,92], **kappa 0,65 [0,38 ; 0,92]**. Les « 1 » de l'agent confirmés par les deux lecteurs : **12/12 = 1,00 [0,76 ; 1,00]** (3 à trancher) ; « 0 » de l'agent : 8 confirmés, 4 à trancher, aucun devenu « 1 » ; « ? » de l'agent : 2 → 0, 1 → 1, 14 à trancher. **21 vignettes à trancher**, dont 5 vrais désaccords 1 contre 0 (B001, B043, B005, B039, B004 : tous issus du balayage ; Lou dit 0, le vérificateur 1). Lou est plus stricte : 25 « 0 » contre 10.
    - Reste : **trancher les 21** (à deux, sur un agrandissement), puis verdict final de chaque candidat B.
 2. **Zone 6 × 6 km, v1+v2** (notebook 06 partie 12) : **491 candidats Z001…Z491** (`data/candidats_v1v2_systeme.gpkg`), **20 planches** `figures/3_LOU_APRES_VERIFICATEUR_zone_6x6_01..20.png` (identifiant seul). Double lecture : **vérificateur d'abord**, puis Lou (`resultats/3_LOU_APRES_VERIFICATEUR_zone_6x6.csv`). Malaza est retrouvé (candidat à 5 m).
