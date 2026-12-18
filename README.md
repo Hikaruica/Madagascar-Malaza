@@ -68,3 +68,6 @@ Brief complet pour le binôme (et pour son Claude) : [`BINOME.md`](BINOME.md).
 - Accima, S. – mémoire de Master 2 (méthodes : ACP, MNF, NDWI, Random Forest sur SPOT-6, Pléiades). **Cité, pas recopié.**
 - Notes et photos de terrain, juin 2025 (secteur de Mahitsy).
 - Mille, A. (1970). *Contribution à l'étude des villages fortifiés de l'Imerina ancien (Madagascar)*.
+
+## Paramètres et cache lourd
+Tous les réglages de la P1, la sensibilité à ±20 % et **comment recréer le cache `data/lourd/`** (non suivi par Git) : voir [`PARAMETRES.md`](PARAMETRES.md).

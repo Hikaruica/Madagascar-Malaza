@@ -1,0 +1,14 @@
+mesure,accord,n,part,ic95,kappa,kappa_ic95
+usage : lecteur 1 contre lecteur 2,30,34,0.882,[0.73 ; 0.95],0.819,[0.62 ; 0.96]
+usage : automatique contre œil (sites où les 2 lecteurs sont d accord),18,30,0.6,[0.42 ; 0.75],0.314,[0.03 ; 0.58]
+usage : automatique contre lecteur 1,20,34,0.588,[0.42 ; 0.74],,
+usage : automatique contre lecteur 2,20,34,0.588,[0.42 ; 0.74],,
+anneaux : lecteur 1 contre lecteur 2 (même nombre),31,34,0.912,[0.77 ; 0.97],,
+emboîté oui/non : lecteur 1 contre lecteur 2,32,34,0.941,[0.81 ; 0.98],0.719,[0.00 ; 1.00]
+anneaux : automatique contre retenu,31,34,0.912,[0.77 ; 0.97],,
+diamètre : lecteur 1 contre lecteur 2 (≤ 20 %),33,34,0.971,[0.85 ; 0.99],,
+diamètre : automatique contre moyenne des 2 lecteurs (≤ 20 %),22,34,0.647,[0.48 ; 0.79],,
+croix dans l anneau (les 2 lecteurs),34,34,1.0,[0.90 ; 1.00],,
+"diamètre à l œil, 2025 contre 2017, lecteur 3 (≤ 20 %)",29,33,0.879,[0.73 ; 0.95],,
+"diamètre à l œil, 2025 contre 2017, lecteur 4 (≤ 20 %)",30,33,0.909,[0.76 ; 0.97],,
+diamètre 2025 : lecteurs 1-2 (moyenne) contre lecteurs 3-4 (moyenne) (≤ 20 %),32,34,0.941,[0.81 ; 0.98],,

@@ -1,0 +1,35 @@
+id,usage_oeil,n_anneaux_oeil,diametre_oeil_m,centre_ok,commentaire
+B008,herbe,1,110,oui,ovale allonge E-O; route au sud
+B017,herbe,1,85,oui,maisons au nord hors enceinte; anneau mieux visible en 2017
+B020,cultive,1,55,oui,interieur sol rouge laboure
+B024,herbe,1,115,oui,friche avec buissons
+B026,herbe,1,155,oui,forme arrondie irreguliere; champ rouge dedans en 2017
+B028,cultive,1,45,oui,difficile: petit anneau colle a un grand anneau habite au NE (non concentrique)
+B036,boise,1,55,oui,arbres et buissons dans l'anneau; champs autour
+B048,herbe,1,35,oui,petit anneau; chemins courbes autour (pas des fosses)
+B055,herbe,1,35,oui,petit anneau peu marque
+B056,herbe,1,155,oui,grand anneau net; quelques bosquets
+B059,boise,1,55,oui,bosquet dans l'anneau; autre anneau dans le coin NO
+B060,herbe,1,125,oui,terrain clair rectangulaire au centre; maisons a l'ouest hors enceinte; bord est noir en 2025
+B061,herbe,1,65,oui,difficile: moitie sud noire en 2025; usage et taille lus surtout sur 2017
+B031,boise,2,165,oui,difficile: anneau interieur boise + fosse exterieur partiel a l'ouest et au sud
+B049,herbe,1,50,oui,enclos bati au nord hors enceinte
+B035,cultive,1,50,oui,champs dans l'anneau
+B042,boise,1,130,oui,arbres avec quelques clairieres; maisons a l'ouest hors enceinte
+B045,herbe,1,35,oui,sol nu; pistes autour
+B014,herbe,1,60,oui,quelques arbres; maisons au NE hors enceinte
+B051,herbe,1,50,oui,anneau faible
+B018,herbe,2,140,oui,difficile: plusieurs arcs concentriques a l'interieur (2 ou 3)
+B021,cultive,1,100,oui,parcelles dans l'anneau
+B041,herbe,1,80,oui,sol nu clair
+B053,cultive,1,45,oui,interieur rouge en 2017; parcelle en 2025
+B052,habite,1,125,oui,maisons a l'ouest dans l'enceinte; interieur vert
+B003,cultive,1,125,oui,parcelles; village a l'ouest hors enceinte
+B013,habite,1,140,oui,difficile: un batiment pres du bord ouest semble a l'interieur; sinon cultive
+Z480,herbe,1,40,oui,petit anneau faible; autre anneau en bas a droite
+Z134,herbe,2,30,oui,difficile: petit anneau dans/contre un anneau plus large a l'ouest; lecture incertaine
+Z427,cultive,1,55,oui,difficile: anneau faible en 2025; interieur rouge laboure en 2017
+Z075,habite,1,105,oui,maisons dans l'enceinte cote ouest; bord ouest du fosse peu visible
+Z252,herbe,1,55,oui,anneau partiel; buissons
+D04,cultive,1,80,oui,interieur rouge laboure
+D05,herbe,1,55,oui,anneau faible en 2025; tache claire au centre en 2017

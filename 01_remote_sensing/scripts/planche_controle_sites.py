@@ -29,6 +29,6 @@ for p0 in range(0, len(g), PAR):
             ax.plot([8, 8 + 50 / m], [h - 10, h - 10], color='white', lw=4, solid_capstyle='butt'); ax.annotate('N', xy=(h - 14, 8), xytext=(h - 14, 34), color='white', ha='center', fontsize=12, fontweight='bold', arrowprops=dict(arrowstyle='-|>', color='white', lw=2)); ax.text(8, h - 16, '50 m', color='white', fontsize=11, fontweight='bold')
             ax.text(5, 5, g.id[k], fontsize=14, fontweight='bold', va='top', bbox=dict(fc='white', ec='k')); ax.set_title(tit, fontsize=10); ax.axis('off')
     fig.suptitle(f'Contrôle à l\'œil des sites (usage actuel, anneaux, évolution) – planche {p0 // PAR + 1}\nVignettes de 220 m, nord en haut. '
-                 'Croix jaune = centre mesuré (étape C). Sources : Esri World Imagery et World Imagery Wayback (Vantor/Maxar) ; date exacte de la photo ancienne indisponible (serveur de métadonnées Esri injoignable).', fontsize=11)
-    fig.tight_layout(rect=(0, 0, 1, 1 - 0.9 / (4.6 * len(sous)))); fig.savefig(f"01_remote_sensing/figures/{prefixe}_{p0 // PAR + 1:02d}.png", dpi=90); plt.close(fig)
+                 'Croix jaune = centre mesuré (étape C).\nSources : Esri World Imagery et World Imagery Wayback (Vantor/Maxar) ; date exacte de la photo ancienne indisponible\n(serveur de métadonnées Esri injoignable le 18/12/2026).', fontsize=11)
+    fig.tight_layout(rect=(0, 0, 1, 1 - 1.4 / (4.6 * len(sous)))); fig.savefig(f"01_remote_sensing/figures/{prefixe}_{p0 // PAR + 1:02d}.png", dpi=90); plt.close(fig)
 print(len(g), 'sites,', (len(g) - 1) // PAR + 1, 'planches')

@@ -17,6 +17,14 @@ import os, sys, math, ee, numpy as np, pandas as pd, geopandas as gpd, rasterio
 from rasterio.mask import mask
 from shapely.geometry import Point
 ee.Initialize(project=os.environ.get('EE_PROJECT', 'madagascar-516817'))
+ee.data.setDeadline(300_000)   # 5 min par requête : sans limite, une connexion bloquée attendait sans fin (18/12)
+
+def info(obj, essais=3):
+    for k in range(essais):
+        try: return obj.getInfo()
+        except Exception as e:
+            print('  requête Earth Engine échouée, nouvel essai :', str(e)[:120], flush=True)
+            if k == essais - 1: raise
 DEBUT, FIN, ORBITE = '2022-07-01', '2025-07-01', 93
 RIZ = 'data/rasters_p1/riziere_rf_optique_systeme.tif'
 
@@ -42,11 +50,13 @@ def composites(region):
     out.append(ee.ImageCollection('GOOGLE/DYNAMICWORLD/V1').filterBounds(region).filterDate('2025-01-01', '2026-01-01').select(DW).mean().rename([f'dw_{c}' for c in DW]))
     return ee.Image.cat(out)
 
+CONF_BAT = float(os.environ.get('CONF_BAT', 0.70))   # confiance minimale Open Buildings (sensibilité : CONF_BAT=0.56 ou 0.84)
+
 def batiments(fc_int):
     """Nombre de bâtiments Google Open Buildings v3 (confiance ≥ 0,70, seuil de précision conseillé par Google) dont le centre est dans l'intérieur."""
-    ob = ee.FeatureCollection('GOOGLE/Research/open-buildings/v3/polygons').filterBounds(fc_int.geometry()).filter(ee.Filter.gte('confidence', 0.70))
+    ob = ee.FeatureCollection('GOOGLE/Research/open-buildings/v3/polygons').filterBounds(fc_int.geometry()).filter(ee.Filter.gte('confidence', CONF_BAT))
     ob = ob.map(lambda b: ee.Feature(b.geometry().centroid(1)))
-    return {f['properties']['id']: f['properties']['n'] for f in fc_int.map(lambda z: z.set('n', ob.filterBounds(z.geometry()).size())).getInfo()['features']}
+    return {f['properties']['id']: f['properties']['n'] for f in info(fc_int.map(lambda z: z.set('n', ob.filterBounds(z.geometry()).size())))['features']}
 
 if __name__ == '__main__':
     f, couche, formes_csv, sortie = sys.argv[1:5]
@@ -64,7 +74,10 @@ if __name__ == '__main__':
             feats.append(ee.Feature(ee.Geometry(gj), {'id': s.id, 'zone': z}))
     fc = ee.FeatureCollection(feats)
     img = composites(fc.geometry().bounds())
-    red = img.reduceRegions(fc, ee.Reducer.mean().combine(ee.Reducer.count(), sharedInputs=True), scale=10, crs='EPSG:32738').getInfo()
+    red = {'features': []}
+    for i in range(0, len(feats), 30):                                     # par paquets de 30 zones (10 sites)
+        red['features'] += info(img.reduceRegions(ee.FeatureCollection(feats[i:i + 30]), ee.Reducer.mean().combine(ee.Reducer.count(), sharedInputs=True), scale=10, crs='EPSG:32738'))['features']
+        print(f'  {min(i + 30, len(feats))}/{len(feats)} zones', flush=True)
     t = pd.DataFrame([dict(id=ft['properties']['id'], zone=ft['properties']['zone'], **{k: v for k, v in ft['properties'].items() if k not in ('id', 'zone')}) for ft in red['features']])
     w = t.pivot(index='id', columns='zone')
     res = pd.DataFrame(meta).set_index('id')

@@ -1,0 +1,35 @@
+id,usage_oeil,n_anneaux_oeil,diametre_oeil_m,centre_ok,commentaire
+Z075,habite,1,95,oui,maisons dans la moitie ouest de l'enceinte
+Z252,herbe,1,55,oui,interieur herbeux; bosquets a l'est hors anneau
+D04,cultive,1,80,oui,sol rouge laboure; maisons au sud-ouest hors anneau
+D05,herbe,1,50,oui,fosse peu marque en 2025; tache claire au centre en 2017
+B052,habite,1,130,oui,maisons cote ouest dans l'enceinte; reste herbe et arbres
+B003,cultive,1,120,oui,parcelles dans tout l'interieur
+B013,habite,1,145,oui,ovale N-S 145x125; un batiment a l'ouest dans l'enceinte; reste champs et arbres
+Z480,herbe,1,40,oui,petite construction dans l'anneau (case ou tombeau ?)
+Z134,cultive,2,30,oui,petit anneau sous la croix et anneaux accoles/partiels autour; lecture incertaine
+Z427,cultive,1,45,oui,fosse faible en 2025; interieur laboure en 2017; arc clair au nord
+B014,herbe,1,65,oui,quelques arbres
+B051,herbe,2,55,oui,double ligne concentrique serree surtout visible en 2017
+B018,herbe,3,130,oui,ovale; deux lignes concentriques internes; trace d'un grand anneau exterieur a l'ouest
+B021,cultive,1,110,oui,parcelles; arbres le long du fosse ouest
+B041,herbe,1,80,oui,ovale 80x65
+B053,cultive,1,45,oui,interieur en champ
+B061,cultive,1,60,oui,image 2025 a moitie noire; mesure sur la photo 2017; sol rouge dans la partie nord visible
+B031,boise,2,165,oui,fosse exterieur partiel au sud-ouest
+B049,herbe,1,55,oui,sol nu et herbe; batiments au nord hors anneau
+B035,cultive,1,50,oui,sol rouge laboure; arc a l'est en 2017 peut-etre un second fosse
+B042,boise,1,130,oui,arbres et clairieres; croix pres du bord ouest
+B045,herbe,1,40,oui,
+B036,boise,1,55,oui,interieur mi-arbustes mi-sol rouge; batiment a l'ouest hors anneau; usage incertain
+B048,cultive,1,45,oui,interieur en jachere en 2025 laboure en 2017
+B055,herbe,1,35,oui,
+B056,herbe,1,155,oui,quelques bosquets
+B059,boise,1,60,oui,arbustes sur la plus grande partie
+B060,herbe,1,125,oui,rectangle nu au centre (terrain de sport ?); bord est coupe sur 2025
+B008,herbe,1,115,oui,ovale 115x70
+B017,cultive,1,95,oui,interieur divise en parcelles peu marquees; maisons au nord hors anneau
+B020,cultive,1,65,oui,ovale 65x55; sol rouge laboure
+B024,herbe,2,115,oui,anneau exterieur concentrique complet d'environ 130 m
+B026,herbe,1,155,oui,ovale 155x120; bosquets
+B028,cultive,1,45,oui,anneaux voisins accoles (village a l'est) non concentriques

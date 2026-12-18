@@ -75,11 +75,11 @@ def arc_max(P, r):
         run = run + 1 if v else 0; best = max(best, run)
     return min(best, len(ok))
 
-def mesurer(gris, mpp, cx, cy, R_cible=None):
+def mesurer(gris, mpp, cx, cy, R_cible=None, demi=20):
     """Anneaux et cercle principal autour de (cx, cy) en pixels ; recentrage 2 fois.
     R_cible (photo ancienne) : on mesure l'anneau le plus proche de celui de 2025 (même anneau), pas forcément le plus marqué."""
     # centre de départ : celui (± 20 m, pas de 4 m) où un anneau est le plus complet (photos anciennes décalées d'≈ 10 m, points des sites à ± 10-20 m)
-    grille = [(cx + dx / mpp, cy + dy / mpp) for dx in range(-20, 21, 4) for dy in range(-20, 21, 4)]
+    grille = [(cx + dx / mpp, cy + dy / mpp) for dx in range(-demi, demi + 1, 4) for dy in range(-demi, demi + 1, 4)]
     cx, cy = max(grille, key=lambda c: max([h for _, h in anneaux(profils(gris, c[0], c[1], mpp))], default=0))
     for _ in range(3):
         P = profils(gris, cx, cy, mpp); A = anneaux(P)
@@ -176,7 +176,8 @@ def relief(g):
 def un_site(row):
     x, y = row.geometry.x, row.geometry.y
     gA, mA = gris_esri(x, y); c0 = gA.shape[0] / 2
-    A = mesurer(gA, mA, c0, c0)
+    demi = 40 if row.id.startswith('D') else 20      # anneaux D : position estimée (direction lue, distance supposée) -> recherche ± 40 m
+    A = mesurer(gA, mA, c0, c0, demi=demi)
     res = dict(id=row.id)
     if A:
         xA, yA = x + (A['cx'] - c0) * mA, y - (A['cy'] - c0) * mA
@@ -187,7 +188,7 @@ def un_site(row):
                    entrees_azimuts=' ; '.join(str(a) for a in entrees(A['trous'])), n_entrees=len(entrees(A['trous'])))
     lon, lat = gpd.GeoSeries([row.geometry], crs=32738).to_crs(4326).iloc[0].coords[0]
     gB, mB, dateB, satB = gris_wayback(lon, lat)
-    B = mesurer(gB, mB, gB.shape[1] / 2, gB.shape[0] / 2, R_cible=A['R'] if A else None) if gB.std() > 1 else None
+    B = mesurer(gB, mB, gB.shape[1] / 2, gB.shape[0] / 2, R_cible=A['R'] if A else None, demi=demi) if gB.std() > 1 else None
     M = A or B                                   # mesure 2025, sinon photo ancienne
     if M:
         # anneau principal + anneaux secondaires : arc continu ≥ 90° (9 rayons) au même rayon ± 4 m, à chacune des dates disponibles

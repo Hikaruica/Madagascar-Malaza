@@ -1,0 +1,3 @@
+g,n,diametre_m,largeur_fosse_m,n_entrees,tpi_m,dist_riziere_m,denivele_riziere_m,emboites,en_hauteur,usage_retenu,sites
+A,30,61.2,5.0,1.0,9.6,94.5,1.8,0/30,28/30,herbe 13 ; cultive 8 ; indetermine 3 ; boise 3 ; habite 3,B008 B017 B020 B026 B028 B036 B048 B055 B056 B059 B060 B061 B049 B035 B042 B045 B014 B051 B021 B041 B053 B052 B003 B013 Z480 Z427 Z075 Z252 D04 D05
+B,4,125.0,4.8,1.0,32.4,105.0,24.8,4/4,3/4,herbe 2 ; boise 1 ; indetermine 1,B024 B031 B018 Z134

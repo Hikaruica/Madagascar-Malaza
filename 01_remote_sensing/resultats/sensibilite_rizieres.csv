@@ -1,0 +1,6 @@
+reglage,valeur,etiquettes_riz_sures_ha,seuil_cv,surface_riziere_ha,precision_brute_100_points,conclusion_inchangee
+règle de Xiao (LSWI + k ≥ EVI),"k = 0.04, seuil 0.45",275.1,0.45,891.7,0.97,True
+seuil de probabilité rizière,"k = 0.05, seuil 0.4",276.6,0.5,910.1,0.97,True
+référence,"k = 0.05, seuil 0.5",276.6,0.5,869.4,0.97,True
+seuil de probabilité rizière,"k = 0.05, seuil 0.6",276.6,0.5,836.5,0.97,True
+règle de Xiao (LSWI + k ≥ EVI),"k = 0.06, seuil 0.5",278.4,0.5,861.7,0.97,True

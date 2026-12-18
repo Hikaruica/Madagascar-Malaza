@@ -1,0 +1,24 @@
+reglage,valeur,resultat,conclusion_inchangee,conclusion
+seuils a contrario v1 et v2,× 0.8,1161 candidats ; rappel des 34 sites confirmés à 50 m : 0.74,oui,la détection seule reste sous 80 % de rappel : elle sert seulement à pré-trier
+seuils a contrario v1 et v2,× 1.0,491 candidats ; rappel des 34 sites confirmés à 50 m : 0.65,oui,la détection seule reste sous 80 % de rappel : elle sert seulement à pré-trier
+seuils a contrario v1 et v2,× 1.2,224 candidats ; rappel des 34 sites confirmés à 50 m : 0.62,oui,la détection seule reste sous 80 % de rappel : elle sert seulement à pré-trier
+tolérance de correspondance (test Mahitsy NW),× 0.8,rappel v1+v2 5/8 = 0.62 (69 candidats),non,"rappel de v1+v2 sur la référence ≥ 0,80"
+tolérance de correspondance (test Mahitsy NW),× 1.0,rappel v1+v2 7/8 = 0.88 (69 candidats),oui,"rappel de v1+v2 sur la référence ≥ 0,80"
+tolérance de correspondance (test Mahitsy NW),× 1.2,rappel v1+v2 7/8 = 0.88 (69 candidats),oui,"rappel de v1+v2 sur la référence ≥ 0,80"
+distance de fusion des doublons,40 m,"34 sites confirmés, 32 possibles (avant les 2 doublons de possibles vus à l œil)",oui,au moins 30 sites confirmés : une seule typologie (règle de Lou)
+distance de fusion des doublons,50 m,"34 sites confirmés, 32 possibles (avant les 2 doublons de possibles vus à l œil)",oui,au moins 30 sites confirmés : une seule typologie (règle de Lou)
+distance de fusion des doublons,60 m,"34 sites confirmés, 29 possibles (avant les 2 doublons de possibles vus à l œil)",oui,au moins 30 sites confirmés : une seule typologie (règle de Lou)
+tolérance de répétabilité du diamètre,16%,deux dates 23/34 = 0.68 ; deux méthodes 31/34 = 0.91,oui,la répétabilité AUTOMATIQUE entre deux dates reste sous 80 % (« non » = conclusion fragile : passe au-dessus)
+tolérance de répétabilité du diamètre,20%,deux dates 24/34 = 0.71 ; deux méthodes 32/34 = 0.94,oui,la répétabilité AUTOMATIQUE entre deux dates reste sous 80 % (« non » = conclusion fragile : passe au-dessus)
+tolérance de répétabilité du diamètre,24%,deux dates 28/34 = 0.82 ; deux méthodes 32/34 = 0.94,non,la répétabilité AUTOMATIQUE entre deux dates reste sous 80 % (« non » = conclusion fragile : passe au-dessus)
+seuil du TPI (sommet / fond),± 4 m,sommet 0.76 ; bas de pente ou fond 0.00,oui,la majorité des sites est en sommet
+seuil du TPI (sommet / fond),± 5 m,sommet 0.74 ; bas de pente ou fond 0.00,oui,la majorité des sites est en sommet
+seuil du TPI (sommet / fond),± 6 m,sommet 0.68 ; bas de pente ou fond 0.00,oui,la majorité des sites est en sommet
+confiance minimale des bâtiments (Open Buildings),0.56,abandonné en herbe 23 ; habité 5 ; cultivé 5 ; boisé 1,non,nombre de sites « habités » de l usage automatique (3) inchangé ; la classe la plus fréquente (abandonné en herbe) reste la même
+confiance minimale des bâtiments (Open Buildings),0.70,abandonné en herbe 24 ; cultivé 6 ; habité 3 ; boisé 1,oui,nombre de sites « habités » de l usage automatique (3) inchangé ; la classe la plus fréquente (abandonné en herbe) reste la même
+confiance minimale des bâtiments (Open Buildings),0.84,abandonné en herbe 25 ; cultivé 6 ; boisé 2 ; habité 1,non,nombre de sites « habités » de l usage automatique (3) inchangé ; la classe la plus fréquente (abandonné en herbe) reste la même
+règle de Xiao (LSWI + k ≥ EVI),"k = 0.04, seuil 0.45",rizière 891.7 ha ; précision brute (100 points) 0.97,oui,"surface dans l'IC validé [732 ; 971] ha et précision ≥ 0,80"
+seuil de probabilité rizière,"k = 0.05, seuil 0.4",rizière 910.1 ha ; précision brute (100 points) 0.97,oui,"surface dans l'IC validé [732 ; 971] ha et précision ≥ 0,80"
+référence,"k = 0.05, seuil 0.5",rizière 869.4 ha ; précision brute (100 points) 0.97,oui,"surface dans l'IC validé [732 ; 971] ha et précision ≥ 0,80"
+seuil de probabilité rizière,"k = 0.05, seuil 0.6",rizière 836.5 ha ; précision brute (100 points) 0.97,oui,"surface dans l'IC validé [732 ; 971] ha et précision ≥ 0,80"
+règle de Xiao (LSWI + k ≥ EVI),"k = 0.06, seuil 0.5",rizière 861.7 ha ; précision brute (100 points) 0.97,oui,"surface dans l'IC validé [732 ; 971] ha et précision ≥ 0,80"

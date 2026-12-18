@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-18",
+  "mis_a_jour": "2026-12-19",
   "cadre": "système territorial des sites à fossés autour de Malaza (depuis le 17/12/2026)",
   "regle": "quand une production change, toutes celles qui en dépendent passent à 'a_revalider'",
   "productions": {
@@ -37,41 +37,42 @@
     },
     "inventaire_sites": {
       "fichier": "data/sites_inventaire.gpkg",
-      "version": null,
-      "statut": "en_cours",
+      "version": "v1 (18/12)",
+      "statut": "valide",
       "depend_de": [
         "zone_systeme"
       ],
-      "note": "Décision de Lou (18/12) : détection v1+v2 = pré-tri seulement, chaque candidat confirmé à l'œil (vérificateur puis Lou). Test Mahitsy NW (n = 8, gadal_1 = terrain_1) : rappel 7/8 = 0,875 [0,53 ; 0,98], hasard 0,357, p = 0,004 ; précision sur accord 11/48 = 0,23 [0,13 ; 0,37] ; kappa 0,81 [0,46 ; 1,0] sans « ? », 0,22 [−0,03 ; 0,43] avec (n = 63) ; 2 sites hors référence (M021, M037). En attente : lectures de Lou (M013/M014, option (a) 44 vignettes) ; double lecture des 491 candidats Z de la zone 6x6 (data/candidats_v1v2_systeme.gpkg) ; inventaire final = Z confirmés ∪ B confirmés (v1+v2 manque 8 des 32 « 1 » de B, tous du balayage). Option (a) faite : kappa Lou/vérificateur 0,30 [0,14 ; 0,46] (0,65 [0,38 ; 0,92] sans « ? ») ; « 1 » de l'agent confirmés 12/12 [0,76 ; 1,00] ; 21 vignettes à trancher. M013/M014 lus (Lou 0, vérificateur ?)."
+      "note": "34 confirmés (2 lecteurs à l aveugle), 30 possibles ; kappa sans « ? » 0,71 [0,59 ; 0,82] ; sites ratés 0/40 [0 ; 0,09] ; détection automatique seule bloque (rappel 0,65) : pré-tri"
     },
     "criteres_morphologiques": {
       "fichier": "data/sites_inventaire.gpkg",
-      "version": "v1 provisoire (13 sites)",
-      "statut": "en_cours",
+      "version": "v2 (34 sites)",
+      "statut": "valide_provisoire",
       "depend_de": [
         "inventaire_sites"
       ],
-      "note": "formes_sites.py ; répétabilité : deux dates 0,62 ; deux méthodes 0,92 ; œil 0,85 (optimiste) ; anneaux à l'œil ; vérificateur a_corriger, corrigé"
+      "note": "diamètre et anneaux à l œil (2 dates : 0,88-0,91) ; automatique bloque (0,71) ; scripts formes_sites.py, controle_oeil_sites.py ; en attente du notebook 07 qui justifie les choix"
     },
     "criteres_spectraux_usages": {
       "fichier": "data/sites_inventaire.gpkg",
-      "version": "v2 provisoire (13 sites)",
-      "statut": "en_cours",
+      "version": "v2 (34 sites)",
+      "statut": "valide_provisoire",
       "depend_de": [
         "inventaire_sites",
         "classification_v3",
         "rizieres_systeme"
       ],
-      "note": "spectre_usages.py ; usage auto v1 0,46, v2 0,62 contre l'œil ; approche 3 (lecture à l'œil par deux lecteurs) au point 4"
+      "note": "indices aux 2 saisons ; usage à l œil 0,88 [0,73 ; 0,95] ; usage automatique bloque (0,60) ; scripts spectre_usages.py, controle_oeil_sites.py ; en attente du notebook 07 qui justifie les choix"
     },
     "typologie": {
       "fichier": "01_remote_sensing/resultats/typologie.csv",
-      "version": null,
-      "statut": "a_faire",
+      "version": "v1 forme seule (19/12)",
+      "statut": "valide_provisoire",
       "depend_de": [
         "criteres_morphologiques",
         "criteres_spectraux_usages"
-      ]
+      ],
+      "note": "k = 2, silhouette 0,43 ; stabilité médiane 1,00 (min 0,59) ; groupe B = 4 emboîtés ; en attente du notebook 07 qui justifie les choix"
     },
     "rizieres_systeme": {
       "fichier": "data/rasters_p1/riziere_rf_optique_systeme.tif",
@@ -93,15 +94,15 @@
     },
     "robustesse": {
       "fichier": "PARAMETRES.md",
-      "version": null,
-      "statut": "a_faire",
+      "version": "v1 (19/12)",
+      "statut": "valide_provisoire",
       "depend_de": [
         "inventaire_sites",
         "typologie",
         "rizieres_systeme",
         "eau_systeme"
       ],
-      "note": "PARAMETRES.md rédigé (18/12) ; sensibilité ±20 % à faire après E"
+      "note": "PARAMETRES.md + resultats/sensibilite.csv (21 cas, 4 fragiles) ; points 1-7 ; en attente du notebook 07 qui justifie les choix"
     },
     "P2_organisation_territoriale": {
       "fichier": "02_geodata_processing/",
@@ -129,7 +130,7 @@
     "inventaire_provisoire": {
       "fichier": "data/sites_inventaire_provisoire.gpkg",
       "version": "v1 (18/12)",
-      "statut": "valide_provisoire",
+      "statut": "remplace",
       "depend_de": [
         "inventaire_sites"
       ],
@@ -137,7 +138,7 @@
         "01_remote_sensing/resultats/comparaison_option_a.csv",
         "data/sites_candidats.gpkg"
       ],
-      "note": "13 confirmés (1 des deux lecteurs) dont Malaza B024 ; a_part : 11 possibles + 17 non relus (planche R, relue par le vérificateur : 17 « 1 » ; lecture de Lou à l'étape 3). Contrôle vérificateur : a_corriger (détails corrigés)."
+      "note": "remplacé par data/sites_inventaire.gpkg (19/12)"
     }
   }
 }

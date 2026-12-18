@@ -1,0 +1,65 @@
+id,nom,source,lecteurs,statut,confiance,absorbe,x,y,lon,lat
+B008,,B_option_a,ver+lou,confirme,"kappa sans « ? » 0,65 [0,38 ; 0,92], n = 28 (option (a))",,750120.9,7925139.0,47.372389,-18.75027
+B017,,B_option_a,ver+lou,confirme,"kappa sans « ? » 0,65 [0,38 ; 0,92], n = 28 (option (a))",D18,749430.9,7923948.0,47.365998,-18.761108
+B020,,B_option_a,ver+lou,confirme,"kappa sans « ? » 0,65 [0,38 ; 0,92], n = 28 (option (a))",Z207,746863.9,7923527.0,47.341716,-18.765216
+B024,Malaza,reference,ver+lou,confirme,"site de référence (terrain, Gadal)",Z229,747980.9,7923194.0,47.352347,-18.76809
+B026,,B_option_a,ver+lou,confirme,"kappa sans « ? » 0,65 [0,38 ; 0,92], n = 28 (option (a))",Z227,747265.9,7923113.0,47.345579,-18.768907
+B028,,B_option_a,ver+lou,confirme,"kappa sans « ? » 0,65 [0,38 ; 0,92], n = 28 (option (a))",Z254,748864.9,7922744.0,47.360784,-18.772048
+B036,,B_option_a,ver+lou,confirme,"kappa sans « ? » 0,65 [0,38 ; 0,92], n = 28 (option (a))",Z332,747948.9,7921914.0,47.352204,-18.779653
+B048,,B_option_a,ver+lou,confirme,"kappa sans « ? » 0,65 [0,38 ; 0,92], n = 28 (option (a))",Z389,746668.9,7921097.0,47.340171,-18.787183
+B055,,B_option_a,ver+lou,confirme,"kappa sans « ? » 0,65 [0,38 ; 0,92], n = 28 (option (a))",D10,750216.9,7920887.0,47.373836,-18.788655
+B056,,B_option_a,ver+lou,confirme,"kappa sans « ? » 0,65 [0,38 ; 0,92], n = 28 (option (a))",Z412,746086.9,7920748.0,47.334696,-18.790404
+B059,,B_option_a,ver+lou,confirme,"kappa sans « ? » 0,65 [0,38 ; 0,92], n = 28 (option (a))",D07,750325.9,7920507.0,47.374918,-18.792073
+B060,,B_option_a,ver+lou,confirme,"kappa sans « ? » 0,65 [0,38 ; 0,92], n = 28 (option (a))",Z485,750917.9,7920324.0,47.380554,-18.793654
+B061,,B_option_a,ver+lou,confirme,"kappa sans « ? » 0,65 [0,38 ; 0,92], n = 28 (option (a))",,746863.9,7920196.0,47.342132,-18.795296
+B031,,B_planche_4,ver+lou,confirme,lot sans leurres (17 « 1 » du vérificateur) : kappa non calculable ; 14/17 « 1 » de Lou,,748608.9,7922408.0,47.3584,-18.775113
+B049,,B_planche_4,ver+lou,confirme,lot sans leurres (17 « 1 » du vérificateur) : kappa non calculable ; 14/17 « 1 » de Lou,Z400,749214.9,7921132.0,47.364305,-18.786563
+B035,,B_planche_4,ver+lou,confirme,lot sans leurres (17 « 1 » du vérificateur) : kappa non calculable ; 14/17 « 1 » de Lou,Z331,747760.9,7921928.0,47.35042,-18.779549
+B042,,B_planche_4,ver+lou,confirme,lot sans leurres (17 « 1 » du vérificateur) : kappa non calculable ; 14/17 « 1 » de Lou,Z375,747123.9,7921381.0,47.344449,-18.784564
+B045,,B_planche_4,ver+lou,confirme,lot sans leurres (17 « 1 » du vérificateur) : kappa non calculable ; 14/17 « 1 » de Lou,Z376,747468.9,7921248.0,47.347737,-18.785724
+B014,,B_planche_4,ver+lou,confirme,lot sans leurres (17 « 1 » du vérificateur) : kappa non calculable ; 14/17 « 1 » de Lou,Z145,746935.9,7924391.0,47.342291,-18.757406
+B051,,B_planche_4,ver+lou,confirme,lot sans leurres (17 « 1 » du vérificateur) : kappa non calculable ; 14/17 « 1 » de Lou,,745724.9,7920967.0,47.331237,-18.788469
+B018,,B_planche_4,ver+lou,confirme,lot sans leurres (17 « 1 » du vérificateur) : kappa non calculable ; 14/17 « 1 » de Lou,,750629.9,7923781.0,47.377385,-18.762472
+B021,,B_planche_4,ver+lou,confirme,lot sans leurres (17 « 1 » du vérificateur) : kappa non calculable ; 14/17 « 1 » de Lou,Z202,745956.9,7923442.0,47.333129,-18.766091
+B041,,B_planche_4,ver+lou,confirme,lot sans leurres (17 « 1 » du vérificateur) : kappa non calculable ; 14/17 « 1 » de Lou,Z381,749166.9,7921466.0,47.363808,-18.783553
+B053,,B_planche_4,ver+lou,confirme,lot sans leurres (17 « 1 » du vérificateur) : kappa non calculable ; 14/17 « 1 » de Lou,Z417,746556.9,7920874.0,47.339137,-18.78921
+B052,,B_planche_4,ver+lou,confirme,lot sans leurres (17 « 1 » du vérificateur) : kappa non calculable ; 14/17 « 1 » de Lou,Z394,748155.9,7920973.0,47.354285,-18.788126
+B003,,B_planche_4,ver+lou,confirme,lot sans leurres (17 « 1 » du vérificateur) : kappa non calculable ; 14/17 « 1 » de Lou,Z050,748033.9,7925689.0,47.352537,-18.745554
+B013,,B_planche_4,ver+lou,confirme,lot sans leurres (17 « 1 » du vérificateur) : kappa non calculable ; 14/17 « 1 » de Lou,,746501.9,7924403.0,47.338176,-18.757349
+Z480,,Z_planche_4,ver+lou,confirme,"kappa sans « ? » 0,71 [0,59 ; 0,82], n = 104 (planche 4)",B058,750246.9,7920586.0,47.374159,-18.791369
+Z134,,Z_planche_4,ver+lou,confirme,"kappa sans « ? » 0,71 [0,59 ; 0,82], n = 104 (planche 4)",,750790.9,7924688.0,47.378797,-18.754262
+Z427,,Z_planche_4,ver+lou,confirme,"kappa sans « ? » 0,71 [0,59 ; 0,82], n = 104 (planche 4)",,747574.9,7920668.0,47.348815,-18.790949
+Z075,,Z_planche_4,ver+lou,confirme,"kappa sans « ? » 0,71 [0,59 ; 0,82], n = 104 (planche 4)",,749708.9,7925298.0,47.368463,-18.748884
+Z252,,Z_planche_4,ver+lou,confirme,"kappa sans « ? » 0,71 [0,59 ; 0,82], n = 104 (planche 4)",,748424.9,7922864.0,47.356598,-18.771017
+D04,,D_planche_4,lou+ver,confirme,anneau désigné par les deux lecteurs (planche 4) ; position estimée puis recalée sur le score Hough,B010,746425.0,7924830.0,47.337394,-18.753502
+D05,,D_planche_4,lou+ver,confirme,anneau désigné par les deux lecteurs (planche 4) ; position estimée puis recalée sur le score Hough,,746637.0,7921408.0,47.33983,-18.784379
+B001,,B_option_a,un seul,possible,« 1 » d'un seul lecteur : hors statistiques,,749308.9,7926016.0,47.364582,-18.742448
+B004,,B_option_a,un seul,possible,« 1 » d'un seul lecteur : hors statistiques,,745023.9,7925626.0,47.324013,-18.746479
+B005,,B_option_a,un seul,possible,« 1 » d'un seul lecteur : hors statistiques,,747542.9,7925560.0,47.347899,-18.746777
+B011,,B_option_a,un seul,possible,« 1 » d'un seul lecteur : hors statistiques,,747909.9,7924591.0,47.351499,-18.755484
+B023,,B_option_a,un seul,possible,« 1 » d'un seul lecteur : hors statistiques,D20 ; Z231,748724.9,7923295.0,47.359388,-18.767089
+B039,,B_option_a,un seul,possible,« 1 » d'un seul lecteur : hors statistiques,,746978.9,7921650.0,47.343041,-18.782153
+B043,,B_option_a,un seul,possible,« 1 » d'un seul lecteur : hors statistiques,,745608.9,7921340.0,47.330091,-18.785114
+B046,,B_option_a,un seul,possible,« 1 » d'un seul lecteur : hors statistiques,,748666.9,7921194.0,47.359102,-18.786069
+B047,,B_option_a,un seul,possible,« 1 » d'un seul lecteur : hors statistiques,,749576.9,7921238.0,47.367724,-18.785562
+B007,,B_planche_4,ver,possible,« 1 » d'un seul lecteur : hors statistiques,Z079 ; D02,745078.9,7925090.0,47.324601,-18.751313
+B027,,B_planche_4,ver,possible,« 1 » d'un seul lecteur : hors statistiques,Z253,748820.9,7922702.0,47.360372,-18.772433
+B012,,B_planche_4,ver,possible,« 1 » d'un seul lecteur : hors statistiques,,746509.9,7924503.0,47.338239,-18.756445
+Z228,,Z_planche_4,ver,possible,« 1 » d'un seul lecteur : hors statistiques,,747778.9,7923156.0,47.350437,-18.768458
+Z201,,Z_planche_4,ver,possible,« 1 » d'un seul lecteur : hors statistiques,,745556.9,7923344.0,47.329349,-18.767024
+Z437,,Z_planche_4,ver,possible,« 1 » d'un seul lecteur : hors statistiques,,749390.9,7920660.0,47.366034,-18.790804
+Z399,,Z_planche_4,ver,possible,« 1 » d'un seul lecteur : hors statistiques,,748838.9,7921084.0,47.360747,-18.787041
+Z335,,Z_planche_4,ver,possible,« 1 » d'un seul lecteur : hors statistiques,,748700.9,7921970.0,47.359327,-18.779057
+Z403,,Z_planche_4,+lou,possible,« 1 » d'un seul lecteur : hors statistiques,,750286.9,7920934.0,47.374494,-18.788222
+Z200,,Z_planche_4,ver,possible,« 1 » d'un seul lecteur : hors statistiques,,750204.9,7923858.0,47.373347,-18.761828
+Z199,,Z_planche_4,ver,possible,« 1 » d'un seul lecteur : hors statistiques,,750098.9,7923874.0,47.37234,-18.761696
+Z266,,Z_planche_4,+lou,possible,« 1 » d'un seul lecteur : hors statistiques,,745360.9,7922622.0,47.32758,-18.773567
+D03,,D_planche_4,ver,possible,« 1 » d'un seul lecteur : hors statistiques,,745523.0,7920290.0,47.329407,-18.794607
+D06,,D_planche_4,ver,possible,« 1 » d'un seul lecteur : hors statistiques,,748831.0,7920568.0,47.360737,-18.791702
+D09,,D_planche_4,ver,possible,« 1 » d'un seul lecteur : hors statistiques,,747491.0,7921330.0,47.347936,-18.784981
+D13,,D_planche_4,ver,possible,« 1 » d'un seul lecteur : hors statistiques,,746091.0,7924566.0,47.33426,-18.755926
+D14,,D_planche_4,ver,possible,« 1 » d'un seul lecteur : hors statistiques,,747757.0,7923812.0,47.350147,-18.762537
+D15,,D_planche_4,ver,possible,« 1 » d'un seul lecteur : hors statistiques,,749195.0,7924098.0,47.363743,-18.759782
+D16,,D_planche_4,ver,possible,« 1 » d'un seul lecteur : hors statistiques,,746355.0,7923282.0,47.336923,-18.767489
+D21,,D_planche_4,lou,possible,« 1 » d'un seul lecteur : hors statistiques,,747989.0,7921948.0,47.35258,-18.779341
+D22,,D_planche_4,lou,possible,« 1 » d'un seul lecteur : hors statistiques,,750194.9,7920786.0,47.373641,-18.789569

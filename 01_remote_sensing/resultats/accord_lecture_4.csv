@@ -1,0 +1,4 @@
+comparaison,n,accord,accord_brut,accord_ic95,kappa,kappa_ic95
+"4 codes, 157 vignettes",157,86,0.548,[0.47 ; 0.62],0.386,[0.30 ; 0.48]
+« ? » exclus,104,85,0.817,[0.73 ; 0.88],0.706,[0.59 ; 0.82]
+"Z seuls (sans les 17 B), 4 codes",140,72,0.514,[0.43 ; 0.60],0.335,[0.24 ; 0.43]

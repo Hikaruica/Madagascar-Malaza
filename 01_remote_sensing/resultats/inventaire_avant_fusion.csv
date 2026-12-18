@@ -1,0 +1,93 @@
+id,nom,source,lecteurs,statut,x,y
+B008,,B_option_a,ver+lou,confirme,750120.9,7925139.0
+B017,,B_option_a,ver+lou,confirme,749430.9,7923948.0
+B020,,B_option_a,ver+lou,confirme,746863.9,7923527.0
+B024,Malaza,reference,ver+lou,confirme,747980.9,7923194.0
+B026,,B_option_a,ver+lou,confirme,747265.9,7923113.0
+B028,,B_option_a,ver+lou,confirme,748864.9,7922744.0
+B036,,B_option_a,ver+lou,confirme,747948.9,7921914.0
+B048,,B_option_a,ver+lou,confirme,746668.9,7921097.0
+B055,,B_option_a,ver+lou,confirme,750216.9,7920887.0
+B056,,B_option_a,ver+lou,confirme,746086.9,7920748.0
+B059,,B_option_a,ver+lou,confirme,750325.9,7920507.0
+B060,,B_option_a,ver+lou,confirme,750917.9,7920324.0
+B061,,B_option_a,ver+lou,confirme,746863.9,7920196.0
+B031,,B_planche_4,ver+lou,confirme,748608.9,7922408.0
+B049,,B_planche_4,ver+lou,confirme,749214.9,7921132.0
+B035,,B_planche_4,ver+lou,confirme,747760.9,7921928.0
+B042,,B_planche_4,ver+lou,confirme,747123.9,7921381.0
+B045,,B_planche_4,ver+lou,confirme,747468.9,7921248.0
+B014,,B_planche_4,ver+lou,confirme,746935.9,7924391.0
+B051,,B_planche_4,ver+lou,confirme,745724.9,7920967.0
+B018,,B_planche_4,ver+lou,confirme,750629.9,7923781.0
+B021,,B_planche_4,ver+lou,confirme,745956.9,7923442.0
+B041,,B_planche_4,ver+lou,confirme,749166.9,7921466.0
+B053,,B_planche_4,ver+lou,confirme,746556.9,7920874.0
+B052,,B_planche_4,ver+lou,confirme,748155.9,7920973.0
+B003,,B_planche_4,ver+lou,confirme,748033.9,7925689.0
+B013,,B_planche_4,ver+lou,confirme,746501.9,7924403.0
+Z480,,Z_planche_4,ver+lou,confirme,750246.9,7920586.0
+Z207,,Z_planche_4,ver+lou,confirme,746878.9,7923528.0
+Z145,,Z_planche_4,ver+lou,confirme,746942.9,7924392.0
+Z134,,Z_planche_4,ver+lou,confirme,750790.9,7924688.0
+Z417,,Z_planche_4,ver+lou,confirme,746556.9,7920874.0
+Z376,,Z_planche_4,ver+lou,confirme,747468.9,7921248.0
+Z331,,Z_planche_4,ver+lou,confirme,747760.9,7921928.0
+Z394,,Z_planche_4,ver+lou,confirme,748152.9,7920968.0
+Z332,,Z_planche_4,ver+lou,confirme,747944.9,7921904.0
+Z381,,Z_planche_4,ver+lou,confirme,749166.9,7921466.0
+Z427,,Z_planche_4,ver+lou,confirme,747574.9,7920668.0
+Z375,,Z_planche_4,ver+lou,confirme,747150.9,7921374.0
+Z050,,Z_planche_4,ver+lou,confirme,748034.9,7925680.0
+Z389,,Z_planche_4,ver+lou,confirme,746664.9,7921096.0
+Z075,,Z_planche_4,ver+lou,confirme,749708.9,7925298.0
+Z202,,Z_planche_4,ver+lou,confirme,745962.9,7923438.0
+Z400,,Z_planche_4,ver+lou,confirme,749214.9,7921132.0
+Z485,,Z_planche_4,ver+lou,confirme,750906.9,7920330.0
+Z229,,Z_planche_4,ver+lou,confirme,747980.9,7923194.0
+Z412,,Z_planche_4,ver+lou,confirme,746086.9,7920748.0
+Z252,,Z_planche_4,ver+lou,confirme,748424.9,7922864.0
+D04,,D_planche_4,lou+ver,confirme,746425.0,7924830.0
+D05,,D_planche_4,lou+ver,confirme,746637.0,7921408.0
+D07,,D_planche_4,lou+ver,confirme,750335.0,7920496.0
+D10,,D_planche_4,lou+ver,confirme,750221.0,7920892.0
+D18,,D_planche_4,lou+ver,confirme,749369.0,7923976.0
+B001,,B_option_a,un seul,possible,749308.9,7926016.0
+B004,,B_option_a,un seul,possible,745023.9,7925626.0
+B005,,B_option_a,un seul,possible,747542.9,7925560.0
+B010,,B_option_a,un seul,possible,746425.9,7924834.0
+B011,,B_option_a,un seul,possible,747909.9,7924591.0
+B023,,B_option_a,un seul,possible,748724.9,7923295.0
+B039,,B_option_a,un seul,possible,746978.9,7921650.0
+B043,,B_option_a,un seul,possible,745608.9,7921340.0
+B046,,B_option_a,un seul,possible,748666.9,7921194.0
+B047,,B_option_a,un seul,possible,749576.9,7921238.0
+B058,,B_option_a,un seul,possible,750235.9,7920592.0
+B007,,B_planche_4,ver,possible,745078.9,7925090.0
+B027,,B_planche_4,ver,possible,748820.9,7922702.0
+B012,,B_planche_4,ver,possible,746509.9,7924503.0
+Z253,,Z_planche_4,ver,possible,748820.9,7922702.0
+Z228,,Z_planche_4,ver,possible,747778.9,7923156.0
+Z201,,Z_planche_4,ver,possible,745556.9,7923344.0
+Z437,,Z_planche_4,ver,possible,749390.9,7920660.0
+Z254,,Z_planche_4,ver,possible,748866.9,7922748.0
+Z399,,Z_planche_4,ver,possible,748838.9,7921084.0
+Z335,,Z_planche_4,ver,possible,748700.9,7921970.0
+Z079,,Z_planche_4,ver,possible,745078.9,7925090.0
+Z403,,Z_planche_4,+lou,possible,750286.9,7920934.0
+Z231,,Z_planche_4,ver,possible,748686.9,7923256.0
+Z200,,Z_planche_4,ver,possible,750204.9,7923858.0
+Z227,,Z_planche_4,ver,possible,747216.9,7923146.0
+Z199,,Z_planche_4,ver,possible,750098.9,7923874.0
+Z266,,Z_planche_4,+lou,possible,745360.9,7922622.0
+D02,,D_planche_4,ver,possible,745079.0,7925090.0
+D03,,D_planche_4,ver,possible,745523.0,7920290.0
+D06,,D_planche_4,ver,possible,748831.0,7920568.0
+D09,,D_planche_4,ver,possible,747491.0,7921330.0
+D13,,D_planche_4,ver,possible,746091.0,7924566.0
+D14,,D_planche_4,ver,possible,747757.0,7923812.0
+D15,,D_planche_4,ver,possible,749195.0,7924098.0
+D16,,D_planche_4,ver,possible,746355.0,7923282.0
+D20,,D_planche_4,lou,possible,748709.0,7923302.0
+D21,,D_planche_4,lou,possible,747989.0,7921948.0
+D22,,D_planche_4,lou,possible,750194.9,7920786.0
