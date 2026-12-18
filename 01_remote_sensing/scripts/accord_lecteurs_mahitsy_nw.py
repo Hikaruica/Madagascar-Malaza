@@ -20,7 +20,7 @@ t = lou[['id', 'code', 'direction', 'commentaire']].rename(columns=lambda c: c +
     ver[['id', 'code', 'direction', 'distance_m', 'commentaire']].rename(columns=lambda c: c + '_ver' if c != 'id' else c), on='id', how='outer', validate='1:1')
 assert len(t) >= 61 and t.id.is_unique and t.code_lou.ne('').all() and t.code_ver.ne('').all(), 'ids ou codes manquants'
 # candidats à lire en plus depuis le passage à 8 sites de référence (M013, M014) : ajoutés quand les deux lectures existent
-fl, fv = R + 'lecture_lou_complement_mahitsy_nw.csv', R + 'lecture_verificateur_complement_mahitsy_nw.csv'
+fl, fv = R + '1_LOU_A_REMPLIR_M013_M014.csv', R + 'lecture_verificateur_complement_mahitsy_nw.csv'
 import os
 if os.path.exists(fl) and os.path.exists(fv):
     cl, cv = pd.read_csv(fl, dtype=str).fillna(''), pd.read_csv(fv, dtype=str).fillna('')

@@ -7,6 +7,8 @@
 
 **À dire à Claude** : « Fais `git pull`, lis `SUIVI.md` (section REPRENDRE ICI) et `BRIEF_AGENTS.md`, puis reprends à l'étape 1 ci-dessous. »
 
+**Fichiers de Lou** : planches dans `01_remote_sensing/figures/`, tableaux à remplir dans `01_remote_sensing/resultats/`, tous nommés `1_LOU_…`, `2_LOU_…`, `3_LOU_…` (ordre de lecture). **Le vérificateur ne doit ouvrir aucun fichier `*LOU*` ni `lecture_lou*`** (à écrire dans chaque demande de lecture à l'aveugle).
+
 **Décision de Lou (18/12)** : v1+v2 = pré-tri seulement ; chaque candidat confirmé à l'œil (lecture du vérificateur, puis de Lou ; codes 1 / D + direction / 0 / ?). Dans le rendu : **les deux kappas** (0,81 sans les « ? », 0,25 avec) et **les 2 sites hors de la référence de Gadal** (anneaux sous M021 et M037).
 
 **Test Mahitsy NW, chiffres à citer** (notebook 06 parties 9-10, script `01_remote_sensing/scripts/accord_lecteurs_mahitsy_nw.py`, CSV dans `resultats/`) :
@@ -19,9 +21,9 @@
 - Corrections du vérificateur (point 2 d'avant) : **faites et contrôlées** (2e passage, 18/12 soir : `a_corriger` pour des détails, corrigés ensuite : chiffre périmé cellule 52, étiquettes de la carte, libellés du script, p calculé).
 
 1. **Lou lit (à l'aveugle, sans ouvrir les lectures du vérificateur ni `cle_2_LOU_A_LIRE_option_a.csv`)** :
-   - **M013, M014** (planche `figures/1_LOU_A_LIRE_M013_M014_01.png`) → `resultats/lecture_lou_complement_mahitsy_nw.csv`. Puis relancer le script d'accord : kappas et précision définitifs.
-   - **Option (a)** : 44 vignettes A01…A44 (`figures/2_LOU_A_LIRE_option_a_01-02.png` : 29 à confirmer + 15 « 1 » au hasard, graine 20261218) → `resultats/lecture_lou_option_a.csv`. Le vérificateur a déjà lu (`lecture_verificateur_option_a.csv`). Ensuite : accord (Wilson) et kappa, avec la clé.
-2. **Zone 6 × 6 km, v1+v2** (notebook 06 partie 12) : **491 candidats Z001…Z491** (`data/candidats_v1v2_systeme.gpkg`), **20 planches** `figures/3_LOU_APRES_VERIFICATEUR_zone_6x6_01..20.png` (identifiant seul). Double lecture : **vérificateur d'abord**, puis Lou (`resultats/lecture_lou_v1v2_systeme.csv`). Malaza est retrouvé (candidat à 5 m).
+   - **M013, M014** (planche `figures/1_LOU_A_LIRE_M013_M014_01.png`) → `resultats/1_LOU_A_REMPLIR_M013_M014.csv`. Puis relancer le script d'accord : kappas et précision définitifs.
+   - **Option (a)** : 44 vignettes A01…A44 (`figures/2_LOU_A_LIRE_option_a_01-02.png` : 29 à confirmer + 15 « 1 » au hasard, graine 20261218) → `resultats/2_LOU_A_REMPLIR_option_a.csv`. Le vérificateur a déjà lu (`lecture_verificateur_option_a.csv`). Ensuite : accord (Wilson) et kappa, avec la clé.
+2. **Zone 6 × 6 km, v1+v2** (notebook 06 partie 12) : **491 candidats Z001…Z491** (`data/candidats_v1v2_systeme.gpkg`), **20 planches** `figures/3_LOU_APRES_VERIFICATEUR_zone_6x6_01..20.png` (identifiant seul). Double lecture : **vérificateur d'abord**, puis Lou (`resultats/3_LOU_APRES_VERIFICATEUR_zone_6x6.csv`). Malaza est retrouvé (candidat à 5 m).
    ⚠️ v1+v2 ne retrouve que **24 des 32 « 1 »** de la liste B à moins de 100 m ; les 8 manqués viennent tous du balayage à l'œil. **L'inventaire final = Z confirmés ∪ B confirmés** (sinon on perd des sites).
 3. Écrire **`data/sites_inventaire.gpkg`** (sites confirmés par les deux lecteurs : id, x, y, source ; fusion à 50 m) avec la confiance mesurée (accord entre lecteurs) ; vérificateur ; `etat_projet.json` : `inventaire_sites` → valide.
 5. **C – formes**, **D – spectre et usages** (C et D en parallèle), **E – typologie**, **H – robustesse**, puis **F – livraison à Martin**.
