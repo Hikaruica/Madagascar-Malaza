@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "fenetre_test_mahitsy_nw",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::32738" } },
+"features": [
+{ "type": "Feature", "properties": { "nom": "Fenêtre de test Mahitsy NW (emprise de l image de référence)" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 752140.0, 7926960.0 ], [ 752140.0, 7928470.0 ], [ 749390.0, 7928470.0 ], [ 749390.0, 7926960.0 ], [ 752140.0, 7926960.0 ] ] ] } }
+]
+}

@@ -1,0 +1,10 @@
+id,source,methode_position,erreur_m,rayon_m,page,tolerance_m,n_photos_terrain_150m,x,y,dist_v1_m,trouve_v1,dist_v1v2_m,trouve_v1v2
+gadal_1,gadal+accima,coordonnee_publiee,1.0,62.0,"Accima 2025, p. 49",63.0,23,751345.5,7928130.4,572.7,False,51.3,True
+gadal_2,gadal,coordonnee_publiee,1.0,75.0,,76.0,18,751236.4,7927448.6,523.4,False,12.1,True
+gadal_3,gadal,coordonnee_publiee,1.0,95.0,,96.0,35,749820.4,7927282.6,1165.3,False,155.8,False
+terrain_1,terrain_2025,georef_image,26.2,79.0,,105.0,23,751329.3,7928037.4,530.3,False,85.9,True
+terrain_2,terrain_2025,georef_image,33.9,65.0,,99.0,0,750906.8,7928010.0,128.1,False,26.3,True
+terrain_3,terrain_2025,georef_image,45.8,49.0,,95.0,0,751932.3,7927553.6,182.5,False,31.9,True
+terrain_4,terrain_2025,georef_image,46.2,34.0,,80.0,0,751774.4,7927473.9,33.9,True,33.9,True
+terrain_5,terrain_2025,georef_image,62.4,28.0,,90.0,0,751917.8,7927234.1,44.4,True,44.4,True
+terrain_6,terrain_2025,georef_image,35.4,59.0,,94.0,0,750880.3,7927282.1,614.6,False,93.3,True
