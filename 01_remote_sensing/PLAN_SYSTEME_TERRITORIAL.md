@@ -55,6 +55,8 @@ A (toi) ──► B detecteur-sites ──► verificateur ──► Lou (0 et �
 
 ## Étape A – La zone élargie (30 min)
 
+> **Décision de Lou (18/12) : on garde le carré de 6 × 6 km.** La fenêtre Mahitsy NW (sites de Gadal, 1 à 2 km au nord-est) reste une **zone test** qui sert seulement à valider la détection ; elle n'entre pas dans le système étudié.
+
 - **Reçoit :** `data/zone_malaza.geojson`, la carte des rizières actuelle.
 - **Produit :** `data/zone_systeme.geojson`.
 - **Choix à argumenter :** un carré d'environ **6 × 6 km** centré sur Malaza (à ajuster), qui contient au moins les vallées rizicoles visibles depuis Malaza, la plaine au sud et les candidats connus de `data/sites_possibles.geojson`. Écris en 3 lignes pourquoi cette taille (territoire de quelques sites voisins, temps de calcul, durée du dossier).
@@ -101,6 +103,20 @@ A (toi) ──► B detecteur-sites ──► verificateur ──► Lou (0 et �
 - **Produit :** `data/rasters_p1/riziere_rf_optique_systeme.tif` (+ probabilité), `eau_permanente_systeme.tif`, `data/plans_eau_candidats.gpkg`.
 - **Méthode :** relancer la même chaîne sur la zone élargie ; validation au hasard (60 points au minimum) et surface corrigée (Olofsson) ; **eau permanente** : MNDWI élevé ET VH bas toute l'année ; repérer les **plans d'eau** et signaler ceux de forme régulière ou endiguée près d'un site (lacs artificiels possibles, à confirmer à l'œil).
 - **Contrôles :** précision et surface corrigée avec intervalles ; comparaison avec la zone de 3 × 3 km sur la partie commune ; aucun relief dans les variables.
+
+## Étape H – Robustesse (demandes de Gadal, 18/12) (0,5 jour, après E)
+
+Gadal a partagé une grille de relecture d'un article (géosimulation markovienne) « à titre d'exemple » : on l'applique au P1.
+
+- **Produit :** `PARAMETRES.md` et `01_remote_sensing/resultats/sensibilite.csv`.
+- **1. Paramètres documentés** (`PARAMETRES.md`) : Random Forest (nombre d'arbres, mtry, graine), taille et provenance des échantillons d'apprentissage et de validation (nombre, source, saison), tous les seuils (Xiao +0,05, v1, v2, NDVI…), tolérances, dates et saisons des images (et nuages résiduels). Chaque valeur avec sa justification et l'endroit du code où elle est fixée.
+- **2. Sensibilité** des réglages non calibrés : refaire les mesures avec chaque réglage à −20 % et +20 % (tolérance de détection, seuils v1/v2, règle de Xiao, seuil de probabilité des rizières). Tableau : réglage, valeur, résultat, conclusion inchangée oui/non.
+- **3. Données non validées** (Wayback 2010-2025, NDVI 2017-2025, image Esri du 24/05/2025) : une validation, ou une phrase qui justifie son absence et ses conséquences.
+- **4. Modèle de référence naïf** : garder et mettre en avant les comparaisons au hasard (détection) et aux cartes existantes (WorldCover, Dynamic World, OSM).
+- **5. Erreurs contre changements réels** : toute évolution décrite (champs qui avancent, végétation) doit être comparée à l'erreur de la carte ou de la lecture.
+- **6. Cohérence** : mêmes définitions (site, zone, classes) dans P1, P2 et P3 ; pas de redite entre une figure et un tableau.
+- **7. Dépôt complet** : tout script et paramètre annoncé est dans GitHub ; le README dit comment recréer le cache `data/lourd/`.
+- **Contrôles :** le vérificateur coche les 7 points ; une conclusion qui change à ±20 % est signalée dans le rendu comme fragile.
 
 ## Étape F – Livraison à Martin (30 min)
 

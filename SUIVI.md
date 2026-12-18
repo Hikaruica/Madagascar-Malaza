@@ -17,8 +17,13 @@
    - Une seule version supplémentaire de la détection était permise (v2 déjà utilisée) : **ne pas en faire d'autre**.
 3. **Option (a), à faire ensuite** : planche à l'aveugle avec les 29 candidats à confirmer (17 « ? » : B004, B005, B011, B015, B019, B025, B028, B037, B038, B039, B043, B044, B046, B047, B050, B057, B058 ; 12 « 0 » : B002, B006, B009, B016, B022, B029, B030, B032, B033, B034, B040, B054) + **15 « 1 » tirés au hasard** (graine écrite) → lecture du vérificateur puis de Lou → taux d'accord entre lecteurs (Wilson).
 4. Appliquer v1+v2 (si acceptée) à la zone 6 × 6 km, puis écrire **`data/sites_inventaire.gpkg`** (sites confirmés : id, x, y, source) ; `etat_projet.json` : `inventaire_sites` → valide.
-5. **C – formes**, **D – spectre et usages** (C et D en parallèle), **E – typologie**, puis **F – livraison à Martin**.
+5. **C – formes**, **D – spectre et usages** (C et D en parallèle), **E – typologie**, **H – robustesse**, puis **F – livraison à Martin**.
 6. À chaque étape : vérificateur → commit + push → `etat_projet.json` → mise à jour de cette section.
+
+**Décisions du 18/12 (Lou)** :
+- **Zone : on garde le 6 × 6 km.** Mahitsy NW reste une zone test (validation de la détection), hors du système étudié.
+- **Lecture de Lou** des 61 candidats hors référence de Mahitsy NW : tableau `01_remote_sensing/resultats/lecture_lou_mahitsy_nw.csv` (codes : `1` site sous la croix ; `D` site à côté, direction dans la colonne `direction` ; `0` pas de site ; `?` incertain). Ne pas lui montrer la lecture du vérificateur avant. Ensuite : chaque `D` repositionné sur le vrai anneau et comparé aux sites de référence, puis kappa Lou / vérificateur.
+- **Étape H – Robustesse** ajoutée au plan (demandes de Gadal : paramètres documentés, sensibilité ±20 %, données non validées justifiées, dépôt complet), à faire après E et avant F.
 
 **Ce que Lou peut faire seule** (facultatif) : trancher les 20 « ? » de G (colonne `correct_lou` de `01_remote_sensing/resultats/verification_120_points_systeme.csv`) et les plans d'eau n° 16, 18, 19, 22, 23.
 

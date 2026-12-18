@@ -19,7 +19,10 @@ Explications à Lou : **français, très simple**.
 | D spectre (NDVI, NDMI, VH intérieur − témoin, 2 saisons) et usage actuel (habité, cultivé, boisé, abandonné) ; usage passé = hypothèses seulement | principale | colonnes de l'inventaire |
 | E typologie (hiérarchique + k-means, silhouette) | principale | `resultats/typologie.csv` |
 | G rizières et eau sur la zone élargie (méthode du notebook `03_rizieres_radar_ml`) | `rizieres-eau`, en parallèle | rasters `_systeme`, `data/plans_eau_candidats.gpkg` |
+| H robustesse (demandes de Gadal) : `PARAMETRES.md`, sensibilité ±20 %, données non validées justifiées, dépôt complet | principale, après E | `PARAMETRES.md`, `resultats/sensibilite.csv` |
 | F livraison à Martin + mise à jour de `BINOME.md` | principale | inventaire complet |
+
+Zone : **6 × 6 km, on ne l'agrandit pas** ; Mahitsy NW = zone test seulement.
 
 Chaque étape passe par le **`verificateur`** avant d'être finie. Le producteur ne se note jamais lui-même.
 

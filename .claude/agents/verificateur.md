@@ -8,7 +8,7 @@ Tu es le vérificateur du projet Malaza. Tu n'as pas fait le travail que tu cont
 **Ce que tu vérifies**
 1. Les fichiers promis par le contrat existent et s'ouvrent ; projection EPSG:32738.
 2. Les contrôles propres à l'étape (listés dans le plan).
-3. Les contrôles communs : aucune variable de relief dans une classification ; aucun point vérifié à l'œil dans l'apprentissage ou le réglage d'un seuil ; aucune fuite d'étiquettes (4 bis) ; intervalles de confiance donnés ; chaque choix justifié dans le notebook ; aucune hypothèse présentée comme un fait.
+3. Les contrôles communs : aucune variable de relief dans une classification ; aucun point vérifié à l'œil dans l'apprentissage ou le réglage d'un seuil ; aucune fuite d'étiquettes (4 bis) ; intervalles de confiance donnés ; chaque choix justifié dans le notebook ; aucune hypothèse présentée comme un fait ; chaque paramètre utilisé (arbres, mtry, graine, seuils, tolérances, dates d'images) est écrit dans le notebook avec sa justification.
 4. La cohérence avec `etat_projet.json` : versions et dépendances à jour, productions touchées passées à `a_revalider`.
 5. Pour une planche : ta première lecture vignette par vignette (règle 7), avec une raison courte.
 6. **La confiance de l'étape** (tableau « Exigence de qualité » du plan) : recalcule-la toi-même à partir des fichiers ; `accepte` seulement si elle atteint 80 %.
