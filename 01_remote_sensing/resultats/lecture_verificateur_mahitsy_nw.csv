@@ -1,0 +1,62 @@
+id,planche,code,direction,distance_m,commentaire
+M001,1,0,,,route et lisière de champ
+M002,1,0,,,terrasses et champs
+M003,1,0,,,bord de terrasse (même lieu que M002)
+M004,1,?,,,"village ; arc d'arbres courbe au NW du village, fossé ancien possible, pas d'anneau net"
+M007,1,0,,,escarpement ombré
+M008,1,0,,,champs et maisons dispersées
+M009,1,0,,,escarpement ombré
+M010,1,0,,,"champs, maisons"
+M011,1,0,,,versant boisé en terrasses
+M012,1,?,,,"petit ovale (~50 x 35 m) bordé de haies sous la croix, au bord d'une terrasse ; jardin clos ou petit fossé"
+M015,1,0,,,bord de bois et champs
+M016,1,0,,,terrasses de versant
+M017,1,0,,,"champs, bord d'image"
+M019,1,0,,,"haies de versant, hameau"
+M020,1,?,,,long fossé courbe (double ligne) qui contourne la croix à l'W et au S à ~60 m ; grande enceinte ou ravine
+M021,1,1,,,anneau vert net (~40 m de diamètre) centré sous la croix
+M023,1,D,E,105,"anneau partiel au bord E de la vignette (un peu au N de l'axe), même anneau que celui au N de M025"
+M025,1,D,N,75,"anneau net (~45 m, fossé + centre) au N de la croix ; sous la croix : arbres et maison"
+M026,1,0,,,"rizière, cours d'eau"
+M027,1,?,,,"zone ronde (~45 m) claire avec bosquet à l'W, contour circulaire faible"
+M028,1,0,,,"rizières, cours d'eau"
+M029,1,?,,,"même village que M004/M031 ; haie courbe à l'W/NW, pas d'anneau net"
+M030,1,0,,,rizières
+M031,1,?,,,"même village que M004/M029 ; haie courbe au NW, pas d'anneau net"
+M032,1,0,,,rizière
+M033,2,0,,,village et murs rectangulaires
+M034,2,0,,,bord de ravine
+M035,2,?,,,"croissant clair (~55 m) dans une rizière : marque de sol, fossé comblé possible"
+M036,2,0,,,"village, enclos rectangulaire"
+M037,2,1,,,"petit anneau de végétation net (~30 m) sous la croix, dans un ovale de chemins"
+M039,2,D,S,60,anneau boisé net (~70 m de diamètre) au S de la croix ; sous la croix : maisons
+M040,2,?,,,anneau net à ~60 m au NW (= anneau de M037) ; arc faible possible autour de la croix
+M041,2,0,,,rizière
+M042,2,0,,,"hameau, chemins"
+M044,2,D,N,105,arc de haie en bord N de la vignette = sud de l'anneau de M037 ; sous la croix : maisons
+M045,2,0,,,"bâtiments, serres"
+M046,2,0,,,rizière
+M047,2,0,,,hameau
+M049,2,0,,,bâtiments agricoles
+M050,2,0,,,hameau le long d'une route
+M051,2,0,,,champs et maisons
+M052,2,?,,,"village au contour arrondi (chemin courbe à l'W), tracé de fossé ancien possible"
+M053,2,0,,,"champs, hameau"
+M054,2,?,,,"village ; haie courbe à l'W de la croix, pas d'anneau fermé visible"
+M055,2,?,,,parcelle verte au N bordée d'une haie courbe (~70 m) ; enclos ou champ
+M056,2,0,,,bosquet d'arbres
+M057,2,?,,,même village que M052 ; chemin courbe à l'W et au S
+M058,2,?,,,"même parcelle verte à haie courbe que M055, au NE de la croix ; sous la croix : sol nu"
+M059,2,0,,,plantation d'arbres
+M060,2,0,,,champs
+M062,3,0,,,"champs, chemin"
+M063,3,0,,,versant en terrasses
+M064,3,0,,,"champs, hameau"
+M065,3,0,,,bord de plateau érodé
+M066,3,0,,,rizière sombre rectangulaire
+M067,3,0,,,"champs, maison"
+M068,3,0,,,champs et haies
+M069,3,0,,,"haie de versant, maison"
+M070,3,0,,,hameau
+M071,3,0,,,champ avec bosquet
+M072,3,0,,,"hameau, champs"

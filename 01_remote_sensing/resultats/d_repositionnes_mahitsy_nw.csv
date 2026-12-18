@@ -1,0 +1,5 @@
+candidats,lecteurs,x,y,vu,ref_proche,dist_ref_m,tol_ref_m,candidat_proche,dist_candidat_m,site_reference
+"M023, M025",Lou + vérificateur,749748,7927998,anneau net ≈ 45 m,gadal_3,719.0,96.0,M021,7.0,False
+M039,Lou + vérificateur,751760,7927500,anneau boisé ≈ 75 m,terrain_4,30.0,80.0,M005,4.0,True
+M044,vérificateur seul,751587,7927603,haie en anneau ≈ 70 m,terrain_4,228.0,80.0,M037,21.0,False
+M017,Lou seule,749440,7928075,"forme ronde pâle, pas de fossé net : non confirmé",gadal_3,879.0,96.0,M017,30.0,False

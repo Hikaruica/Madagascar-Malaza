@@ -42,7 +42,7 @@
       "depend_de": [
         "zone_systeme"
       ],
-      "note": "candidats v1 = data/sites_candidats.gpkg (61 : 32 « 1 », 17 « ? », 12 « 0 », notebook 06) ; rappel auto 0,28 [0,16 ; 0,45], précision auto 1,0 [0,70 ; 1,0] -> sous 80 % ; Lou doit confirmer les 0 et « ? » ; vérificateur pas encore passé"
+      "note": "candidats 6x6 = data/sites_candidats.gpkg (61). Test Mahitsy NW vérifié le 18/12 : verdict « bloque ». Rappel v1+v2 = 7/8 = 0,875 [0,53 ; 0,98] (gadal_1 = terrain_1, n = 8) ; précision (accord Lou/vérificateur, « ? » exclus) = 13/50 = 0,26 [0,16 ; 0,40] < 0,80 ; kappa 4 codes 0,25 [0,00 ; 0,47], sans « ? » 0,81 [0,46 ; 1,0]. Plus de version permise : décision de Lou attendue. Fichiers : resultats/comparaison_lectures_mahitsy_nw.csv, accord_lecteurs_mahitsy_nw.csv, precision_accord_mahitsy_nw.csv, d_repositionnes_mahitsy_nw.csv, scripts/accord_lecteurs_mahitsy_nw.py"
     },
     "criteres_morphologiques": {
       "fichier": "data/sites_inventaire.gpkg",

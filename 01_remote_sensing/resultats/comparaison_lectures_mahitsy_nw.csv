@@ -1,0 +1,62 @@
+id,code_lou,direction_lou,commentaire_lou,code_ver,direction_ver,distance_m_ver,commentaire_ver
+M001,0,,,0,,,route et lisière de champ
+M002,?,,"peut être un site au nord est on voit une forme ronde apparente, pareil pour le M003 car elles se situent presque au même endroit",0,,,terrasses et champs
+M003,?,,,0,,,bord de terrasse (même lieu que M002)
+M004,0,,,?,,,"village ; arc d'arbres courbe au NW du village, fossé ancien possible, pas d'anneau net"
+M007,0,,,0,,,escarpement ombré
+M008,0,,,0,,,champs et maisons dispersées
+M009,0,,,0,,,escarpement ombré
+M010,0,,,0,,,"champs, maisons"
+M011,0,,,0,,,versant boisé en terrasses
+M012,0,,,?,,,"petit ovale (~50 x 35 m) bordé de haies sous la croix, au bord d'une terrasse ; jardin clos ou petit fossé"
+M015,0,,,0,,,bord de bois et champs
+M016,0,,,0,,,terrasses de versant
+M017,D,E ,on semble y voir une forme ronde un peu plus à l'est de la croix ,0,,,"champs, bord d'image"
+M019,0,,,0,,,"haies de versant, hameau"
+M020,0,,,?,,,long fossé courbe (double ligne) qui contourne la croix à l'W et au S à ~60 m ; grande enceinte ou ravine
+M021,1,,,1,,,anneau vert net (~40 m de diamètre) centré sous la croix
+M023,D,E ,"Un site présent tout à droite, présent aussi sur la M025",D,E,105,"anneau partiel au bord E de la vignette (un peu au N de l'axe), même anneau que celui au N de M025"
+M025,D,N,"Même site que la M023, plus au nord",D,N,75,"anneau net (~45 m, fossé + centre) au N de la croix ; sous la croix : arbres et maison"
+M026,0,,,0,,,"rizière, cours d'eau"
+M027,1,,,?,,,"zone ronde (~45 m) claire avec bosquet à l'W, contour circulaire faible"
+M028,?,N,"peut être plus au nord , une forme ronde avec des parcelles agricoles, de même sur la M030 au nord",0,,,"rizières, cours d'eau"
+M029,0,,,?,,,"même village que M004/M031 ; haie courbe à l'W/NW, pas d'anneau net"
+M030,?,,,0,,,rizières
+M031,0,,,?,,,"même village que M004/M029 ; haie courbe au NW, pas d'anneau net"
+M032,0,,,0,,,rizière
+M033,?,SO,"forme avec des points, un peu ronde, pas vraiment similaire mais intriguante ",0,,,village et murs rectangulaires
+M034,0,,,0,,,bord de ravine
+M035,0,,,?,,,"croissant clair (~55 m) dans une rizière : marque de sol, fossé comblé possible"
+M036,?,SD,peut être car forme ronde mais je n'arrive pas à distinguer clairement ,0,,,"village, enclos rectangulaire"
+M037,1,,,1,,,"petit anneau de végétation net (~30 m) sous la croix, dans un ovale de chemins"
+M039,D,S,en dessous de la croix,D,S,60,anneau boisé net (~70 m de diamètre) au S de la croix ; sous la croix : maisons
+M040,1,,,?,,,anneau net à ~60 m au NW (= anneau de M037) ; arc faible possible autour de la croix
+M041,0,,,0,,,rizière
+M042,0,,,0,,,"hameau, chemins"
+M044,0,,,D,N,105,arc de haie en bord N de la vignette = sud de l'anneau de M037 ; sous la croix : maisons
+M045,0,,,0,,,"bâtiments, serres"
+M046,0,,,0,,,rizière
+M047,0,,,0,,,hameau
+M049,0,,,0,,,bâtiments agricoles
+M050,0,,,0,,,hameau le long d'une route
+M051,0,,,0,,,champs et maisons
+M052,0,,,?,,,"village au contour arrondi (chemin courbe à l'W), tracé de fossé ancien possible"
+M053,0,,,0,,,"champs, hameau"
+M054,?,,,?,,,"village ; haie courbe à l'W de la croix, pas d'anneau fermé visible"
+M055,0,,,?,,,parcelle verte au N bordée d'une haie courbe (~70 m) ; enclos ou champ
+M056,0,,,0,,,bosquet d'arbres
+M057,0,,,?,,,même village que M052 ; chemin courbe à l'W et au S
+M058,0,,,?,,,"même parcelle verte à haie courbe que M055, au NE de la croix ; sous la croix : sol nu"
+M059,0,,,0,,,plantation d'arbres
+M060,0,,,0,,,champs
+M062,0,,,0,,,"champs, chemin"
+M063,0,,,0,,,versant en terrasses
+M064,0,,,0,,,"champs, hameau"
+M065,?,,"Tombe pile sur la croix, ressemble à une forme circulaire mais semble être ""coupée"" par laltitude et je ne pense pas que normalement ils doivent l'être je ne sais pas à vérifier",0,,,bord de plateau érodé
+M066,0,,,0,,,rizière sombre rectangulaire
+M067,0,,,0,,,"champs, maison"
+M068,0,,,0,,,champs et haies
+M069,0,,,0,,,"haie de versant, maison"
+M070,0,,,0,,,hameau
+M071,0,,,0,,,champ avec bosquet
+M072,0,,,0,,,"hameau, champs"
