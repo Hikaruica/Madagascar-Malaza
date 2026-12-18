@@ -21,14 +21,15 @@ def recup(k):
 with ThreadPoolExecutor(6) as ex: imgs = list(ex.map(recup, range(len(g))))
 PAR = 6                                                       # sites par planche (2 images chacun)
 for p0 in range(0, len(g), PAR):
-    sous = range(p0, min(p0 + PAR, len(g))); fig, axes = plt.subplots(len(sous), 2, figsize=(10, 4.6 * len(sous)), squeeze=False)
+    sous = range(p0, min(p0 + PAR, len(g))); H = 4.3 * len(sous) + 0.9; fig, axes = plt.subplots(len(sous), 2, figsize=(10, H), squeeze=False)   # 0,9 pouce réservé au titre
     for ax2, k in zip(axes, sous):
         (a25, (old, mpp, d, sat)) = imgs[k]
-        for ax, im, m, tit in ((ax2[0], a25, 1.0, 'Esri 2025-05-24 (WorldView-3)'), (ax2[1], np.asarray(old), mpp, 'Wayback version 2017-03-15 (photo antérieure)')):
+        if not d and isinstance(fo.date_ancienne.get(g.id[k]), str) and fo.date_ancienne[g.id[k]][:2] == '20': d, sat = fo.date_ancienne[g.id[k]], fo.satellite_ancienne[g.id[k]]   # serveur de métadonnées parfois muet : date lue à l'étape C
+        for ax, im, m, tit in ((ax2[0], a25, 1.0, 'Esri 2025-05-24 (WorldView-3)'), (ax2[1], np.asarray(old), mpp, f'Wayback 2017-03-15 : photo du {d} ({sat})' if d else 'Wayback version 2017-03-15 (date de la photo inconnue)')):
             ax.imshow(im); h = im.shape[0]; ax.plot(h / 2, h / 2, '+', color='yellow', ms=12, mew=1.5)
             ax.plot([8, 8 + 50 / m], [h - 10, h - 10], color='white', lw=4, solid_capstyle='butt'); ax.annotate('N', xy=(h - 14, 8), xytext=(h - 14, 34), color='white', ha='center', fontsize=12, fontweight='bold', arrowprops=dict(arrowstyle='-|>', color='white', lw=2)); ax.text(8, h - 16, '50 m', color='white', fontsize=11, fontweight='bold')
             ax.text(5, 5, g.id[k], fontsize=14, fontweight='bold', va='top', bbox=dict(fc='white', ec='k')); ax.set_title(tit, fontsize=10); ax.axis('off')
     fig.suptitle(f'Contrôle à l\'œil des sites (usage actuel, anneaux, évolution) – planche {p0 // PAR + 1}\nVignettes de 220 m, nord en haut. '
-                 'Croix jaune = centre mesuré (étape C).\nSources : Esri World Imagery et World Imagery Wayback (Vantor/Maxar) ; date exacte de la photo ancienne indisponible\n(serveur de métadonnées Esri injoignable le 18/12/2026).', fontsize=11)
-    fig.tight_layout(rect=(0, 0, 1, 1 - 1.4 / (4.6 * len(sous)))); fig.savefig(f"01_remote_sensing/figures/{prefixe}_{p0 // PAR + 1:02d}.png", dpi=90); plt.close(fig)
+                 'Croix jaune = centre mesuré (étape C).\nSources : Esri World Imagery et World Imagery Wayback (Vantor/Maxar) ; date de chaque photo ancienne : métadonnées Esri.', fontsize=11)
+    fig.tight_layout(rect=(0, 0, 1, 1 - 0.9 / H)); fig.savefig(f"01_remote_sensing/figures/{prefixe}_{p0 // PAR + 1:02d}.png", dpi=90); plt.close(fig)
 print(len(g), 'sites,', (len(g) - 1) // PAR + 1, 'planches')

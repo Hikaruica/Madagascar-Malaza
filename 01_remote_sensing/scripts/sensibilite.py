@@ -65,7 +65,7 @@ for c in ('0.56', '0.70', '0.84'):
     f = f'resultats/spectre_usages.csv' if c == '0.70' else f'../data/lourd/spectre_usages_conf{c}.csv'
     if c != '0.70' and not os.path.exists(f):
         subprocess.run([sys.executable, '-W', 'ignore', '01_remote_sensing/scripts/spectre_usages.py', 'data/sites_inventaire.gpkg', 'sites',
-                        '01_remote_sensing/resultats/formes_sites.csv', f[3:]], cwd='..',      # spectre_usages se lance depuis la racine
+                        '01_remote_sensing/resultats/formes_sites.csv', f[3:], '01_remote_sensing/resultats/sites_criteres.csv'], cwd='..',      # spectre_usages se lance depuis la racine
                        env=os.environ | {'CONF_BAT': c, 'PYTHONIOENCODING': 'utf-8'}, check=True, capture_output=True)
     u = pd.read_csv(f).usage_actuel.value_counts()
     out.append(dict(reglage='confiance minimale des bâtiments (Open Buildings)', valeur=c, resultat=' ; '.join(f'{k} {v}' for k, v in u.items()),

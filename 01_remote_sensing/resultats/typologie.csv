@@ -27,9 +27,10 @@ B052,confirme,A,127.5,1,sommet,habite,B_planche_4
 B003,confirme,A,122.5,1,sommet,cultive,B_planche_4
 B013,confirme,A,142.5,1,sommet,habite,B_planche_4
 Z480,confirme,A,40.0,1,sommet,herbe,Z_planche_4
-Z134,confirme,B,30.0,2,versant,indetermine,Z_planche_4
+Z134,confirme,A,30.0,1,versant,indetermine,Z_planche_4
 Z427,confirme,A,50.0,1,sommet,cultive,Z_planche_4
 Z075,confirme,A,100.0,1,replat,habite,Z_planche_4
 Z252,confirme,A,55.0,1,versant,herbe,Z_planche_4
 D04,confirme,A,80.0,1,sommet,cultive,D_planche_4
 D05,confirme,A,52.5,1,replat,herbe,D_planche_4
+D21,confirme,A,32.5,1,versant,herbe,D_relecture

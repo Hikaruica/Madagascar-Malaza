@@ -1,2 +1,2 @@
 variables,n_sites,k,silhouette,silhouettes,stab_kmeans_mediane,stab_kmeans_min,stab_bootstrap_mediane,stab_bootstrap_p05,stab_sans_une_variable_min,variable_la_plus_influente,valeurs_manquantes,accord_avec_typologie_forme
-forme_relief,34,2,0.227,k=2: 0.23 ; k=3: 0.20 ; k=4: 0.19 ; k=5: 0.20 ; k=6: 0.21,0.882,0.794,0.794,0.559,0.765,denivele_riziere_m,,0.794
+forme_relief,35,2,0.423,k=2: 0.42 ; k=3: 0.19 ; k=4: 0.21 ; k=5: 0.23 ; k=6: 0.25,1.0,0.914,0.971,0.629,0.743,tpi_m,largeur_fosse_m 13 ; n_entrees 13,1.0

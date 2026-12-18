@@ -1,0 +1,7 @@
+variante,k,silhouette,groupe_b,n_b,accord_avec_retenue,groupe_b_inchange
+"retenue (œil, minimum des 2 lecteurs)",2,0.489,B018 B024 B031,3,1.0,oui
+anneaux = maximum des 2 lecteurs,2,0.277,B003 B008 B013 B017 B018 B021 B024 B026 B031 B041 B042 B052 B056 B060 Z075 Z427,16,0.629,non
+diamètre automatique,2,0.472,B018 B024 B031,3,1.0,oui
+"diamètre × 0,8 pour les sites emboîtés",2,0.471,B018 B024 B031,3,1.0,oui
+"diamètre × 1,2 pour les sites simples",2,0.474,B018 B024 B031,3,1.0,oui
+"sans largeur ni entrées (vides pour 13 sites, remplacés par la médiane ailleurs)",2,0.726,B018 B024 B031,3,1.0,oui

@@ -3,7 +3,7 @@ Règle de Lou (18/12) : confirmé = « 1 » des deux lecteurs ; possible = « 1 
 Ordre de priorité de la fusion (le premier garde son identifiant) : B option (a) > B relus en planche 4 > Z > anneaux D.
 Confiance mesurée : accord des deux lecteurs sur le lot d'où vient le site (kappa sans « ? », IC bootstrap 95 %).
 Lancer depuis la racine du dépôt, après accord_lecture_4.py."""
-import pandas as pd, geopandas as gpd
+import numpy as np, pandas as pd, geopandas as gpd
 R = '01_remote_sensing/resultats/'
 P = gpd.read_file('data/sites_inventaire_provisoire.gpkg', layer='sites'); A = gpd.read_file('data/sites_inventaire_provisoire.gpkg', layer='a_part')
 c4 = pd.read_csv(R + 'comparaison_lecture_4.csv', dtype=str)
@@ -25,6 +25,19 @@ m154 = DA.etiquettes.str.contains('L154'); m110 = DA.etiquettes.str.contains('L1
 assert m154.sum() == 1 and m110.sum() == 1
 DA.loc[m110, 'etiquettes'] += ' ; ' + DA.loc[m154, 'etiquettes'].iloc[0]; DA = DA[~m154]
 DA = DA.assign(id=[f'D{i + 1:02d}' for i in range(len(DA))], nom='', source='D_planche_4')
+# D21 (L084, lecture de Lou) : position estimée mal placée. Lou (19/12) : anneau au nord-nord-est de la croix, à ≈ 50 m, distinct de B036.
+# Centre lu sur l'image Esri 2025 à 1 m (grille de 10 m) : (748040 ; 7921905), à 44 m de la croix.
+REPOS = {'D21': (748040.0, 7921905.0)}
+# relecture à l'aveugle de D21 (19/12, scripts/planche_d21.py : D21 mêlé à 7 leurres, tous lus « 0 ») : le vérificateur lit « 1 » -> « 1 » des deux -> confirmé
+v21 = pd.read_csv(R + 'lecture_verificateur_d21.csv', dtype=str).merge(pd.read_csv(R + 'cle_planche_d21.csv'), on='etiquette')
+assert (v21[v21.id != 'D21'].code == '0').all()
+if v21.code[v21.id == 'D21'].iloc[0] == '1':
+    DA.loc[DA.id == 'D21', ['statut', 'lecteurs']] = ['confirme', 'lou+ver']
+K['D_relecture'] = 'D21 : Lou (planche 4) + vérificateur (relecture à l aveugle avec 7 leurres, tous lus « 0 »)'
+DA.loc[DA.id == 'D21', 'source'] = 'D_relecture'
+for i, (x, y) in REPOS.items():
+    m = DA.id == i; assert m.sum() == 1 and DA.etiquettes[m].iloc[0] == 'L084'
+    DA.loc[m, 'geometry'] = gpd.points_from_xy([x], [y], crs=32738); DA.loc[m, ['x', 'y']] = [x, y]
 
 def tous(statut):
     parts = [P.assign(statut='confirme')[['id', 'nom', 'source', 'lecteurs', 'statut', 'geometry']] if statut == 'confirme' else
@@ -62,7 +75,8 @@ for g in (conf, poss):
     g['absorbe'] = [' ; '.join(pd.concat([abs_c, abs_p]).query('fusionne_dans == @i').id) for i in g.id]
     g['confiance'] = g.source.map(K) if g is conf else '« 1 » d\'un seul lecteur : hors statistiques'
     w = g.to_crs(4326); g['x'], g['y'], g['lon'], g['lat'] = g.geometry.x.round(1), g.geometry.y.round(1), w.geometry.x.round(6), w.geometry.y.round(6)
-cols = ['id', 'nom', 'source', 'lecteurs', 'statut', 'confiance', 'absorbe', 'x', 'y', 'lon', 'lat', 'geometry']
+for g in (conf, poss): g['position_centre'] = np.where(g.id.isin(list(REPOS)), 'oeil', 'candidat')   # oeil = centre placé sur l'image, gardé tel quel par formes_sites.py
+cols = ['id', 'nom', 'source', 'lecteurs', 'statut', 'confiance', 'absorbe', 'position_centre', 'x', 'y', 'lon', 'lat', 'geometry']
 f = 'data/sites_inventaire.gpkg'
 conf[cols].to_file(f, layer='sites', driver='GPKG'); poss[cols].to_file(f, layer='possibles', driver='GPKG')
 pd.concat([conf, poss])[cols].drop(columns='geometry').to_csv(R + 'inventaire_final_statuts.csv', index=False)

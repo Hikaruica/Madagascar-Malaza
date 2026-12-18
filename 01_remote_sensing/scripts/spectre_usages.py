@@ -1,5 +1,5 @@
 """Étape D – critères spectraux et usage actuel de chaque site.
-Usage : python spectre_usages.py <gpkg> <couche> <formes_csv> <sortie_csv>   (depuis la racine du dépôt)
+Usage : python spectre_usages.py <gpkg> <couche> <formes_csv> <sortie_csv> [diametres_oeil_csv]   (depuis la racine du dépôt ; le 5e fichier, sites_criteres.csv, donne les diamètres lus à l'œil, prioritaires)
 
 Zones de chaque site (rayon R et centre mesurés à l'étape C ; 30 m et le point du site si C n'a rien mesuré) :
 - intérieur : disque de rayon max(R − largeur du fossé / 2, 15 m) ;
@@ -62,6 +62,9 @@ if __name__ == '__main__':
     f, couche, formes_csv, sortie = sys.argv[1:5]
     g = gpd.read_file(f, layer=couche).to_crs(32738).reset_index(drop=True)
     fo = pd.read_csv(formes_csv).set_index('id')
+    if len(sys.argv) > 5:   # diamètres lus à l'œil (sites_criteres.csv, colonne diametre_oeil_m), prioritaires : l'automatique prend parfois un autre anneau
+        oe = pd.read_csv(sys.argv[5]).set_index('id').diametre_oeil_m
+        fo['diametre_retenu_m'] = oe.reindex(fo.index).fillna(fo.diametre_retenu_m)
     feats, meta = [], []
     for _, s in g.iterrows():
         m = fo.loc[s.id] if s.id in fo.index else None

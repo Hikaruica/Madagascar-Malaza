@@ -8,14 +8,24 @@
 **Fait le 18-19/12** (scripts dans `01_remote_sensing/scripts/`, résultats dans `01_remote_sensing/resultats/`) :
 1. Option (a) et inventaire provisoire (13 sites) ; lecture du vérificateur des 491 candidats Z (4 vérificateurs) et des 17 B non relus.
 2. Lecture de Lou (planche 4, 157 vignettes ; codes recopiés depuis son Excel, gardé dans `resultats/4_LOU_A_REMPLIR_zone_6x6_original.xlsx`) → `accord_lecture_4.py`.
-3. **Inventaire final `data/sites_inventaire.gpkg`** : **34 sites confirmés** (couche `sites`), 30 possibles (couche `possibles`) ; fusion à 50 m + 4 doublons vus à l'œil (`inventaire_final.py`, `OEIL`). 34 ≥ 30 : E et H faits une seule fois (règle de Lou).
-4. C et D sur les 34 sites, lecture à l'œil par 4 lecteurs à l'aveugle (`controle_oeil_sites.py`) ; valeurs retenues = l'œil (diamètre, anneaux, usage).
+3. **Inventaire final `data/sites_inventaire.gpkg`** : **35 sites confirmés** (couche `sites`), 29 possibles (couche `possibles`) ; fusion à 50 m + 4 doublons vus à l'œil (`inventaire_final.py`, `OEIL`). 35 ≥ 30 : E et H faits une seule fois (règle de Lou).
+4. C et D sur les 35 sites, lecture à l'œil par 8 lecteurs à l'aveugle (`controle_oeil_sites.py`) ; valeurs retenues = l'œil (diamètre, anneaux, usage).
 5. E – typologie sur la forme seule (`typologie.py`), comparaison avec la forme + le relief ; H – `PARAMETRES.md` + `resultats/sensibilite.csv` ; F – `BINOME.md` (chaque colonne décrite).
 6. Vérificateur : `a_corriger` (18/12, nuit) → corrections faites (doublons, transcription, contrat C à deux dates, usage indéterminé, hypothèses de Gadal, typologie sans relief, figure, sensibilité Mahitsy NW, conclusions fragiles, README).
+7. **Décisions de Lou du 19/12 appliquées** : 4 usages « indéterminé » ; D21 replacé sur l'anneau au NNE (centre lu sur Esri 1 m), relu à l'aveugle parmi 7 leurres (`planche_d21.py`) : « 1 » → **confirmé (35 sites)** ; colonne `forme_anneaux` (simple / emboîté / accolé, lecteurs 5 et 8 à l'aveugle, accord 35/35) : accolés B017, B028, Z134 ; Z134 sort du groupe B ; E et H refaits ; notebook `07_criteres_typologie.ipynb` ; `REFERENCES.md` (APA 7).
 
-**Reste à faire** : (1) **décisions de Lou** ci-dessous ; (2) rangement (étape 8 de `PLAN_AMELIORATIONS.md`) : les choix de C, D, E et H sont argumentés dans les scripts et `PARAMETRES.md`, **pas encore dans un notebook** (à faire : notebook `07_criteres_typologie.ipynb` qui appelle les scripts et explique chaque cellule) ; (3) rédaction de la P1.
+**Reste à faire** : (1) rangement (étape 8) : **liste des déplacements et suppressions à valider par Lou** (voir plus bas) ; (2) vérifier les références « à vérifier » de `REFERENCES.md` ; (3) rédaction de la P1.
 
-**Décisions de Lou (à prendre, sans urgence)** : 4 usages en désaccord laissés « indéterminé » (B017, B048, B061, Z134 : herbe ou cultivé ?) ; D21 (possible, L084) est-il un anneau ? ; typologie retenue = forme seule (le relief décrit les groupes) – d'accord ?
+**Décisions de Lou** : prises le 19/12 (voir point 7).
+
+**Vérificateur (19/12)** : `valide` au 3e contrôle (centre de D21 gardé à l'œil, mesures automatiques d'un autre anneau vidées, accolé lu par 2 lecteurs, chiffres corrigés). **À regarder par Lou** : B031 (emboîté selon les lecteurs 1 et 2, simple selon le lecteur 8) ; B017 et B028 (accolés, avec « doute » du lecteur 8).
+
+**Rangement (étape 8) : liste à valider par Lou avant tout déplacement ou suppression** (rien n'est fait) :
+1. Créer `01_remote_sensing/figures/annexes/` et `resultats/annexes/` et y déplacer les anciennes versions : figures `*_v1`, `*_v2`, `profils_vh_mensuels_v3`, `planche_controle_sites_provisoire_01-03`, `planche_verification_validation_v1/v2` ; résultats `*_v1`, `*_v2`, `*_provisoire*`, `inventaire_provisoire_statuts.csv` ; `data/sites_inventaire_provisoire.gpkg` → `data/annexes/`.
+2. Planches de lecture déjà lues (`planche_v1v2_systeme_01-20`, `planche_balayage_*`, `lecture_vignettes_systeme_*`, `2_LOU_A_LIRE_option_a_*`) → `figures/annexes/planches_lecture/`.
+3. Supprimer à la racine les 2 modèles vides `2_LOU_A_REMPLIR_option_a.csv.xlsx` et `4_LOU_A_REMPLIR_zone_6x6.csv.xlsx` (jamais commités) ; déplacer `lecture_lou_complement_mahitsy_nw.xlsx` dans `01_remote_sensing/resultats/`.
+4. Dossier `A_FAIRE_LOU/` : plus rien à remplir → à supprimer (le CSV rempli est déjà copié dans `resultats/`).
+5. Notebooks : deux portent le numéro 02 → renommer `02_signature_malaza` en `02b_signature_malaza` (liens mis à jour) ; puis 8a (réduire le code des notebooks 01-02, 2,6 à 5 Mo, sorties images retirées) ; `PLAN_AMELIORATIONS.md` → `docs/`.
 
 ### Chiffres à citer dans le rendu
 | Étape | Mesure | Valeur [IC 95 %] | n | Fichier |
@@ -27,32 +37,32 @@
 | B | Kappa lecteurs option (a), 4 codes / sans « ? » | 0,30 [0,14 ; 0,46] / 0,65 [0,38 ; 0,92] | 44 / 28 | `accord_option_a.csv` |
 | B | Kappa Lou / vérificateur planche 4, 4 codes / sans « ? » | 0,39 [0,30 ; 0,48] / 0,71 [0,59 ; 0,82] | 157 / 104 | `accord_lecture_4.csv` |
 | B | Sites ratés dans les « 0 » du vérificateur | 0/40 = 0 [0 ; 0,09] → 0 [0 ; 34] sur 391 | 40 | `sites_rates_zeros_verificateur.csv` |
-| B | Rappel de la détection v1+v2 sur les sites confirmés (50 m) | 0,65 [0,48 ; 0,79] (22/34) | 34 | `sensibilite.csv` |
-| B | Inventaire final | 34 confirmés (dont Malaza), 30 possibles | – | `data/sites_inventaire.gpkg` |
-| C | Diamètre à l'œil, 2025 contre 2017 (≤ 20 %), lecteurs 3 et 4 | 0,88 [0,73 ; 0,95] et 0,91 [0,76 ; 0,97] | 33 | `controle_oeil_sites.csv` |
+| B | Rappel de la détection v1+v2 sur les sites confirmés (50 m) | 0,66 [0,49 ; 0,79] (23/35) | 35 | `sensibilite.csv` |
+| B | Inventaire final | 35 confirmés (dont Malaza), 29 possibles | – | `data/sites_inventaire.gpkg` |
+| C | Diamètre à l'œil, 2025 contre 2017 (≤ 20 %), lecteurs 3 et 4 (+ 6 et 7 pour D21) | 0,88 [0,73 ; 0,95] (30/34) et 0,91 [0,77 ; 0,97] (31/34) | 34 | `controle_oeil_sites.csv` |
 | C | Diamètre à l'œil, lecteurs 1-2 contre 3-4 (≤ 20 %) | 0,94 [0,81 ; 0,98] | 34 | `controle_oeil_sites.csv` |
-| C | Diamètre automatique : deux dates / contre l'œil | 0,71 [0,54 ; 0,83] / 0,65 [0,48 ; 0,79] | 34 | `sensibilite.csv`, `controle_oeil_sites.csv` |
-| C | Nombre d'anneaux, lecteur 1 contre 2 | 0,91 [0,77 ; 0,97] | 34 | `controle_oeil_sites.csv` |
-| C | Sites emboîtés | 4/34 = 0,12 [0,05 ; 0,27] | 34 | `data/sites_inventaire.gpkg` |
-| C | Sites en hauteur (sommet ou replat, TPI) | 31/34 = 0,91 [0,77 ; 0,97] | 34 | `data/sites_inventaire.gpkg` |
-| C | Médianes : diamètre / distance à la rizière / dénivelé | 62,5 m / 94,5 m / 2,2 m | 34 | `data/sites_inventaire.gpkg` |
+| C | Diamètre automatique : deux dates / contre l'œil | 0,71 [0,55 ; 0,84] / 0,63 [0,46 ; 0,77] | 35 | `sensibilite.csv`, `controle_oeil_sites.csv` |
+| C | Nombre d'anneaux, lecteur 1 contre 2 | 0,91 [0,78 ; 0,97] | 35 | `controle_oeil_sites.csv` |
+| C | Forme des anneaux : emboîtés / accolés | 3/35 = 0,09 [0,03 ; 0,22] / 3/35 (B017, B028, Z134 ; lecteurs 5 et 8 d'accord 35/35 = 1,00 [0,90 ; 1,00]) | 35 | `sites_criteres.csv`, `forme_anneaux_lecteur5.csv`, `forme_anneaux_lecteur8.csv` |
+| C | Sites en hauteur (sommet ou replat, TPI) | 31/35 = 0,89 [0,74 ; 0,95] (25 sommet, 6 replat, 4 versant) | 35 | `data/sites_inventaire.gpkg` |
+| C | Médianes : diamètre / distance à la rizière / dénivelé | 62,5 m / 91 m / 2,3 m | 35 | `data/sites_inventaire.gpkg` |
 | C | Malaza : diamètre (œil, bord extérieur) / automatique (axe) | 115 m / 104,7 m ; 2 anneaux (terrain) | 1 | `sites_criteres.csv` |
-| D | Usage actuel, lecteur 1 contre 2 | 0,88 [0,73 ; 0,95] ; kappa 0,82 [0,62 ; 0,96] | 34 | `controle_oeil_sites.csv` |
-| D | Usage automatique contre l'œil (v2) | 0,60 [0,42 ; 0,75] | 30 | `controle_oeil_sites.csv` |
-| D | Usages retenus | herbe 15, cultivé 8, boisé 4, habité 3, indéterminé 4 | 34 | `data/sites_inventaire.gpkg` |
-| E | Typologie (forme seule), k = 2 | silhouette 0,43 ; stabilité k-means médiane 1,00 (min 0,62), bootstrap médiane 1,00 (5e centile 0,59) | 34 | `typologie_stabilite.csv` |
-| E | Groupes | A : 30 simples (≈ 61 m) ; B : 4 emboîtés (≈ 125 m, dénivelé 25 m) | 34 | `typologie_groupes.csv` |
-| E | Comparaison forme + relief | silhouette 0,23 ; accord avec la retenue 0,79 | 34 | `typologie_stabilite_forme_relief.csv` |
+| D | Usage actuel, lecteur 1 contre 2 | 0,89 [0,74 ; 0,95] ; kappa 0,82 [0,63 ; 0,96] | 35 | `controle_oeil_sites.csv` |
+| D | Usage automatique contre l'œil (v2) | 0,58 [0,41 ; 0,74] | 31 | `controle_oeil_sites.csv` |
+| D | Usages retenus | herbe 16, cultivé 8, boisé 4, habité 3, indéterminé 4 | 35 | `data/sites_inventaire.gpkg` |
+| E | Typologie (forme seule), k = 2 | silhouette 0,49 ; stabilité k-means médiane 1,00 (min 1,00), bootstrap médiane 1,00 (5e centile 0,54), sans une variable min 0,63 | 35 | `typologie_stabilite.csv` |
+| E | Groupes | A : 32 simples ou accolés (≈ 59 m) ; B : 3 emboîtés, B018, B024, B031 (≈ 135 m, dénivelé 16 m) | 35 | `typologie_groupes.csv` |
+| E | Comparaison forme + relief | silhouette 0,42 ; accord avec la retenue 1,00 | 35 | `typologie_stabilite_forme_relief.csv` |
 | G | Surface de rizière corrigée (6 × 6 km) ; précision globale | 851 ha [732 ; 971] ; 0,975 [0,94 ; 1,00] | 100 | notebook 05, `verification_120_points_systeme.csv` |
-| H | Sensibilité ±20 % : 21 cas, 4 conclusions fragiles (ci-dessous) | – | – | `sensibilite.csv` |
+| H | Sensibilité ±20 % : 23 cas + 5 variantes du groupe B, 4 conclusions fragiles (ci-dessous) | – | – | `sensibilite.csv`, `sensibilite_groupe_b.csv` |
 
-**Conclusions fragiles à ±20 % (à écrire comme telles)** : rappel Mahitsy NW (0,62 si la tolérance baisse de 20 %) ; répétabilité automatique entre dates (0,82 si la tolérance monte à 24 %) ; nombre de sites « habités » de l'usage automatique (1 à 5) ; groupe B (4 sites ; stabilité minimale 0,59-0,62).
+**Conclusions fragiles à ±20 % (à écrire comme telles)** : rappel Mahitsy NW (0,62 si la tolérance baisse de 20 %) ; répétabilité automatique entre dates (0,83 si la tolérance monte à 24 %) ; nombre de sites « habités » de l'usage automatique (2 à 8) ; groupe B : inchangé (B018, B024, B031) avec le diamètre automatique ou ± 20 %, **mais 16 sites si l'on compte les anneaux au maximum des deux lecteurs** (le groupe B dépend de la règle « minimum ») ; emboîtement lecteurs 5 contre 8 : 30/35 = 0,86 [0,71 ; 0,94], kappa 0,21 (B031 lu simple par le lecteur 8) ; accolés B017 et B028 avec « doute » du lecteur 8 ; 13 sites sans largeur ni entrées (médiane pour la typologie ; sans ces variables, B identique).
 
 ### Étapes marquées `bloque` (meilleure valeur, cause)
-- **B – détection automatique seule** : rappel 0,65 [0,48 ; 0,79] sur les 34 sites, précision 0,23 ; 3 approches (v1, v2, union) ; cause : fossés étroits sur image à 1 m, mêmes textures que pistes et diguettes. → la détection sert seulement à pré-trier, chaque site est confirmé à l'œil.
-- **C – diamètre automatique** : meilleure valeur indépendante 0,71 [0,54 ; 0,83] (deux dates) ; 3 approches (deux dates, rayons/Hough, contre l'œil) ; cause : anneaux partiels, l'automatique prend l'anneau le plus marqué. → valeur retenue à l'œil (contrat atteint : 0,88-0,91).
-- **D – usage automatique** : meilleure valeur 0,62 (v2, 13 sites) ; 0,60 [0,42 ; 0,75] sur 34 ; 3 approches (Dynamic World modal, probabilités + Open Buildings, sur 34 sites) ; cause : Dynamic World à 10 m pour des intérieurs de 20 à 200 pixels. → usage retenu à l'œil (contrat atteint : 0,88).
-- **E** : pas bloquée (stabilité médiane 1,00), mais structure à 2 groupes très inégaux : présenter le groupe B comme une tendance.
+- **B – détection automatique seule** : rappel 0,66 [0,49 ; 0,79] sur les 35 sites, précision 0,23 ; 3 approches (v1, v2, union) ; cause : fossés étroits sur image à 1 m, mêmes textures que pistes et diguettes. → la détection sert seulement à pré-trier, chaque site est confirmé à l'œil.
+- **C – diamètre automatique** : meilleure valeur indépendante 0,71 [0,55 ; 0,84] (deux dates) ; 3 approches (deux dates, rayons/Hough, contre l'œil) ; cause : anneaux partiels, l'automatique prend l'anneau le plus marqué (D21 : 149 m contre 32 m à l'œil). → valeur retenue à l'œil (contrat atteint : 0,88-0,91).
+- **D – usage automatique** : meilleure valeur 0,62 (v2, 13 sites) ; 0,58 [0,41 ; 0,74] sur 35 ; 3 approches (Dynamic World modal, probabilités + Open Buildings, sur 35 sites) ; cause : Dynamic World à 10 m pour des intérieurs de 20 à 200 pixels. → usage retenu à l'œil (contrat atteint : 0,89).
+- **E** : pas bloquée (stabilité médiane 1,00), mais 2 groupes très inégaux (32 / 3) : présenter le groupe B comme une tendance.
 
 ## Rendu : 7 janvier 2027
 

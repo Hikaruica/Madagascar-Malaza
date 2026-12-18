@@ -47,27 +47,29 @@ Chaque réglage : valeur, justification, endroit du code où il est fixé. « Ca
 | Rayons de lecture | 36 rayons (10°), pas de 0,5 m, de 8 à 95 m | méthode de Malaza (notebook 02) étendue aux petits et grands sites |
 | Creux du fossé | contraste ≥ 8 niveaux de gris avec les bords à 6-12 m | valeur du notebook 02 |
 | Anneau | creux sur ≥ 40 % des rayons à ± 4 m ; anneaux séparés de ≥ 10 m | fixé |
-| Centre | recherche à ± 20 m (± 40 m pour les anneaux D, position estimée), pas de 4 m, puis 3 recentrages sur le cercle ajusté | décalage des photos anciennes ≈ 10 m |
+| Centre | recherche à ± 20 m (± 40 m pour les anneaux D, position estimée ; si le centre a été placé à l'œil, colonne `position_centre = oeil` (D21), recherche ± 8 m pour trouver l'anneau mais **le centre placé à l'œil est gardé**, car le recentrage a suivi un autre anneau de 149 m), pas de 4 m, puis 3 recentrages sur le cercle ajusté | décalage des photos anciennes ≈ 10 m |
 | Anneaux secondaires | arc continu ≥ 90° (9 rayons) au même rayon ± 4 m, à chaque date disponible | un fossé partiel compte, un creux isolé non |
-| Valeurs retenues | diamètre = moyenne de 2 lecteurs à l'œil (bord extérieur du fossé ; l'automatique mesure l'axe, d'où Malaza 115 contre 105 m) ; usage en désaccord = indéterminé ; anneaux = minimum des 2 lecteurs (Malaza : 2, terrain) ; l'automatique reste en colonne `diametre_auto_m` | l'automatique n'atteint pas 80 % (voir SUIVI) | `scripts/controle_oeil_sites.py` |
+| Valeurs retenues | diamètre = moyenne de 2 lecteurs à l'œil (bord extérieur du fossé ; l'automatique mesure l'axe, d'où Malaza 115 contre 105 m) ; usage en désaccord = indéterminé ; anneaux = minimum des 2 lecteurs (Malaza : 2, terrain) ; `forme_anneaux` : accolé seulement si les lecteurs 5 et 8 (à l'aveugle) le voient tous deux (B017, B028, Z134 ; même règle que l'inventaire), un site accolé a 1 anneau concentrique ; mesures automatiques dérivées (largeur, entrées, circularité, surface) vidées si l'automatique s'écarte de plus de 20 % de l'œil (13 sites : autre anneau mesuré) ; D21 lu par les lecteurs 6 et 7 ; l'automatique reste en colonne `diametre_auto_m` | l'automatique n'atteint pas 80 % (voir SUIVI) | `scripts/controle_oeil_sites.py` |
 | Entrée | ≥ 2 rayons voisins (≥ 20°) sans creux sur l'anneau principal | fixé |
 | Répétabilité | écart de diamètre ≤ 20 % | contrat de l'étape C |
 | Position topographique | TPI (altitude − moyenne de 150 à 500 m) > +5 m : sommet ; < −5 m : bas de pente ou fond ; sinon replat (pente < 5°) ou versant | fixé |
 
 ## Spectre et usages (étape D) – `scripts/spectre_usages.py`
+
+Zones mesurées (intérieur, anneau témoin) : rayon tiré du **diamètre à l'œil** (5e argument : `resultats/sites_criteres.csv`), sinon de l'automatique ; l'automatique prend parfois un autre anneau (D21 : 149 m contre 32 m).
 | Réglage | Valeur | Justification |
 | --- | --- | --- |
 | Intérieur | disque de rayon max(R − largeur du fossé / 2, 15 m) | au moins 7 pixels Sentinel-2 |
 | Fossé | anneau R ± 5 m | un pixel de 10 m |
 | Témoin | anneau de même surface que l'intérieur, à partir de R + 20 m | même surface = même bruit |
 | Usage automatique (v2) | habité si ≥ 1 bâtiment Open Buildings (confiance ≥ 0,70, seuil conseillé par Google) a son centre dans l'intérieur ; sinon classe majoritaire parmi arbres / cultures (+ sol nu + végétation inondée, ou rizière RF) / herbe (+ arbustes) | v1 (classe modale, seuils 15/40/40 %) abandonnée : 6/13 |
-| Usage retenu | usage à l'œil si les 2 lecteurs sont d'accord (30/34), sinon automatique | `scripts/controle_oeil_sites.py` |
+| Usage retenu | usage à l'œil si les 2 lecteurs sont d'accord (31/35), sinon « indéterminé » (décision de Lou, 19/12) | `scripts/controle_oeil_sites.py` |
 
 ## Typologie (étape E) – `scripts/typologie.py`
 | Réglage | Valeur | Justification |
 | --- | --- | --- |
 | Variables (retenue) | log(diamètre), anneaux, largeur du fossé, entrées ; centrées-réduites | forme seule : le relief ne sert qu'à décrire les groupes (règle 4) ; l'usage actuel n'est pas un type |
-| Variables (comparaison) | + TPI, log(1 + distance à la rizière), dénivelé (`typologie.py forme_relief`) | silhouette 0,23 contre 0,43 ; accord avec la retenue 0,79 |
+| Variables (comparaison) | + TPI, log(1 + distance à la rizière), dénivelé (`typologie.py forme_relief`) | silhouette 0,42 contre 0,49 ; accord avec la retenue 1,00 |
 | Noms des groupes | A, B (A = le plus nombreux) | pour ne pas confondre avec les types 1 et 2 de Gadal |
 | Méthodes | CAH de Ward, k de 2 à 6 par silhouette ; k-means (20 graines, n_init 10) ; bootstrap 200 tirages (graine 0) ; CAH sans une variable | contrat E |
 
@@ -87,6 +89,12 @@ Chaque réglage non calibré à −20 % et +20 % : seuils a contrario v1/v2 (val
 
 ## Points 4 à 7 de Gadal
 - **4. Modèle de référence naïf** : détection comparée au hasard (rappel 7/8 contre 0,357 attendu au hasard, P = 0,004, `resultats/precision_accord_mahitsy_nw.csv`) ; carte des rizières comparée à la règle de Xiao seule, à Dynamic World et à OSM (notebook 05, cellule 22) ; usage automatique comparé à l'œil (`resultats/controle_oeil_sites.csv`).
-- **5. Erreurs contre changements réels** : aucune évolution des sites n'est chiffrée. Les écarts de diamètre entre 2017 et 2025 (`ecart_relatif_dates`) sont traités comme une erreur de mesure, pas comme un changement. Toute évolution décrite dans le rendu (champs, maisons) vient de la lecture à l'œil et doit être plus grande que le désaccord entre les deux lecteurs (usage : 4/34 sites).
+- **5. Erreurs contre changements réels** : aucune évolution des sites n'est chiffrée. Les écarts de diamètre entre 2017 et 2025 (`ecart_relatif_dates`) sont traités comme une erreur de mesure, pas comme un changement. Toute évolution décrite dans le rendu (champs, maisons) vient de la lecture à l'œil et doit être plus grande que le désaccord entre les deux lecteurs (usage : 4/35 sites).
 - **6. Cohérence** : site = enceinte à fossé confirmée par deux lecteurs (règle de Lou) ; zone = `data/zone_systeme.geojson` (6 × 6 km, EPSG:32738) ; classes d'usage = habité / cultivé / boisé / abandonné en herbe, les mêmes dans P1, `BINOME.md` et l'inventaire.
 - **7. Dépôt complet** : tous les scripts cités sont dans `01_remote_sensing/scripts/` ; le cache lourd se recrée comme ci-dessus.
+
+## Relecture de D21 et stabilité du groupe B (19/12)
+- **Valeurs manquantes** : la largeur du fossé et le nombre d'entrées sont vides pour 13 sites sur 35 (dont B018 et B031) ; pour la classification seulement, ils sont remplacés par la médiane des autres sites (dans le gpkg, ils restent vides). Contrôle : sans ces deux variables (diamètre + anneaux), le groupe B est le même (B018, B024, B031 ; silhouette 0,73 ; `sensibilite_groupe_b.csv`).
+- **Emboîtement selon un 3e et un 4e lecteur** : lecteurs 5 et 8 d'accord 30/35 = 0,86 [0,71 ; 0,94], kappa 0,21 [−0,12 ; 0,65] : faible. Seul B018 est lu emboîté par les deux ; B031 (groupe B) est lu simple par le lecteur 8. L'emboîtement retenu reste celui des lecteurs 1 et 2 (minimum, kappa 0,72) ; le groupe B est donc une tendance, pas un type sûr.
+- **Relecture à l'aveugle de D21** (`scripts/planche_d21.py`) : D21 mélangé à 7 leurres, tirés au hasard (graine 20261221) parmi les vignettes de la planche 4 lues « 0 » par les deux lecteurs. Limite : ces leurres sont des négatifs faciles ; ils contrôlent seulement que le lecteur ne dit pas « 1 » partout (7/7 lus « 0 »).
+- **Variantes du groupe B** (`typologie.py`, `resultats/sensibilite_groupe_b.csv`) : anneaux au maximum des deux lecteurs au lieu du minimum ; diamètre automatique ; diamètre × 0,8 pour les seuls sites emboîtés et × 1,2 pour les seuls sites simples. Ces deux dernières variantes sont volontairement asymétriques : elles **rapprochent** les diamètres des deux groupes de 20 %, pour voir si B tient encore quand son critère principal (la taille) s'affaiblit. Résultat : B (B018, B024, B031) est inchangé avec le diamètre, mais passe à 16 sites (accord 0,63) si l'on compte les anneaux au maximum : **le groupe B dépend de la règle « minimum des deux lecteurs »**, à écrire comme une limite.

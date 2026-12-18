@@ -37,42 +37,42 @@
     },
     "inventaire_sites": {
       "fichier": "data/sites_inventaire.gpkg",
-      "version": "v1 (18/12)",
+      "version": "v2 (19/12)",
       "statut": "valide",
       "depend_de": [
         "zone_systeme"
       ],
-      "note": "34 confirmés (2 lecteurs à l aveugle), 30 possibles ; kappa sans « ? » 0,71 [0,59 ; 0,82] ; sites ratés 0/40 [0 ; 0,09] ; détection automatique seule bloque (rappel 0,65) : pré-tri"
+      "note": "35 confirmés (2 lecteurs à l aveugle ; D21 replacé puis relu à l aveugle avec 7 leurres le 19/12), 29 possibles ; kappa sans « ? » 0,71 [0,59 ; 0,82] ; sites ratés 0/40 [0 ; 0,09] ; détection automatique seule bloque (rappel 0,66) : pré-tri"
     },
     "criteres_morphologiques": {
       "fichier": "data/sites_inventaire.gpkg",
-      "version": "v2 (34 sites)",
-      "statut": "valide_provisoire",
+      "version": "v3 (35 sites, forme_anneaux)",
+      "statut": "valide",
       "depend_de": [
         "inventaire_sites"
       ],
-      "note": "diamètre et anneaux à l œil (2 dates : 0,88-0,91) ; automatique bloque (0,71) ; scripts formes_sites.py, controle_oeil_sites.py ; en attente du notebook 07 qui justifie les choix"
+      "note": "diamètre et anneaux à l œil (2 dates : 0,88-0,91) ; forme_anneaux simple 29 / emboîté 3 / accolé 3 (lecteurs 5 et 8, 35/35) ; automatique bloque (0,71) ; mesures auto d un autre anneau vidées (13 sites) ; notebook 07 ; vérificateur : valide (19/12, 3e contrôle)"
     },
     "criteres_spectraux_usages": {
       "fichier": "data/sites_inventaire.gpkg",
-      "version": "v2 (34 sites)",
-      "statut": "valide_provisoire",
+      "version": "v3 (35 sites)",
+      "statut": "valide",
       "depend_de": [
         "inventaire_sites",
         "classification_v3",
         "rizieres_systeme"
       ],
-      "note": "indices aux 2 saisons ; usage à l œil 0,88 [0,73 ; 0,95] ; usage automatique bloque (0,60) ; scripts spectre_usages.py, controle_oeil_sites.py ; en attente du notebook 07 qui justifie les choix"
+      "note": "indices aux 2 saisons, zones tirées du diamètre à l œil ; usage à l œil 0,89 [0,74 ; 0,95] ; usage automatique bloque (0,58) ; 4 indéterminés (Lou 19/12) ; notebook 07 ; vérificateur : valide (19/12, 3e contrôle)"
     },
     "typologie": {
       "fichier": "01_remote_sensing/resultats/typologie.csv",
       "version": "v1 forme seule (19/12)",
-      "statut": "valide_provisoire",
+      "statut": "valide",
       "depend_de": [
         "criteres_morphologiques",
         "criteres_spectraux_usages"
       ],
-      "note": "k = 2, silhouette 0,43 ; stabilité médiane 1,00 (min 0,59) ; groupe B = 4 emboîtés ; en attente du notebook 07 qui justifie les choix"
+      "note": "forme seule (Lou 19/12) ; k = 2, silhouette 0,49 ; stabilité médiane 1,00 (bootstrap 5e centile 0,54) ; groupe B = B018, B024, B031 (Z134 accolé sorti) ; B dépend de la règle minimum des anneaux (16 sites au maximum) ; notebook 07 ; vérificateur : valide (19/12, 3e contrôle)"
     },
     "rizieres_systeme": {
       "fichier": "data/rasters_p1/riziere_rf_optique_systeme.tif",
@@ -94,15 +94,15 @@
     },
     "robustesse": {
       "fichier": "PARAMETRES.md",
-      "version": "v1 (19/12)",
-      "statut": "valide_provisoire",
+      "version": "v2 (19/12)",
+      "statut": "valide",
       "depend_de": [
         "inventaire_sites",
         "typologie",
         "rizieres_systeme",
         "eau_systeme"
       ],
-      "note": "PARAMETRES.md + resultats/sensibilite.csv (21 cas, 4 fragiles) ; points 1-7 ; en attente du notebook 07 qui justifie les choix"
+      "note": "PARAMETRES.md + resultats/sensibilite.csv + sensibilite_groupe_b.csv ; 4 conclusions fragiles + groupe B ; notebook 07 ; vérificateur : valide (19/12, 3e contrôle)"
     },
     "P2_organisation_territoriale": {
       "fichier": "02_geodata_processing/",

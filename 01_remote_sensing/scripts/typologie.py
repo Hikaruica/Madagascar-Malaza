@@ -79,3 +79,25 @@ src = ('Variables : diamètre et nombre d\'anneaux lus à l\'œil (2 lecteurs), 
        + (' ; TPI et dénivelé : Copernicus GLO-30 (2024) ; distance à la rizière : carte RF Sentinel-2 (2022-2025).' if VAR != 'forme' else '.'))
 fig.text(0.01, 0.01, src, fontsize=8.5, wrap=True)
 fig.tight_layout(rect=(0, 0.04, 1, 0.94)); fig.savefig(F + f'typologie_sites{suf}.png', dpi=150)
+
+# étape H sur le groupe B (Lou, 19/12) : la composition de B change-t-elle avec les choix qui la décident ?
+if VAR == 'forme':
+    petit = min(set(g), key=list(g).count); ref_b = set(t.id[g == petit])
+    def groupes(diam, ann, deux=False):
+        X2 = pd.DataFrame({'log_diametre': np.log(diam), 'n_anneaux': ann, 'largeur_fosse_m': t.largeur_fosse_m, 'n_entrees': t.n_entrees})
+        X2 = X2[['log_diametre', 'n_anneaux']] if deux else X2.fillna(X2.median())
+        Z2 = ((X2 - X2.mean()) / X2.std(ddof=0)).values; g2 = cah(Z2, k); return g2, silhouette_score(Z2, g2)
+    acc = t.forme_anneaux.str.contains('accolé')
+    ann_max = np.where(acc, t.n_anneaux_retenu, np.maximum(t.n_anneaux_oeil_1, t.n_anneaux_oeil_2)); ann_max[t.id == 'B024'] = 2
+    VARIANTES = {'retenue (œil, minimum des 2 lecteurs)': (t.diametre_retenu_m, t.n_anneaux_retenu),
+                 'anneaux = maximum des 2 lecteurs': (t.diametre_retenu_m, ann_max),
+                 'diamètre automatique': (t.diametre_auto_m.fillna(t.diametre_retenu_m), t.n_anneaux_retenu),
+                 'diamètre × 0,8 pour les sites emboîtés': (t.diametre_retenu_m * np.where(t.n_anneaux_retenu >= 2, 0.8, 1), t.n_anneaux_retenu),
+                 'diamètre × 1,2 pour les sites simples': (t.diametre_retenu_m * np.where(t.n_anneaux_retenu >= 2, 1, 1.2), t.n_anneaux_retenu)}
+    VARIANTES['sans largeur ni entrées (vides pour 13 sites, remplacés par la médiane ailleurs)'] = (t.diametre_retenu_m, t.n_anneaux_retenu, True)
+    lig = []
+    for nomv, (dm, an, *dx) in VARIANTES.items():
+        g2, s2 = groupes(dm, an, *dx); b2 = set(t.id[g2 == min(set(g2), key=list(g2).count)])
+        lig.append(dict(variante=nomv, k=k, silhouette=round(s2, 3), groupe_b=' '.join(sorted(b2)), n_b=len(b2), accord_avec_retenue=round(accord(g0, g2), 3),
+                        groupe_b_inchange='oui' if b2 == ref_b else 'non'))
+    sb = pd.DataFrame(lig); sb.to_csv(R + 'sensibilite_groupe_b.csv', index=False); print(sb.to_string(index=False))

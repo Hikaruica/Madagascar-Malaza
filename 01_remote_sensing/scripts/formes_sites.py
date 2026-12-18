@@ -176,11 +176,13 @@ def relief(g):
 def un_site(row):
     x, y = row.geometry.x, row.geometry.y
     gA, mA = gris_esri(x, y); c0 = gA.shape[0] / 2
-    demi = 40 if row.id.startswith('D') else 20      # anneaux D : position estimée (direction lue, distance supposée) -> recherche ± 40 m
+    # anneaux D : position estimée (direction lue, distance supposée) -> recherche ± 40 m, sauf si le centre a été placé à l'œil
+    demi = 8 if row.get('position_centre', 'candidat') == 'oeil' else 40 if row.id.startswith('D') else 20   # centre placé à l'œil : ± 8 m (précision du placement)
     A = mesurer(gA, mA, c0, c0, demi=demi)
     res = dict(id=row.id)
     if A:
         xA, yA = x + (A['cx'] - c0) * mA, y - (A['cy'] - c0) * mA
+        if row.get('position_centre', 'candidat') == 'oeil': xA, yA = x, y   # centre placé à l'œil gardé : le recentrage peut suivre un autre anneau (D21)
         res.update(x_centre=round(xA, 1), y_centre=round(yA, 1), diametre_m=round(2 * A['R'], 1), n_anneaux=len(A['anneaux']),
                    rayons_anneaux_m=' ; '.join(f'{r:.0f}' for r, _ in A['anneaux']), diametre_ext_m=round(2 * A['anneaux'][-1][0], 1),
                    largeur_fosse_m=round(A['largeur'], 1), rayons_gardes=A['n_rayons'], ecart_cercle_m=round(A['ecart_type'], 1),
