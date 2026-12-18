@@ -18,10 +18,10 @@
 - Antériorité de la tolérance et du protocole **non prouvée** (même commit) et léger biais de sélection du choix v1+v2 : écrit dans le notebook, à redire dans le rendu.
 - Corrections du vérificateur (point 2 d'avant) : **faites et contrôlées** (2e passage, 18/12 soir : `a_corriger` pour des détails, corrigés ensuite : chiffre périmé cellule 52, étiquettes de la carte, libellés du script, p calculé).
 
-1. **Lou lit (à l'aveugle, sans ouvrir les lectures du vérificateur ni `cle_planche_option_a.csv`)** :
-   - **M013, M014** (planche `figures/planche_complement_mahitsy_nw_01.png`) → `resultats/lecture_lou_complement_mahitsy_nw.csv`. Puis relancer le script d'accord : kappas et précision définitifs.
-   - **Option (a)** : 44 vignettes A01…A44 (`figures/planche_option_a_01-02.png` : 29 à confirmer + 15 « 1 » au hasard, graine 20261218) → `resultats/lecture_lou_option_a.csv`. Le vérificateur a déjà lu (`lecture_verificateur_option_a.csv`). Ensuite : accord (Wilson) et kappa, avec la clé.
-2. **Zone 6 × 6 km, v1+v2** (notebook 06 partie 12) : **491 candidats Z001…Z491** (`data/candidats_v1v2_systeme.gpkg`), **20 planches** `figures/planche_v1v2_systeme_01..20.png` (identifiant seul). Double lecture : **vérificateur d'abord**, puis Lou (`resultats/lecture_lou_v1v2_systeme.csv`). Malaza est retrouvé (candidat à 5 m).
+1. **Lou lit (à l'aveugle, sans ouvrir les lectures du vérificateur ni `cle_2_LOU_A_LIRE_option_a.csv`)** :
+   - **M013, M014** (planche `figures/1_LOU_A_LIRE_M013_M014_01.png`) → `resultats/lecture_lou_complement_mahitsy_nw.csv`. Puis relancer le script d'accord : kappas et précision définitifs.
+   - **Option (a)** : 44 vignettes A01…A44 (`figures/2_LOU_A_LIRE_option_a_01-02.png` : 29 à confirmer + 15 « 1 » au hasard, graine 20261218) → `resultats/lecture_lou_option_a.csv`. Le vérificateur a déjà lu (`lecture_verificateur_option_a.csv`). Ensuite : accord (Wilson) et kappa, avec la clé.
+2. **Zone 6 × 6 km, v1+v2** (notebook 06 partie 12) : **491 candidats Z001…Z491** (`data/candidats_v1v2_systeme.gpkg`), **20 planches** `figures/3_LOU_APRES_VERIFICATEUR_zone_6x6_01..20.png` (identifiant seul). Double lecture : **vérificateur d'abord**, puis Lou (`resultats/lecture_lou_v1v2_systeme.csv`). Malaza est retrouvé (candidat à 5 m).
    ⚠️ v1+v2 ne retrouve que **24 des 32 « 1 »** de la liste B à moins de 100 m ; les 8 manqués viennent tous du balayage à l'œil. **L'inventaire final = Z confirmés ∪ B confirmés** (sinon on perd des sites).
 3. Écrire **`data/sites_inventaire.gpkg`** (sites confirmés par les deux lecteurs : id, x, y, source ; fusion à 50 m) avec la confiance mesurée (accord entre lecteurs) ; vérificateur ; `etat_projet.json` : `inventaire_sites` → valide.
 5. **C – formes**, **D – spectre et usages** (C et D en parallèle), **E – typologie**, **H – robustesse**, puis **F – livraison à Martin**.
