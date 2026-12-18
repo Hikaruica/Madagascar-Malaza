@@ -1,0 +1,62 @@
+id,nom,source,statut,lecture_agent,lecture_verificateur,lecture_lou,confiance,x,y,lon,lat
+B001,,balayage,possible,1,1,0,1 d un seul lecteur,749308.9,7926016.0,47.364582,-18.742448
+B002,,balayage,rejete,0,0,0,,746576.9,7925795.0,47.338713,-18.74477
+B003,,balayage,non_relu,1,,,1 de l agent seul (à relire),748033.9,7925689.0,47.352537,-18.745554
+B004,,balayage,possible,?,1,0,1 d un seul lecteur,745023.9,7925626.0,47.324013,-18.746479
+B005,,balayage,possible,?,1,0,1 d un seul lecteur,747542.9,7925560.0,47.347899,-18.746777
+B006,,balayage,rejete,0,0,0,,749497.9,7925348.0,47.366457,-18.748458
+B007,,balayage+hough,non_relu,1,,,1 de l agent seul (à relire),745078.9,7925090.0,47.324601,-18.751313
+B008,,balayage,confirme,1,1,1,"1 des deux lecteurs (vérificateur + Lou), lecture à l aveugle",750120.9,7925139.0,47.372389,-18.75027
+B009,,balayage,rejete,0,0,0,,748637.9,7924901.0,47.358361,-18.752597
+B010,,balayage,possible,1,1,?,1 d un seul lecteur,746425.9,7924834.0,47.337402,-18.753466
+B011,,balayage,possible,?,1,?,1 d un seul lecteur,747909.9,7924591.0,47.351499,-18.755484
+B012,,balayage,non_relu,1,,,1 de l agent seul (à relire),746509.9,7924503.0,47.338239,-18.756445
+B013,,balayage,non_relu,1,,,1 de l agent seul (à relire),746501.9,7924403.0,47.338176,-18.757349
+B014,,balayage,non_relu,1,,,1 de l agent seul (à relire),746935.9,7924391.0,47.342291,-18.757406
+B015,,balayage,rejete,?,?,0,,749133.9,7924067.0,47.363168,-18.760069
+B016,,balayage,rejete,0,0,0,,746215.9,7923943.0,47.335522,-18.761537
+B017,,balayage,confirme,1,1,1,"1 des deux lecteurs (vérificateur + Lou), lecture à l aveugle",749430.9,7923948.0,47.365998,-18.761108
+B018,,balayage,non_relu,1,,,1 de l agent seul (à relire),750629.9,7923781.0,47.377385,-18.762472
+B019,,balayage,rejete,?,?,0,,746282.9,7923614.0,47.336198,-18.7645
+B020,,balayage,confirme,1,1,1,"1 des deux lecteurs (vérificateur + Lou), lecture à l aveugle",746863.9,7923527.0,47.341716,-18.765216
+B021,,balayage,non_relu,1,,,1 de l agent seul (à relire),745956.9,7923442.0,47.333129,-18.766091
+B022,,balayage,rejete,0,?,0,,746345.9,7923435.0,47.336817,-18.766109
+B023,,balayage,possible,1,1,?,1 d un seul lecteur,748724.9,7923295.0,47.359388,-18.767089
+B024,Malaza,balayage+hough,confirme,1,1,1,"1 des deux lecteurs (vérificateur + Lou), lecture à l aveugle",747980.9,7923194.0,47.352347,-18.76809
+B025,,balayage,rejete,?,?,0,,750209.9,7923183.0,47.37348,-18.767922
+B026,,balayage,confirme,1,1,1,"1 des deux lecteurs (vérificateur + Lou), lecture à l aveugle",747265.9,7923113.0,47.345579,-18.768907
+B027,,hough,non_relu,1,,,1 de l agent seul (à relire),748820.9,7922702.0,47.360372,-18.772433
+B028,,balayage,confirme,?,1,1,"1 des deux lecteurs (vérificateur + Lou), lecture à l aveugle",748864.9,7922744.0,47.360784,-18.772048
+B029,,balayage,rejete,0,?,0,,748421.9,7922648.0,47.356597,-18.772968
+B030,,balayage,rejete,0,0,0,,748407.9,7922393.0,47.356496,-18.775273
+B031,,balayage,non_relu,1,,,1 de l agent seul (à relire),748608.9,7922408.0,47.3584,-18.775113
+B032,,balayage,rejete,0,0,0,,748927.9,7922423.0,47.361422,-18.774939
+B033,,balayage,rejete,0,0,0,,749345.9,7922413.0,47.365386,-18.77498
+B034,,balayage,rejete,0,?,0,,748724.9,7922197.0,47.359526,-18.777005
+B035,,balayage+hough,non_relu,1,,,1 de l agent seul (à relire),747760.9,7921928.0,47.35042,-18.779549
+B036,,balayage,confirme,1,1,1,"1 des deux lecteurs (vérificateur + Lou), lecture à l aveugle",747948.9,7921914.0,47.352204,-18.779653
+B037,,hough,rejete,?,?,0,,749400.9,7921924.0,47.365969,-18.779389
+B038,,balayage,rejete,?,0,0,,750831.9,7921853.0,47.379545,-18.779857
+B039,,balayage,possible,?,1,0,1 d un seul lecteur,746978.9,7921650.0,47.343041,-18.782153
+B040,,balayage,rejete,0,0,0,,748985.9,7921548.0,47.362082,-18.782834
+B041,,hough,non_relu,1,,,1 de l agent seul (à relire),749166.9,7921466.0,47.363808,-18.783553
+B042,,balayage,non_relu,1,,,1 de l agent seul (à relire),747123.9,7921381.0,47.344449,-18.784564
+B043,,balayage,possible,?,1,0,1 d un seul lecteur,745608.9,7921340.0,47.330091,-18.785114
+B044,,balayage,rejete,?,?,0,,750166.9,7921320.0,47.373308,-18.784751
+B045,,balayage+hough,non_relu,1,,,1 de l agent seul (à relire),747468.9,7921248.0,47.347737,-18.785724
+B046,,balayage,possible,?,1,?,1 d un seul lecteur,748666.9,7921194.0,47.359102,-18.786069
+B047,,balayage,possible,?,1,?,1 d un seul lecteur,749576.9,7921238.0,47.367724,-18.785562
+B048,,balayage,confirme,1,1,1,"1 des deux lecteurs (vérificateur + Lou), lecture à l aveugle",746668.9,7921097.0,47.340171,-18.787183
+B049,,balayage+hough,non_relu,1,,,1 de l agent seul (à relire),749214.9,7921132.0,47.364305,-18.786563
+B050,,balayage,rejete,?,0,0,,750499.9,7921094.0,47.376493,-18.786751
+B051,,balayage,non_relu,1,,,1 de l agent seul (à relire),745724.9,7920967.0,47.331237,-18.788469
+B052,,balayage,non_relu,1,,,1 de l agent seul (à relire),748155.9,7920973.0,47.354285,-18.788126
+B053,,balayage+hough,non_relu,1,,,1 de l agent seul (à relire),746556.9,7920874.0,47.339137,-18.78921
+B054,,balayage,rejete,0,?,0,,747499.9,7920937.0,47.34807,-18.788529
+B055,,balayage,confirme,1,1,1,"1 des deux lecteurs (vérificateur + Lou), lecture à l aveugle",750216.9,7920887.0,47.373836,-18.788655
+B056,,balayage+hough,confirme,1,1,1,"1 des deux lecteurs (vérificateur + Lou), lecture à l aveugle",746086.9,7920748.0,47.334696,-18.790404
+B057,,balayage,rejete,?,?,0,,749365.9,7920671.0,47.365795,-18.790708
+B058,,balayage,possible,?,1,?,1 d un seul lecteur,750235.9,7920592.0,47.374054,-18.791316
+B059,,balayage,confirme,1,1,1,"1 des deux lecteurs (vérificateur + Lou), lecture à l aveugle",750325.9,7920507.0,47.374918,-18.792073
+B060,,balayage,confirme,1,1,1,"1 des deux lecteurs (vérificateur + Lou), lecture à l aveugle",750917.9,7920324.0,47.380554,-18.793654
+B061,,balayage,confirme,1,1,1,"1 des deux lecteurs (vérificateur + Lou), lecture à l aveugle",746863.9,7920196.0,47.342132,-18.795296

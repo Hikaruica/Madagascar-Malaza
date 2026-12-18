@@ -123,6 +123,19 @@
         "P2_organisation_territoriale"
       ],
       "responsable": "Martin"
+    },
+    "inventaire_provisoire": {
+      "fichier": "data/sites_inventaire_provisoire.gpkg",
+      "version": "v1 (18/12)",
+      "statut": "valide_provisoire",
+      "depend_de": [
+        "inventaire_sites"
+      ],
+      "sources": [
+        "01_remote_sensing/resultats/comparaison_option_a.csv",
+        "data/sites_candidats.gpkg"
+      ],
+      "note": "13 confirmés (1 des deux lecteurs) dont Malaza B024 ; a_part : 11 possibles + 17 non relus (planche R, relue par le vérificateur : 17 « 1 » ; lecture de Lou à l'étape 3). Contrôle vérificateur : a_corriger (détails corrigés)."
     }
   }
 }

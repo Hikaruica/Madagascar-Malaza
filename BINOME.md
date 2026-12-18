@@ -16,6 +16,14 @@ Le professeur a précisé : ce serait **une erreur grave** de ne travailler que 
 - **En attendant l'inventaire**, Martin peut écrire le code de la P2 sur les sites déjà connus : Malaza et les candidats de `data/sites_possibles.geojson`.
 - **Entraide :** échanger les inventaires de sites avec les autres groupes, avec le même format de colonnes que `sites_inventaire.gpkg`, en citant la source.
 
+### 0 bis. Inventaire PROVISOIRE des sites – tu peux commencer (18/12/2026)
+
+Fichier : **`data/sites_inventaire_provisoire.gpkg`** (EPSG:32738). Il sera remplacé par `data/sites_inventaire.gpkg` (même format + colonnes de formes, d'usages et de type) quand la lecture de toute la zone sera finie.
+- **Couche `sites` : 13 sites confirmés** (dont **Malaza = B024**). Confirmé = vu comme site à fossé (`1`) par **deux lecteurs indépendants**, à l'aveugle (le vérificateur et Lou). **C'est la couche à utiliser pour tes statistiques.**
+- **Couche `a_part` : à ne pas compter** dans les statistiques, à montrer à part : `possible` (11 : un seul lecteur dit `1`) et `non_relu` (17 : vu par l'agent seulement, relu à l'étape suivante).
+- Colonnes : `id` (B001…), `nom` (Malaza), `source` (`balayage` = vu sur les vignettes, `hough` = détection automatique, `+reference` = site de terrain connu), `statut` (`confirme` / `possible` / `non_relu`), `lecture_agent`, `lecture_verificateur`, `lecture_lou` (codes `1` site, `0` pas de site, `?` incertain), `confiance` (en mots), `x`, `y` (UTM 38S, m), `lon`, `lat` (WGS84). Pour les `non_relu`, `lecture_verificateur` et `lecture_lou` sont vides. La valeur `+reference` de `source` est prévue pour un site de terrain ajouté d'office ; elle n'apparaît dans aucune ligne (Malaza a été vu « 1 » par les deux lecteurs).
+- Accord entre les deux lecteurs (option (a), 44 vignettes) : kappa 0,65 [0,38 ; 0,92] sans les « ? », 0,30 [0,14 ; 0,46] avec. **Limite : la liste n'est pas complète** (lecture de toute la zone en cours) ; un résultat de P2 qui dépend du nombre exact de sites est provisoire.
+
 **Où en est le projet et ce que tu dois faire maintenant : voir `SUIVI.md`** (mis à jour à chaque étape).
 
 Le reste de ce fichier décrit le cadre initial (Malaza seul) : les méthodes restent valables, à appliquer à l'ensemble des sites.

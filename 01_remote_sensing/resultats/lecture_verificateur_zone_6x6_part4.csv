@@ -1,0 +1,117 @@
+id,planche,code,direction,distance_m,commentaire
+Z376,16,1,,,anneau net ~40 m sous la croix
+Z377,16,D,W,110,centre = parcelle claire dans rizieres ; anneau en bord W de la vignette
+Z378,16,0,,,"bosquet d'arbres, pas d'anneau"
+Z379,16,0,,,"village, batiments, pas d'anneau"
+Z380,16,?,,,"hameau dans une cloture arrondie au N, forme annulaire partielle"
+Z381,16,1,,,anneau net ~60 m (fosse sombre)
+Z382,16,0,,,lisiere de rizieres et arbres
+Z383,16,0,,,"jardins et arbres, pas d'anneau"
+Z384,16,0,,,batiment rectangulaire (hangar)
+Z385,16,0,,,bosquet / plantation
+Z386,16,0,,,parcelles et chemins
+Z387,16,0,,,"parcelles, courbe de chemin au N"
+Z388,16,0,,,parcellaire rectangulaire
+Z389,16,1,,,"anneau net ~45 m, possible 2e anneau"
+Z390,16,?,,,hameau borde au SW par une courbe (chemin ou fosse arbore)
+Z391,16,0,,,bosquet d'arbres
+Z392,16,?,,,arcs concentriques flous juste au S/SW de la croix (terrasses ou anneau)
+Z393,16,0,,,maisons sous la croix ; arcs flous a W ~65 m (meme forme que Z392)
+Z394,16,1,,,"grand anneau ~110 m, fosse arbore, habitat interieur"
+Z395,16,0,,,village sans anneau visible
+Z396,16,0,,,"haie lineaire, pas d'anneau"
+Z397,16,?,,,"hameau sur plateforme arrondie bordee d'arbres, anneau non net"
+Z398,16,0,,,terrasses et ravine
+Z399,16,1,,,anneau arbore ~45 m
+Z400,16,1,,,anneau net ~40 m
+Z401,17,0,,,"lacet de piste, pas d'anneau"
+Z402,17,?,,,hameau entoure d'une courbe arboree (piste ou fosse ?) ~120 m
+Z403,17,D,SW,80,croix sur une piste ; anneau net ~45 m au SW
+Z404,17,0,,,rizieres
+Z405,17,0,,,rizieres
+Z406,17,0,,,rizieres et parcelles
+Z407,17,0,,,"parcelles, bosquet a l'E"
+Z408,17,0,,,fond de vallee cultive (bord W sans image)
+Z409,17,0,,,parcelles de vallee
+Z410,17,0,,,"parcelles, canal"
+Z411,17,0,,,"parcelles, ravine"
+Z412,17,1,,,"grand anneau net ~150 m, fosse continu"
+Z413,17,0,,,tache claire ronde ~20 m sans fosse
+Z414,17,?,,,"parcelle arrondie ~70 m bordee d'un trait sombre au N, terrasses autour"
+Z415,17,0,,,parcelles
+Z416,17,D,N,85,croix sur une haie ; anneau net ~45 m au N
+Z417,17,1,,,anneau net ~45 m sous la croix
+Z418,17,0,,,parcelles
+Z419,17,0,,,parcelles
+Z420,17,0,,,sol nu et rizieres
+Z421,17,0,,,"rizieres, canal courbe"
+Z422,17,0,,,"rizieres, canal courbe"
+Z423,17,0,,,"rizieres, canal courbe"
+Z424,17,0,,,"pente cultivee, bosquet"
+Z425,17,0,,,"arbres epars, parcelles"
+Z426,18,D,E,95,maisons sous la croix ; anneau ~40 m a l'E (= Z427)
+Z427,18,1,,,anneau net ~40 m sous la croix
+Z428,18,0,,,"tache verte humide, rizieres"
+Z429,18,0,,,"parcelle ; petit fer a cheval d'arbres ~25 m au N, sans fosse net"
+Z430,18,0,,,mare sombre et arbres
+Z431,18,0,,,pistes et boisement
+Z432,18,0,,,terrasses de pente
+Z433,18,0,,,terrasses de pente
+Z434,18,0,,,parcelles et canal
+Z435,18,0,,,haies et parcelles
+Z436,18,D,SW,90,croix sur une haie ; arc d'anneau ~40 m au SW
+Z437,18,1,,,"anneau arbore ~60 m avec fosse, arc externe au N"
+Z438,18,0,,,hameau et parcelles
+Z439,18,0,,,vallon cultive
+Z440,18,0,,,"friche, arbres epars"
+Z441,18,0,,,ravine et hameau
+Z442,18,0,,,"parcelle carree, friche"
+Z443,18,D,NE,110,parcelles sous la croix ; petit anneau ~30 m au NE
+Z444,18,0,,,piste et rizieres
+Z445,18,?,,,bosquet dans une forme arrondie bordee d'une piste courbe ~80 m
+Z446,18,0,,,parcelles et haies
+Z447,18,0,,,habitat disperse
+Z448,18,0,,,bosquet entre pistes
+Z449,18,0,,,hameau (bord E sans image)
+Z450,18,0,,,village (bord W sans image)
+Z451,19,0,,,parcelles et hameau
+Z452,19,D,W,75,parcelle claire sous la croix ; anneau efface ~40 m a l'W
+Z453,19,0,,,boisement sur eperon
+Z454,19,0,,,"petite parcelle claire, friche"
+Z455,19,0,,,parcelles
+Z456,19,0,,,"rizieres, canal courbe"
+Z457,19,0,,,arbres et parcelles
+Z458,19,0,,,butte cultivee ; bosquet circulaire ~40 m au N sans fosse visible
+Z459,19,0,,,habitat disperse et parcelles
+Z460,19,0,,,ravine boisee
+Z461,19,0,,,bosquet entre parcelles
+Z462,19,0,,,parcelles et hameau
+Z463,19,0,,,mare et boisement
+Z464,19,0,,,batiments rectangulaires clotures
+Z465,19,0,,,arbres et pistes
+Z466,19,0,,,"bourg, batiments"
+Z467,19,0,,,"bourg, batiments"
+Z468,19,?,,,petite parcelle arrondie ~35 m bordee de vert sur une butte
+Z469,19,0,,,ravine et parcelles
+Z470,19,0,,,ravines et pistes
+Z471,19,0,,,"terrasses courbes, pas d'anneau ferme"
+Z472,19,0,,,parcelle et lisiere arboree
+Z473,19,0,,,"friche, piste"
+Z474,19,0,,,rizieres et parcelles
+Z475,19,0,,,parcelles
+Z476,20,0,,,hameau et grand batiment
+Z477,20,0,,,"habitat disperse, arbres"
+Z478,20,0,,,batiments et cour
+Z479,20,0,,,parcelles et piste courbe
+Z480,20,1,,,anneau net ~40 m ; 2e anneau arbore ~50 m au SE a ~120 m
+Z481,20,D,W,85,piste sous la croix ; anneau arbore ~50 m a l'W
+Z482,20,0,,,village dense et ravine
+Z483,20,0,,,habitat disperse et pistes
+Z484,20,0,,,habitat disperse et pistes
+Z485,20,1,,,"grand anneau ~110 m, terrain de sport a l'interieur (bord E sans image)"
+Z486,20,0,,,"pistes courbes et terrasses au NW, pas d'anneau ferme"
+Z487,20,0,,,pistes et parcelles
+Z488,20,?,,,"petite parcelle sous la croix ; contour ovale ~30 x 60 m au SE a ~95 m, forme incertaine"
+Z489,20,0,,,hameau et terrasses (bas sans image)
+Z490,20,0,,,village et arbres
+Z491,20,0,,,lacet de piste et parcelles (bas sans image)

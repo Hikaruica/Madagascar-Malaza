@@ -1,0 +1,126 @@
+id,planche,code,direction,distance_m,commentaire
+Z126,6,0,,,"village, enclos rectangulaires"
+Z127,6,0,,,parcelles cultivees
+Z128,6,0,,,"maison isolee, haies"
+Z129,6,0,,,enclos rectangulaire a haies
+Z130,6,0,,,piste et arbres alignes
+Z131,6,0,,,"piste, carriere"
+Z132,6,0,,,"batiment, arc de ravine au SW, pas d'anneau"
+Z133,6,0,,,rizieres en terrasses courbes
+Z134,6,1,,,"petit anneau vert ~25 m sous la croix, autres anneaux a l'W"
+Z135,6,D,W,55,"groupe de petits anneaux a l'W, croix hors anneau"
+Z136,6,0,,,rizieres
+Z137,6,0,,,rizieres
+Z138,6,0,,,rizieres
+Z139,6,0,,,village le long d'une route
+Z140,6,?,,,"village entoure d'une limite courbe (haie/piste), anneau non net"
+Z141,6,0,,,bosquet
+Z142,6,?,,,"alignement d'arbres en L/courbe autour de la croix, enceinte possible"
+Z143,6,0,,,"maison, pistes"
+Z144,6,?,,,"grands arcs (piste, vegetation) sans anneau ferme"
+Z145,6,1,,,anneau net ~55 m sous la croix
+Z146,6,0,,,"canal, rizieres"
+Z147,6,0,,,"haies, parcelles"
+Z148,6,0,,,"village, aire ronde de battage"
+Z149,6,?,,,"bosquet sombre et arc de piste au S, anneau non ferme"
+Z150,6,0,,,"enclos rectangulaire, maison"
+Z151,7,0,,,"village, haies polygonales"
+Z152,7,?,,,petit enclos quadrangulaire arbore ~35 m sous la croix
+Z153,7,0,,,maisons le long d'une piste
+Z154,7,0,,,"batiments, ecole"
+Z155,7,0,,,"piste, carriere"
+Z156,7,0,,,cultures seches
+Z157,7,0,,,"terrasses, ravine"
+Z158,7,0,,,"erosion, terrasses"
+Z159,7,0,,,rizieres
+Z160,7,0,,,rizieres
+Z161,7,0,,,rizieres
+Z162,7,0,,,rizieres
+Z163,7,0,,,"parcelles, haies lineaires"
+Z164,7,0,,,"hameau, haies lineaires"
+Z165,7,0,,,"maison, route"
+Z166,7,0,,,pente nue
+Z167,7,0,,,village le long d'une route
+Z168,7,0,,,parcelles
+Z169,7,0,,,"pente erodee, terrasses"
+Z170,7,?,,,"village sur eperon, arc sombre arbore au N, fosse possible"
+Z171,7,0,,,"route, parcelles"
+Z172,7,0,,,batiment et enclos rectiligne
+Z173,7,0,,,"hameau, parcelles"
+Z174,7,0,,,village
+Z175,7,0,,,hameau le long d'une piste
+Z176,8,0,,,"haies, rizieres"
+Z177,8,0,,,"plantation d'arbres, hameau"
+Z178,8,D,SE,90,"depression ronde verte a anneaux concentriques au SE, en bord de vignette"
+Z179,8,D,S,60,"anneau net ~90 m au S, croix juste au N de son bord"
+Z180,8,0,,,ravine
+Z181,8,0,,,"parcelle, ravine"
+Z182,8,0,,,batiment industriel
+Z183,8,0,,,"erosion, terrasses"
+Z184,8,0,,,rizieres
+Z185,8,0,,,rizieres
+Z186,8,0,,,village-rue
+Z187,8,?,,,"arc courbe arbore a l'E, anneau non ferme"
+Z188,8,?,,,village borde a l'W par une limite arboree courbe
+Z189,8,0,,,village-rue
+Z190,8,0,,,hameau
+Z191,8,0,,,parcelles
+Z192,8,D,SE,60,enceinte ovale boisee a bord sombre ~90x60 m au SE
+Z193,8,0,,,village
+Z194,8,0,,,"haies, parcelles"
+Z195,8,0,,,"hameau, haies irregulieres"
+Z196,8,?,,,petits enclos arrondis arbores pres de la croix
+Z197,8,0,,,bois
+Z198,8,0,,,"bois, route"
+Z199,8,1,,,"enceinte boisee ~100 m, fosse sombre E et S"
+Z200,8,1,,,"petit anneau ovale ~50 m sous la croix, fosse au S et a l'W"
+Z201,9,1,,,"petit anneau ~35 m sous la croix, bord de route"
+Z202,9,1,,,"anneau net ~85 m, croix au centre"
+Z203,9,D,W,100,arc d'anneau au bord W de la vignette
+Z204,9,?,,,boucle de piste/fosse en U au S de la croix
+Z205,9,D,E,50,anneau de haies ~60 m a l'E
+Z206,9,0,,,ravine arboree
+Z207,9,1,,,anneau net ~50 m sous la croix
+Z208,9,0,,,"bosquets, pente"
+Z209,9,0,,,enclos rectangulaire
+Z210,9,0,,,"pistes, arbres epars"
+Z211,9,0,,,"haies, ravines"
+Z212,9,0,,,"pistes, bosquets"
+Z213,9,0,,,"bosquet, pistes"
+Z214,9,0,,,parcelles
+Z215,9,0,,,"parcelles, haies"
+Z216,9,0,,,"pente, terrasses"
+Z217,9,0,,,"boucle de piste sur eperon boise, hameau"
+Z218,9,0,,,"bois, parcelles"
+Z219,9,0,,,"ravine boisee, terrasses"
+Z220,9,0,,,"rizieres, riviere"
+Z221,9,?,,,"tache ronde claire ~45 m sous la croix, contour faible"
+Z222,9,?,,,"croissant arbore au NW, anneau non net"
+Z223,9,?,,,"zone boisee aux lignes courbes, anneau non net"
+Z224,9,0,,,"bois, parcelles"
+Z225,9,?,,,colline boisee aux arcs concentriques (fosses ou terrasses)
+Z226,10,0,,,hameau arbore
+Z227,10,1,,,"grand anneau ~120 m, croix pres du bord N interieur"
+Z228,10,1,,,enceinte fossoyee anguleuse ~60 m sous la croix
+Z229,10,1,,,"anneau net ~85 m, croix au centre"
+Z230,10,0,,,"parcelle, fosse rectiligne"
+Z231,10,1,,,"double enceinte au NE, croix sur le fosse exterieur"
+Z232,10,0,,,"pistes, hameau"
+Z233,10,0,,,"parcelles, bois"
+Z234,10,0,,,terrasses en amphitheatre
+Z235,10,0,,,terrasses courbes
+Z236,10,0,,,"terrasses, pente"
+Z237,10,0,,,"village, enclos"
+Z238,10,0,,,village-rue
+Z239,10,0,,,"rizieres, canal"
+Z240,10,0,,,rizieres
+Z241,10,0,,,rizieres
+Z242,10,0,,,village
+Z243,10,0,,,"village, haies"
+Z244,10,0,,,"bois, hameau"
+Z245,10,?,,,arcs concentriques arbores (fosses ou terrasses)
+Z246,10,0,,,"terrasses, hameau"
+Z247,10,0,,,arc de ravine
+Z248,10,0,,,"haies, rizieres"
+Z249,10,0,,,"pente, parcelles"
+Z250,10,?,,,"massif boise a bord sombre ~70 m, anneau non net"

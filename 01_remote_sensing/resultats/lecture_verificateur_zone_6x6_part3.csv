@@ -1,0 +1,126 @@
+id,planche,code,direction,distance_m,commentaire
+Z251,11,0,,,"terrasses, pas d anneau"
+Z252,11,1,,,anneau de fosse ~40 m sous la croix
+Z253,11,1,,,"anneau sous la croix, autre anneau au N"
+Z254,11,1,,,"anneau ~45 m sous la croix, autre anneau au SW"
+Z255,11,0,,,village a murs rectangulaires
+Z256,11,0,,,"parcelles, pas d anneau"
+Z257,11,0,,,pas d anneau visible
+Z258,11,0,,,ravine et parcelles
+Z259,11,?,,,"grand fosse courbe W-S autour d une butte, forme peu nette"
+Z260,11,0,,,pas d anneau visible
+Z261,11,0,,,pas d anneau visible
+Z262,11,0,,,enclos rectangulaire en ville
+Z263,11,0,,,"bourg, alignement courbe peu net"
+Z264,11,0,,,pas d anneau visible
+Z265,11,0,,,pas d anneau visible
+Z266,11,?,,,petit ovale ~45 m en riziere coupe par une route
+Z267,11,0,,,pas d anneau visible
+Z268,11,0,,,pas d anneau visible
+Z269,11,0,,,pas d anneau visible
+Z270,11,0,,,pas d anneau visible
+Z271,11,0,,,rebord de terrasse boise
+Z272,11,?,,,petit enclos rond ~25 m autour de maisons
+Z273,11,0,,,pas d anneau visible
+Z274,11,0,,,pas d anneau visible
+Z275,11,0,,,pas d anneau visible
+Z276,12,0,,,angle de terrasse
+Z277,12,0,,,pas d anneau visible
+Z278,12,0,,,pas d anneau visible
+Z279,12,0,,,pas d anneau visible
+Z280,12,0,,,parcelles et haies
+Z281,12,?,,,"tache ronde ~40 m, arc sombre NE peu net"
+Z282,12,0,,,"village, chemins"
+Z283,12,?,,,"chemin courbe a l E formant un arc, anneau incomplet"
+Z284,12,?,,,"arc de chemin et fosse au S, anneau incomplet"
+Z285,12,?,,,chemin courbe a l W du hameau
+Z286,12,0,,,pas d anneau visible
+Z287,12,0,,,pas d anneau visible
+Z288,12,0,,,parcelles et bosquets
+Z289,12,0,,,"batiments, parcelles"
+Z290,12,0,,,pas d anneau visible
+Z291,12,0,,,batiments pres d un canal
+Z292,12,0,,,"parcelles, petit point sombre (arbre)"
+Z293,12,0,,,champs et arbres
+Z294,12,0,,,hameau sans anneau
+Z295,12,0,,,arbres et champs
+Z296,12,0,,,pas d anneau visible
+Z297,12,0,,,pas d anneau visible
+Z298,12,0,,,pas d anneau visible
+Z299,12,0,,,pas d anneau visible
+Z300,12,0,,,pas d anneau visible
+Z301,13,0,,,pas d anneau visible
+Z302,13,0,,,pas d anneau visible
+Z303,13,0,,,pas d anneau visible
+Z304,13,0,,,limite de parcelles
+Z305,13,0,,,limite de parcelles
+Z306,13,0,,,pas d anneau visible
+Z307,13,0,,,pas d anneau visible
+Z308,13,?,,,"fosse courbe a l W, anneau incomplet"
+Z309,13,0,,,bosquet
+Z310,13,0,,,ecole et murs droits
+Z311,13,0,,,pas d anneau visible
+Z312,13,0,,,chemins et parcelles
+Z313,13,0,,,zone nue arrondie sans fosse
+Z314,13,0,,,parcelles et bosquets
+Z315,13,0,,,terrasses
+Z316,13,0,,,hameau le long d une route
+Z317,13,0,,,hameau le long d une route
+Z318,13,0,,,pas d anneau visible
+Z319,13,0,,,pas d anneau visible
+Z320,13,0,,,pas d anneau visible
+Z321,13,0,,,"village, chemin courbe"
+Z322,13,0,,,rizieres et jardins
+Z323,13,0,,,"jardin lobe, pas d anneau"
+Z324,13,0,,,enclos rectangulaire
+Z325,13,0,,,hameau dans un vallon
+Z326,14,0,,,hameau et parcelles
+Z327,14,0,,,pas d anneau visible
+Z328,14,0,,,pas d anneau visible
+Z329,14,?,,,grand enclos arrondi ~150 m autour de batiments
+Z330,14,0,,,murs rectangulaires
+Z331,14,1,,,anneau net ~50 m sous la croix
+Z332,14,1,,,anneau boise ~45 m sous la croix
+Z333,14,D,NW,78,anneau boise net ~45 m au NW; croix sur un enclos carre
+Z334,14,0,,,pas d anneau visible
+Z335,14,1,,,croix sur l arc S d un anneau boise ~50 m
+Z336,14,0,,,village
+Z337,14,0,,,hameau
+Z338,14,?,,,grand fosse courbe au S autour d une butte
+Z339,14,0,,,bosquets
+Z340,14,0,,,bosquets et champs
+Z341,14,0,,,pas d anneau visible
+Z342,14,0,,,pas d anneau visible
+Z343,14,0,,,pas d anneau visible
+Z344,14,?,,,"fosse lobe ~90 m autour d un jardin, croix au bord N"
+Z345,14,0,,,pas d anneau visible
+Z346,14,0,,,pas d anneau visible
+Z347,14,0,,,pas d anneau visible
+Z348,14,0,,,"haie courbe, pas d anneau ferme"
+Z349,14,0,,,"hameau, enclos droit"
+Z350,14,0,,,haies paralleles
+Z351,15,0,,,terrasses
+Z352,15,0,,,terrasses courbes
+Z353,15,0,,,pas d anneau visible
+Z354,15,0,,,hameau et route
+Z355,15,0,,,hameau et route
+Z356,15,0,,,vallon boise
+Z357,15,0,,,vallon et haies
+Z358,15,?,,,"croissant d arbres autour de la croix, pas de fosse visible"
+Z359,15,0,,,pas d anneau visible
+Z360,15,0,,,pas d anneau visible
+Z361,15,0,,,pas d anneau visible
+Z362,15,0,,,bosquet et chemin
+Z363,15,0,,,hameau sur rebord
+Z364,15,0,,,hameau
+Z365,15,0,,,hameau
+Z366,15,0,,,village et route
+Z367,15,0,,,pas d anneau visible
+Z368,15,?,,,"arc d arbres W-N, anneau incomplet"
+Z369,15,0,,,pas d anneau visible
+Z370,15,0,,,pas d anneau visible
+Z371,15,0,,,pas d anneau visible
+Z372,15,0,,,pas d anneau visible
+Z373,15,D,SE,54,anneau net ~50 m au SE
+Z374,15,D,NW,65,anneau net ~50 m au NW
+Z375,15,1,,,grand anneau boise ~110 m sous la croix
