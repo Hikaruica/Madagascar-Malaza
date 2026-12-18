@@ -1,11 +1,11 @@
 retenue,version,mesure,k,n,valeur,ic95_bas,ic95_haut
-False,v1,rappel gadal (coordonnées publiées),0.0,3,0.0,0.0,0.562
+False,v1,rappel gadal (coordonnées publiées),0.0,2,0.0,0.0,0.658
 False,v1,rappel terrain_2025 (géoréférencés),2.0,6,0.333,0.097,0.7
-False,v1,rappel total,2.0,9,0.222,0.063,0.547
-False,v1,précision contre la référence (borne basse),2.0,6,0.333,0.097,0.7
-True,v1+v2,rappel gadal (coordonnées publiées),2.0,3,0.667,0.208,0.939
+False,v1,rappel total,2.0,8,0.25,0.071,0.591
+False,v1,précision contre la référence (borne basse),2.0,5,0.4,0.118,0.769
+True,v1+v2,rappel gadal (coordonnées publiées),1.0,2,0.5,0.095,0.905
 True,v1+v2,rappel terrain_2025 (géoréférencés),6.0,6,1.0,0.61,1.0
-True,v1+v2,rappel total,8.0,9,0.889,0.565,0.98
-True,v1+v2,précision contre la référence (borne basse),11.0,72,0.153,0.088,0.253
-False,v1,rappel total attendu par hasard (même nombre de candidats au hasard),,9,0.036,,
-True,v1+v2,rappel total attendu par hasard (même nombre de candidats au hasard),,9,0.35,,
+True,v1+v2,rappel total,7.0,8,0.875,0.529,0.978
+True,v1+v2,précision contre la référence (borne basse),9.0,69,0.13,0.07,0.23
+False,v1,rappel total attendu par hasard (même nombre de candidats au hasard),,8,0.032,,
+True,v1+v2,rappel total attendu par hasard (même nombre de candidats au hasard),,8,0.357,,

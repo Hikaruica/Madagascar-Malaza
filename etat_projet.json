@@ -42,7 +42,7 @@
       "depend_de": [
         "zone_systeme"
       ],
-      "note": "candidats 6x6 = data/sites_candidats.gpkg (61). Test Mahitsy NW vérifié le 18/12 : verdict « bloque ». Rappel v1+v2 = 7/8 = 0,875 [0,53 ; 0,98] (gadal_1 = terrain_1, n = 8) ; précision (accord Lou/vérificateur, « ? » exclus) = 13/50 = 0,26 [0,16 ; 0,40] < 0,80 ; kappa 4 codes 0,25 [0,00 ; 0,47], sans « ? » 0,81 [0,46 ; 1,0]. Plus de version permise : décision de Lou attendue. Fichiers : resultats/comparaison_lectures_mahitsy_nw.csv, accord_lecteurs_mahitsy_nw.csv, precision_accord_mahitsy_nw.csv, d_repositionnes_mahitsy_nw.csv, scripts/accord_lecteurs_mahitsy_nw.py"
+      "note": "Décision de Lou (18/12) : détection v1+v2 = pré-tri seulement, chaque candidat confirmé à l'œil (vérificateur puis Lou). Test Mahitsy NW (n = 8, gadal_1 = terrain_1) : rappel 7/8 = 0,875 [0,53 ; 0,98], hasard 0,357, p = 0,004 ; précision sur accord 11/48 = 0,23 [0,13 ; 0,37] ; kappa 0,81 [0,46 ; 1,0] sans « ? », 0,25 [0,00 ; 0,47] avec ; 2 sites hors référence (M021, M037). En attente : lectures de Lou (M013/M014, option (a) 44 vignettes) ; double lecture des 491 candidats Z de la zone 6x6 (data/candidats_v1v2_systeme.gpkg) ; inventaire final = Z confirmés ∪ B confirmés (v1+v2 manque 8 des 32 « 1 » de B, tous du balayage)."
     },
     "criteres_morphologiques": {
       "fichier": "data/sites_inventaire.gpkg",

@@ -1,0 +1,45 @@
+etiquette,planche,code,direction,distance_m,commentaire
+A01,1,1,,,fosse ovale net ~90 m
+A02,1,1,,,petit anneau ~35 m
+A03,1,0,,,champs et alignements d'arbres
+A04,1,?,,,forme ovale allongee bordee de diguettes ; parcellaire possible
+A05,1,1,,,arc d'anneau au bord de l'image (moitie S sans donnee)
+A06,1,1,,,anneau vegetalise ~55 m
+A07,1,1,,,anneau ~60 m
+A08,1,0,,,"village, routes, aucun anneau"
+A09,1,?,,,talus courbe en fer a cheval autour d'une maison ; enceinte possible
+A10,1,1,,,anneau vegetalise ~60 m
+A11,1,1,,,double fosse ovale
+A12,1,?,,,talus courbe a l'E de la croix ; grand arc incomplet
+A13,1,1,,,anneau net ~100 m
+A14,1,0,,,terrasses en amphitheatre (relief)
+A15,1,?,,,ravines boisees courbes ; lavaka ou fosse
+A16,1,1,,,enceinte boisee circulaire autour d'un hameau ~120 m
+A17,1,0,,,champs et haies
+A18,1,1,,,petit anneau ~40 m
+A19,1,1,,,grand fosse ovale ~150 m
+A20,1,0,,,rizieres
+A21,1,?,,,grands arcs concentriques au N-NE ; terrasses ou grande enceinte
+A22,1,1,,,petit anneau ~35 m (autres anneaux a l'E et au SW)
+A23,1,0,,,"champs, route, batiments"
+A24,1,1,,,grande enceinte a double fosse
+A25,1,1,,,enceinte boisee ronde ~60 m
+A26,2,0,,,bande boisee le long d'une piste
+A27,2,1,,,anneau ovale ~70 m
+A28,2,1,,,grande enceinte ovale cultivee ~120 m
+A29,2,0,,,rizieres en bord de village
+A30,2,0,,,bord de village et champs
+A31,2,?,,,arcs de vegetation a l'W ; ecole ; pas d'anneau net
+A32,2,?,,,depression a lignes courbes concentriques ; terrasses ou fosse
+A33,2,1,,,anneau ovale ~75 m
+A34,2,1,,,grand anneau ~140 m
+A35,2,1,,,fosse annulaire arbore dans le village ~100 m
+A36,2,?,,,arc pale a l'W ; tres faible
+A37,2,1,,,"grande enceinte ovale, croix sur le bord E"
+A38,2,1,,,anneau ~110 m
+A39,2,1,,,enceinte boisee polygonale avec fosses courbes au S
+A40,2,1,,,enceinte a fosse courbe (bord W sans donnee)
+A41,2,1,,,petit anneau ~40 m
+A42,2,?,,,grand fosse courbe juste au S de la croix ; enceinte ou piste
+A43,2,0,,,champs et bosquets
+A44,2,?,,,double fosse courbe au S-SE ; bord de plateau ou enceinte
