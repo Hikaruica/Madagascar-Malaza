@@ -5,7 +5,7 @@
    puis recalé sur le maximum du score Hough v1 (cache du notebook 06) à moins de 40 m ; même anneau si moins de 50 m ;
 4. règle de Lou : confirmé = « 1 » des deux lecteurs ; possible = « 1 » d'un seul ; sinon rejeté. Pour un anneau D : confirmé s'il est
    désigné par les deux lecteurs (D ou « 1 » d'un candidat à moins de 50 m), possible s'il ne l'est que par un seul.
-Codes de Lou : recopiés (18/12) depuis son Excel (resultats/4_LOU_A_REMPLIR_zone_6x6_original.xlsx, colonnes B-D) vers A_FAIRE_LOU/4_LOU_A_REMPLIR_zone_6x6.csv.
+Codes de Lou : recopiés (18/12) depuis son Excel (resultats/4_LOU_A_REMPLIR_zone_6x6_original.xlsx, colonnes B-D) vers A_FAIRE_LOU/4_LOU_A_REMPLIR_zone_6x6.csv (déplacé le 19/12 dans resultats/).
 Seules transformations : « ? PAREIL QUE LA 80 » -> code ? + commentaire ; SO, O, NO -> SW, W, NW ; L087 « juste au dessus » -> N ;
 L118 : texte écrit dans la colonne direction déplacé en commentaire.
 Lancer depuis la racine du dépôt."""
@@ -13,7 +13,7 @@ import sys, glob, numpy as np, pandas as pd, geopandas as gpd, rasterio
 sys.path.insert(0, __file__.rsplit('scripts', 1)[0] + 'scripts')
 from stats_accord import kappa_ic, wilson
 R = '01_remote_sensing/resultats/'
-lou = pd.read_csv('A_FAIRE_LOU/4_LOU_A_REMPLIR_zone_6x6.csv', dtype=str).fillna('')
+lou = pd.read_csv('01_remote_sensing/resultats/4_LOU_A_REMPLIR_zone_6x6.csv', dtype=str).fillna('')
 cle = pd.read_csv(R + 'cle_planche_4_lou.csv', dtype=str)
 vz = pd.concat([pd.read_csv(f, dtype=str) for f in sorted(glob.glob(R + 'lecture_verificateur_zone_6x6_part*.csv'))]).fillna('')
 vr = pd.read_csv(R + 'lecture_verificateur_b_non_relus.csv', dtype=str).fillna('').merge(pd.read_csv(R + 'cle_planche_b_non_relus.csv', dtype=str), on='etiquette')

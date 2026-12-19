@@ -18,7 +18,7 @@ Le professeur a précisé : ce serait **une erreur grave** de ne travailler que 
 
 ### 0 bis. Inventaire FINAL des sites – à utiliser (18/12/2026)
 
-Fichier : **`data/sites_inventaire.gpkg`** (EPSG:32738, UTM 38S). Il remplace `data/sites_inventaire_provisoire.gpkg` (gardé pour l'historique, ne plus l'utiliser).
+Fichier : **`data/sites_inventaire.gpkg`** (EPSG:32738, UTM 38S). Il remplace `data/annexes/sites_inventaire_provisoire.gpkg` (gardé pour l'historique, ne plus l'utiliser).
 - **Couche `sites` : 35 sites confirmés** (dont **Malaza = B024**), sur la zone de 6 × 6 km (`data/zone_systeme.geojson`). Confirmé = vu comme site à fossé (`1`) par **deux lecteurs indépendants, à l'aveugle** (vérificateur + Lou). **C'est la seule couche pour tes statistiques.**
 - **Couche `possibles` : 29 sites vus par un seul lecteur.** À montrer à part (autre symbole), **jamais dans les statistiques**. Elle n'a que les colonnes d'identification.
 - Confiance de la lecture : kappa entre les deux lecteurs sans les « ? » = 0,71 [0,59 ; 0,82] (planche 4, n = 104) et 0,65 [0,38 ; 0,92] (option (a), n = 28). Sites ratés par le vérificateur dans ses « 0 » : 0/40 [0 ; 0,09].

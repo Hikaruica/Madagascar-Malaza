@@ -19,7 +19,7 @@ B['confiance'] = B.statut.map({'confirme': '1 des deux lecteurs (vérificateur +
                                'possible': '1 d un seul lecteur', 'non_relu': '1 de l agent seul (à relire)', 'rejete': ''})
 cols = ['id', 'nom', 'source', 'statut', 'lecture_agent', 'lecture_verificateur', 'lecture_lou', 'confiance', 'x', 'y', 'lon', 'lat', 'geometry']
 sites, a_part = B[B.statut == 'confirme'][cols], B[B.statut.isin(['possible', 'non_relu'])][cols]
-f = 'data/sites_inventaire_provisoire.gpkg'
+f = 'data/annexes/sites_inventaire_provisoire.gpkg'
 sites.to_file(f, layer='sites', driver='GPKG'); a_part.to_file(f, layer='a_part', driver='GPKG')
-B[cols].drop(columns='geometry').to_csv(R + 'inventaire_provisoire_statuts.csv', index=False)
+B[cols].drop(columns='geometry').to_csv(R + 'annexes/inventaire_provisoire_statuts.csv', index=False)
 print(B.statut.value_counts().to_dict()); print('confirmés :', list(sites.id))

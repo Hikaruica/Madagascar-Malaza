@@ -64,7 +64,7 @@ Nouveau notebook : `01_remote_sensing/03_rizieres_radar_ml.ipynb`.
 
 ## Étape 2 – Comparer l'enceinte à des témoins équivalents (priorité 1)
 
-Dans `02_signature_malaza.ipynb` (renommé à l'étape 7) :
+Dans `02_signature_malaza.ipynb` (aujourd'hui `02b_signature_malaza.ipynb`) (renommé à l'étape 7) :
 
 1. Repère dans la zone les **replats sommitaux** comparables à Malaza : pente < 5°, position topographique haute (TPI élevé sur 300 m), altitude à ± 20 m de celle de Malaza, à plus de 200 m de l'enceinte, sans anneau visible.
 2. Garde 5 à 10 témoins qui ne se chevauchent pas : des disques de 40 m de rayon (même surface que l'intérieur de l'enceinte).

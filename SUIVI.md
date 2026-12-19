@@ -14,18 +14,27 @@
 6. Vérificateur : `a_corriger` (18/12, nuit) → corrections faites (doublons, transcription, contrat C à deux dates, usage indéterminé, hypothèses de Gadal, typologie sans relief, figure, sensibilité Mahitsy NW, conclusions fragiles, README).
 7. **Décisions de Lou du 19/12 appliquées** : 4 usages « indéterminé » ; D21 replacé sur l'anneau au NNE (centre lu sur Esri 1 m), relu à l'aveugle parmi 7 leurres (`planche_d21.py`) : « 1 » → **confirmé (35 sites)** ; colonne `forme_anneaux` (simple / emboîté / accolé, lecteurs 5 et 8 à l'aveugle, accord 35/35) : accolés B017, B028, Z134 ; Z134 sort du groupe B ; E et H refaits ; notebook `07_criteres_typologie.ipynb` ; `REFERENCES.md` (APA 7).
 
-**Reste à faire** : (1) rangement (étape 8) : **liste des déplacements et suppressions à valider par Lou** (voir plus bas) ; (2) vérifier les références « à vérifier » de `REFERENCES.md` ; (3) rédaction de la P1.
+**Reste à faire** : (1) rangement fait le 19/12 (voir plus bas) ; (2) vérifier les références « à vérifier » de `REFERENCES.md` ; (3) rédaction de la P1.
 
 **Décisions de Lou** : prises le 19/12 (voir point 7).
 
 **Vérificateur (19/12)** : `valide` au 3e contrôle (centre de D21 gardé à l'œil, mesures automatiques d'un autre anneau vidées, accolé lu par 2 lecteurs, chiffres corrigés). **À regarder par Lou** : B031 (emboîté selon les lecteurs 1 et 2, simple selon le lecteur 8) ; B017 et B028 (accolés, avec « doute » du lecteur 8).
 
-**Rangement (étape 8) : liste à valider par Lou avant tout déplacement ou suppression** (rien n'est fait) :
-1. Créer `01_remote_sensing/figures/annexes/` et `resultats/annexes/` et y déplacer les anciennes versions : figures `*_v1`, `*_v2`, `profils_vh_mensuels_v3`, `planche_controle_sites_provisoire_01-03`, `planche_verification_validation_v1/v2` ; résultats `*_v1`, `*_v2`, `*_provisoire*`, `inventaire_provisoire_statuts.csv` ; `data/sites_inventaire_provisoire.gpkg` → `data/annexes/`.
-2. Planches de lecture déjà lues (`planche_v1v2_systeme_01-20`, `planche_balayage_*`, `lecture_vignettes_systeme_*`, `2_LOU_A_LIRE_option_a_*`) → `figures/annexes/planches_lecture/`.
-3. Supprimer à la racine les 2 modèles vides `2_LOU_A_REMPLIR_option_a.csv.xlsx` et `4_LOU_A_REMPLIR_zone_6x6.csv.xlsx` (jamais commités) ; déplacer `lecture_lou_complement_mahitsy_nw.xlsx` dans `01_remote_sensing/resultats/`.
-4. Dossier `A_FAIRE_LOU/` : plus rien à remplir → à supprimer (le CSV rempli est déjà copié dans `resultats/`).
-5. Notebooks : deux portent le numéro 02 → renommer `02_signature_malaza` en `02b_signature_malaza` (liens mis à jour) ; puis 8a (réduire le code des notebooks 01-02, 2,6 à 5 Mo, sorties images retirées) ; `PLAN_AMELIORATIONS.md` → `docs/`.
+**Rangement (étape 8) : fait le 19/12, après l'accord de Lou sur les 5 points** (`git mv` : l'historique est gardé) :
+1. Anciennes versions (`_v1`, `_v2`, `provisoire`) → `01_remote_sensing/figures/annexes/`, `resultats/annexes/`, `data/annexes/` (31 fichiers). **Écart à la liste acceptée** : `profils_vh_mensuels_v3.png` n'a pas été déplacé, car c'est la seule version de cette figure et le notebook 03 l'écrit à cet endroit (à déplacer quand même si Lou le souhaite) ; `candidats_v1v2_systeme.csv` reste aussi (« v1v2 » = détection v1 + v2, version actuelle).
+2. Planches de lecture déjà lues (55 planches, dont les 7 de Lou de `A_FAIRE_LOU/`) → `figures/annexes/planches_lecture/`.
+3. Les 2 modèles Excel vides de la racine supprimés ; `lecture_lou_complement_mahitsy_nw.xlsx` → `01_remote_sensing/resultats/`.
+4. `A_FAIRE_LOU/` supprimé : la lecture de Lou (`4_LOU_A_REMPLIR_zone_6x6.csv`) est dans `01_remote_sensing/resultats/` ; `planche_4_lou.py` écrit désormais son modèle vide dans `data/lourd/` (il ne peut plus écraser la lecture de Lou).
+5. `02_signature_malaza` → `02b_signature_malaza` ; `PLAN_AMELIORATIONS.md` → `docs/` ; code commun des notebooks 01, 02, 02b dans `01_remote_sensing/outils_p1.py` (81 lignes, avec un auto-test) ; images retirées des sorties (elles sont dans `figures/`).
+
+| Notebook | Cellules | Lignes de code | Taille |
+| --- | --- | --- | --- |
+| 01_composites_sentinel2 | 64 → 64 | 501 → 479 | 5,17 → 0,13 Mo |
+| 02_echantillons_dynamic_world | 19 → 19 | 193 → 154 | 4,0 → 0,02 Mo |
+| 02b_signature_malaza | 18 → 18 | 342 → 303 | 2,72 → 0,05 Mo |
+
+Vérificateur : `valide` (2e contrôle). Contrôles : notebooks 01, 02, 02b, 04 et 07 réexécutés du début à la fin (exports désactivés) : **mêmes chiffres** (seules différences : avertissements, exports non relancés, 200 versions Wayback au lieu de 199) ; données d'entraînement, de validation et inventaire identiques ; 3 figures à vignettes Esri/Wayback légèrement différentes au pixel (tuiles servies à nouveau par Esri). Notebooks 03, 05 et 06 non réexécutés (longs, Earth Engine, et 06 refait les planches de lecture) : leurs chemins modifiés ont été contrôlés un par un. Liens des `.md` et des notebooks : tous trouvés (restent seulement des morceaux de noms construits dans le code). README réécrits (`README.md` : arborescence réelle ; `01_remote_sensing/README.md` : les 8 notebooks, entrées, sorties, figures retenues, crédits, limites).
+**Pas fait** : lignes de crédit dans les figures elles-mêmes (listées dans `01_remote_sensing/README.md`, à mettre dans les légendes du rendu) ; réduction des notebooks 03, 05 et 06 (relus par d'autres scripts cellule par cellule : les modifier casserait `sensibilite_rizieres.py` et les planches).
 
 ### Chiffres à citer dans le rendu
 | Étape | Mesure | Valeur [IC 95 %] | n | Fichier |
@@ -89,7 +98,7 @@
    **Test Mahitsy NW : vérifié le 18/12 ; décision de Lou : détection = pré-tri, puis double lecture à l'œil (chiffres dans REPRENDRE ICI)** (`data/sites_reference_gadal_accima.gpkg`, `data/fenetre_test_mahitsy_nw.geojson`, `resultats/mesures_validation_mahitsy_nw.csv`, `validation_gadal_accima.csv`). Références : 3 sites de Gadal (coordonnées publiées ; le 1er aussi dans Accima 2025, p. 49) + 6 cercles rouges du document « MAHITSY NW 2025 », géoréférencés (erreur 26 à 62 m). Le mémoire d'Accima n'a pas d'autre site avec coordonnées. Résultats provisoires : v1 rappel 2/9 = 0,22 [0,06 ; 0,55] ; **v1+v2 rappel 8/9 = 0,89 [0,57 ; 0,98]** (Gadal 2/3, terrain 6/6), mais 72 candidats, précision contre la référence 0,15 [0,09 ; 0,25] (borne basse : la référence n'est pas complète). **À vérifier** : gadal_1 et terrain_1 sont à 94 m l'un de l'autre (peut-être le même site compté deux fois → n = 8) ; le hasard avec 72 candidats retrouverait déjà 0,35 ; tolérance fixée avant les résultats ? Puis le `verificateur` lit les 72 candidats.
 2. **C – formes**, **D – spectre et usages**, **E – typologie**.
 3. **F – livraison à Martin** (`data/sites_inventaire.gpkg` + mise à jour de `BINOME.md`).
-4. **Rangement** (étape 8 de `PLAN_AMELIORATIONS.md`) puis **rédaction de la P1**.
+4. **Rangement** (étape 8 de `docs/PLAN_AMELIORATIONS.md`) puis **rédaction de la P1**.
 - Abandonné faute de temps : TerrSet, Planet NICFI.
 - Toujours en attente : images Pléiades (Alexis).
 

@@ -40,17 +40,20 @@ P1 fournit les données, P2 les mesure, P3 les organise en connaissances.
 
 ```
 madagascar-malaza/
-├── README.md
-├── CLAUDE.md                  ← contexte du projet pour Claude
-├── data/                      ← petites données partagées (zone d'étude, points)
-│   └── zone_malaza.geojson
-├── 01_remote_sensing/
+├── README.md, CLAUDE.md, BRIEF_AGENTS.md   ← présentation ; contexte et règles pour Claude
+├── SUIVI.md, etat_projet.json             ← où en est le projet, chiffres à citer
+├── BINOME.md                              ← ce que la P1 livre à Martin (colonnes décrites)
+├── PARAMETRES.md, REFERENCES.md           ← réglages et sensibilité ; bibliographie (APA 7)
+├── data/                                  ← zones, inventaire des sites (sites_inventaire.gpkg), points, rasters_p1/
+│   └── annexes/                           ← anciennes versions
+├── 01_remote_sensing/                     ← notebooks 01 à 07, outils_p1.py, scripts/, figures/, resultats/
 ├── 02_geodata_processing/
-└── 03_geographic_knowledge/
+├── 03_geographic_knowledge/
+└── docs/                                  ← ancien plan de travail (PLAN_AMELIORATIONS.md)
 ```
 
-Les images satellites et les gros rasters ne vont **pas** sur GitHub (voir `.gitignore`) :
-chaque notebook indique comment les télécharger.
+Les images satellites et les gros rasters ne vont **pas** sur GitHub (voir `.gitignore`) : chaque notebook indique comment les télécharger ; le cache `data/lourd/` se recrée (voir `PARAMETRES.md`).
+Bibliographie : [`REFERENCES.md`](REFERENCES.md).
 
 ## Qui fait quoi
 

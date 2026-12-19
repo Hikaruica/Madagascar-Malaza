@@ -7,7 +7,7 @@
 - Dossier en binôme (P1 : Lou ; P2 et P3 : Martin – voir BINOME.md), rendu le 7 janvier 2027, en **3 parties notées séparément** (voir README.md).
 - Zone : **l'ensemble des sites à fossés autour de Malaza** (secteur de Mahitsy). Malaza (centre de l'enceinte ≈ 18,7681° S – 47,3523° E) est le site de référence, étudié en détail. Changement de cadre le 17/12/2026 : ne jamais revenir à « Malaza seul ».
 - Question : comment les sites à fossés autour de Malaza s'organisent-ils pour contrôler l'eau et les rizières ? Critères spectraux et morphologiques pour les repérer, classer, décrire leurs usages ; sites emboîtés ou uniques ; vallées contrôlées (modèle de Gadal, hypothèse 1 ; 3 et 4 en discussion).
-- Plan de travail actuel : `01_remote_sensing/PLAN_SYSTEME_TERRITORIAL.md` (remplace les étapes 2 à 7 de `PLAN_AMELIORATIONS.md`, dont les règles de décision restent valables).
+- Plan de travail actuel : `01_remote_sensing/PLAN_SYSTEME_TERRITORIAL.md` (remplace les étapes 2 à 7 de `docs/PLAN_AMELIORATIONS.md`, dont les règles de décision restent valables).
 
 ## Conventions
 - Projection de travail : **UTM 38S (EPSG:32738)** ; données d'entrée en WGS84 (EPSG:4326).

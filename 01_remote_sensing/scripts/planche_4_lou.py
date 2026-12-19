@@ -21,9 +21,9 @@ sel = pd.concat([Z[Z.id.isin(pos) | Z.id.isin(zeros)][['id', 'geometry']].assign
 sel = gpd.GeoDataFrame(sel, crs=Z.crs).sample(frac=1, random_state=GRAINE_4).reset_index(drop=True)
 sel['etiquette'] = [f'L{i:03d}' for i in range(1, len(sel) + 1)]
 sel[['etiquette', 'id', 'lot']].to_csv('resultats/cle_planche_4_lou.csv', index=False)
-LOU = Path('../A_FAIRE_LOU'); LOU.mkdir(exist_ok=True)   # dossier de Lou, à la racine du dépôt
+LOU = Path('figures/annexes/planches_lecture')   # planches déjà lues (rangement du 19/12)
 for f in LOU.glob('4_LOU_A_LIRE_*.png'): f.unlink()
-planches_candidats(sel, '../../A_FAIRE_LOU/4_LOU_A_LIRE', 'Étape B : lecture de Lou, à l\'aveugle', lambda c: c.etiquette,
+planches_candidats(sel, 'annexes/planches_lecture/4_LOU_A_LIRE', 'Étape B : lecture de Lou, à l\'aveugle', lambda c: c.etiquette,
                    'Étiquette seule, ordre tiré au hasard : ni l\'identifiant, ni la lecture du vérificateur.')
-pd.DataFrame(dict(etiquette=sel.etiquette, planche=sel.index // 25 + 1, code='', direction='', commentaire='')).to_csv(LOU / '4_LOU_A_REMPLIR_zone_6x6.csv', index=False)
+pd.DataFrame(dict(etiquette=sel.etiquette, planche=sel.index // 25 + 1, code='', direction='', commentaire='')).to_csv('../data/lourd/4_LOU_A_REMPLIR_zone_6x6_vide.csv', index=False)   # modèle vide hors dépôt : ne jamais écraser la lecture de Lou (resultats/)
 print(sel.lot.value_counts().to_dict(), len(sel), 'vignettes,', (len(sel) - 1) // 25 + 1, 'planches')

@@ -128,7 +128,7 @@
       "responsable": "Martin"
     },
     "inventaire_provisoire": {
-      "fichier": "data/sites_inventaire_provisoire.gpkg",
+      "fichier": "data/annexes/sites_inventaire_provisoire.gpkg",
       "version": "v1 (18/12)",
       "statut": "remplace",
       "depend_de": [

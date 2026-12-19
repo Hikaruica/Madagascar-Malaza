@@ -1,6 +1,6 @@
-# P1 – Remote sensing : voir Malaza depuis l'espace
+# P1 – Remote sensing : les sites à fossés autour de Malaza, l'eau et les rizières
 
-**Question :** que voit-on de Malaza et de son paysage depuis l'espace (eau, rizières, bois, enceinte) ?
+**Question :** quels critères spectraux et morphologiques permettent de repérer les sites à fossés autour de Malaza (zone de 6 × 6 km), de les classer et de décrire leurs usages, et où sont les rizières et l'eau qu'ils contrôlent ? Malaza est le site de référence, étudié en détail (notebooks 01 à 03).
 
 ## Avant de lancer les notebooks
 - Environnement : `conda env create -f environment.yml` (à la racine du dépôt), puis `conda activate gms`.
@@ -10,18 +10,24 @@
   ```
   puis il relance l'environnement (`conda deactivate`, `conda activate gms`) et Jupyter. Pour vérifier : `python -c "import os; print(os.environ.get('EE_PROJECT'))"`.
 
-## Étapes
-1. `01_composites_sentinel2.ipynb` : zone d'étude, composites Sentinel-2 saison sèche et saison humide, NDVI et MNDWI, MNT Copernicus GLO-30 (2024).
-2. Masques eau et rizières (section 8 : seuils MNDWI, comparaison des saisons, chronologie de l'eau, crue du 25 mars 2025).
-3. `02_echantillons_dynamic_world.ipynb` : points d'entraînement (70 %) et de validation (30 %) tirés dans les pixels sûrs de Dynamic World (saison sèche 2025), à 100 m les uns des autres → `data/entrainement_p1.gpkg`, `data/validation_p1.gpkg`, planche de vérification sur Esri World Imagery.
-4. Classification Random Forest (version 3) en 4 classes : rizière, **tanety** (collines : herbe et cultures sèches, unité S3 de Gadal), bois, bâti/sol nu (l'eau a trop peu de pixels sûrs). Variables : bandes et indices des deux saisons seulement (ni altitude ni pente, pour que la P2 ne soit pas circulaire). Validation (matrice de confusion, précision globale, Kappa), surfaces, comparaison des versions 1 à 3 : section 10 de `01_composites_sentinel2.ipynb`, tableaux dans `resultats/` (fichiers `_v1`, `_v2` = versions précédentes). Exports Drive (dossier `malaza_p1`, EPSG:32738) : classification v3, masque eau/rizières, MNT, pente ; copies dans `data/rasters_p1/` (voir plus bas).
-5. `02_signature_malaza.ipynb` : la signature du site lui-même. Profils en travers de l'enceinte (est et sud, 300 m : NDVI, MNDWI des deux saisons, altitude), NDVI mois par mois 2017-2025 dans l'enceinte et sur un anneau de tanety, vignettes Esri World Imagery Wayback (photos de 2010 à 2025), mesure automatique du diamètre de l'enceinte (≈ 105-108 m à l'axe du fossé) et de la largeur du fossé (≈ 6 m). Figures `profils_malaza.png`, `ndvi_mensuel_malaza.png`, `wayback_malaza.png`, `mesure_enceinte_malaza.png` ; tableaux dans `resultats/`.
-5 bis. `03_rizieres_radar_ml.ipynb` : modèle dédié aux rizières. Radar Sentinel-1 (VH « en V » au repiquage), Sentinel-2 et règle d'inondation de Xiao, 2022-2025 ; 120 candidats et 130 points de contrôle vérifiés à l'œil ; **carte principale : Random Forest optique** (apprise sur les zones « sûres » de la règle, seuil par validation croisée sur blocs de 500 m), carte de comparaison : règle de Xiao ; modèle radar + optique en annexe (il recopiait les étiquettes). Sur 100 points tirés au hasard : précision globale 0,95, **surface de rizière corrigée 175 ha [125 ; 237]** (Olofsson et al., 2014 ; Stehman, 2014). Sorties : `data/rasters_p1/riziere_rf_optique_2022_2025.tif`, `riziere_xiao_2022_2025.tif`, tableaux `resultats/verification_*.csv`, `comparaison_cartes_100_points.csv`, `surface_rizieres_corrigee.csv`, figure `comparaison_rizieres_cartes.png`.
-6. Un autre anneau possible, à environ 1,2 km au sud, est seulement **signalé** dans `data/sites_possibles.geojson` : l'étude porte uniquement sur Malaza. Les images Pléiades n'ont pas été reçues : le contour précis de l'enceinte n'est pas digitalisé, la mesure vient des photos Esri Wayback (étape 5).
-7. Validation indépendante : vérification à l'œil des 20 points de la planche (colonne `correct` de `resultats/verification_20_points.csv`, **à remplir**). Option : quelques points de contrôle tirés des photos de terrain de Mahitsy (juin 2025).
+## Notebooks, dans l'ordre de lecture
+| Notebook | Ce qu'il fait | Entrées | Sorties principales |
+| --- | --- | --- | --- |
+| `01_composites_sentinel2.ipynb` | Composites Sentinel-2 des saisons sèche et humide 2025 (NDVI, MNDWI), masques eau et rizières, chronologie de l'eau ; classification Random Forest v3 en 4 classes autour de Malaza (3 × 3 km). | `data/zone_malaza.geojson`, points du notebook 02 | `classification_rf.png`, `matrice_confusion_rf.png`, `data/rasters_p1/classification_rf_v3_2025.tif` |
+| `02_echantillons_dynamic_world.ipynb` | Points d'entraînement et de validation tirés dans les pixels sûrs de Dynamic World (saison sèche 2025), à 100 m les uns des autres. | `data/zone_malaza.geojson` | `data/entrainement_p1.gpkg`, `data/validation_p1.gpkg`, `planche_verification_validation.png` |
+| `02b_signature_malaza.ipynb` | Signature du site de référence : profils en travers de l'enceinte, NDVI mois par mois 2017-2025, photos Esri Wayback, diamètre (≈ 106 m à l'axe) et largeur du fossé (≈ 6 m). | `data/zone_malaza.geojson`, classification v3 | `profils_malaza.png`, `ndvi_mensuel_malaza.png`, `wayback_malaza.png`, `mesure_enceinte_malaza.png` |
+| `03_rizieres_radar_ml.ipynb` | Carte des rizières autour de Malaza : radar Sentinel-1, règle de Xiao, Random Forest optique ; surface corrigée 175 ha [125 ; 237]. | Sentinel-1 et 2 (Earth Engine) | `data/rasters_p1/riziere_rf_optique_2022_2025.tif`, `comparaison_rizieres_cartes.png` |
+| `04_zone_systeme.ipynb` | Zone du système : carré de 6 × 6 km centré sur Malaza. | centre de Malaza | `data/zone_systeme.geojson` |
+| `05_rizieres_eau_systeme.ipynb` | Rizières et eau sur 6 × 6 km : 851 ha [732 ; 971] de rizières corrigés, précision 0,975 ; plans d'eau candidats. | `data/zone_systeme.geojson` | `carte_rizieres_eau_systeme.png`, `precision_cartes_rizieres_systeme.png`, `data/rasters_p1/*_systeme.tif` |
+| `06_inventaire_sites.ipynb` | Détection des anneaux (Hough v1 et v2), test sur Mahitsy NW, planches de lecture à l'aveugle (pré-tri ; chaque site est confirmé à l'œil par deux lecteurs). | image Esri 1 m, sites de référence | `data/candidats_v1v2_systeme.gpkg`, `carte_validation_mahitsy_nw.png` |
+| `07_criteres_typologie.ipynb` | Inventaire final (35 sites), forme (étape C), spectre et usage (D), lecture à l'œil, typologie sur la forme (E), robustesse à ± 20 % (H). Lance les scripts de `scripts/`. | lectures à l'aveugle (`resultats/`) | `data/sites_inventaire.gpkg`, `typologie_sites.png`, `planche_controle_sites_*.png` |
+
+Code commun aux notebooks 01, 02 et 02b : `outils_p1.py` (connexion Earth Engine, masque des nuages, composites, indices, vignettes Esri et Wayback). Code des étapes B à H : `scripts/` (un script par étape, appelé par le notebook 07). Réglages : `../PARAMETRES.md`.
+
+**Dossiers `annexes/`** (`figures/annexes/`, `resultats/annexes/`, `../data/annexes/`) : versions précédentes (`_v1`, `_v2`, `provisoire`) et planches de lecture déjà lues (`figures/annexes/planches_lecture/`). Elles servent à retracer le travail, pas à la rédaction.
 
 ## Rasters pour la P2 (Martin)
-Les rasters exportés sont dans **`data/rasters_p1/`** (moins de 60 Ko chacun : exception dans `.gitignore` pour ce dossier seulement). Tous en **UTM 38S (EPSG:32738)**, sur l'emprise de la zone d'étude.
+Les rasters exportés sont dans **`data/rasters_p1/`** (moins de 60 Ko chacun : exception dans `.gitignore` pour ce dossier seulement). Tous en **UTM 38S (EPSG:32738)**, sur la zone de 3 × 3 km autour de Malaza, sauf les fichiers `_systeme` (6 × 6 km).
 
 | Fichier | Pixel | Valeurs | No data |
 | --- | --- | --- | --- |
@@ -33,17 +39,24 @@ Les rasters exportés sont dans **`data/rasters_p1/`** (moins de 60 Ko chacun : 
 | `probabilite_riziere_rf_optique_2022_2025.tif` | 10 m | probabilité de rizière (%) | 255 |
 | `riziere_xiao_2022_2025.tif` | 10 m | 0 autre, 1 rizière (règle de Xiao, comparaison) | 255 |
 | `riziere_rf_s1s2_2022_2025.tif` et sa probabilité | 10 m | annexe, à ne pas utiliser | 255 |
+| `riziere_rf_optique_systeme.tif` | 10 m | 0 autre, 1 rizière, **zone de 6 × 6 km** (notebook 05) | 255 |
+| `probabilite_riziere_rf_optique_systeme.tif` | 10 m | probabilité de rizière (%), 6 × 6 km | 255 |
+| `eau_permanente_systeme.tif` | 10 m | 0 = pas d'eau permanente (aucun pixel d'eau permanente à 10 m), 6 × 6 km | 255 |
+| `MNT_altitude_GLO30_systeme.tif` | 30 m | altitude (m), 6 × 6 km | aucune |
+| `*_v1.tif` | 10 m | versions précédentes (annexe) | 255 |
 
 Légende des classes : `resultats/codes_classification_v3.csv`. Limites à garder en tête : voir `BINOME.md`, section 2.
 
 ## Rendu
-Figures retenues pour la rédaction (les autres restent dans `figures/`) :
-1. `classification_rf.png` : le paysage autour de Malaza (contexte) ;
-2. `comparaison_masques_rizieres.png` : pourquoi l'eau ne suffit pas à 10 m ;
-3. `planche_verification_validation.png` + `matrice_confusion_rf.png` : la validation ;
-4. `wayback_malaza.png` : le site et son évolution 2010-2025 (figure principale) ;
-5. `mesure_enceinte_malaza.png` : diamètre ≈ 106 m, fossé ≈ 6 m ;
-6. `ndvi_mensuel_malaza.png` : l'enceinte plus verte que les tanety en saison des pluies seulement ;
-7. option : le panneau altitude de `profils_malaza.png` (à coordonner avec la P2).
+Figures retenues pour la rédaction :
+1. `carte_rizieres_eau_systeme.png` et `precision_cartes_rizieres_systeme.png` : rizières et eau sur 6 × 6 km ;
+2. `carte_validation_mahitsy_nw.png` : test de la détection sur Mahitsy NW ;
+3. `typologie_sites.png` : les deux groupes de sites (forme) ;
+4. une planche de contrôle (`planche_controle_sites_*.png`) : exemple de sites simples, emboîtés et accolés ;
+5. `wayback_malaza.png` et `mesure_enceinte_malaza.png` : le site de référence et son évolution ;
+6. `ndvi_mensuel_malaza.png` : l'enceinte de Malaza plus verte que les tanety en saison des pluies ;
+7. `classification_rf.png` et `matrice_confusion_rf.png` : le paysage autour de Malaza et sa validation (contexte).
 
-Limites : le MNDWI ne montre pas d'eau à 10 m ; les profils NDVI / MNDWI ne résolvent pas le fossé (6 m < pixel de 10 m) ; la classification (66 %, Kappa 0,53) est validée contre Dynamic World, pas sur le terrain.
+Crédits à écrire sous les figures : Esri World Imagery et Wayback (Vantor/Maxar), Copernicus Sentinel-1 et 2 (ESA), Copernicus DEM GLO-30, Dynamic World (Google, World Resources Institute), Google Open Buildings.
+
+Limites : la détection automatique seule ne suffit pas (rappel 0,66) : chaque site est confirmé à l'œil ; diamètre et usage automatiques sous 80 % (valeurs retenues à l'œil) ; le MNDWI ne montre pas d'eau à 10 m ; le groupe B (3 sites emboîtés) est une tendance. Chiffres à citer : `../SUIVI.md`.

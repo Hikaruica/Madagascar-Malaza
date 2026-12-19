@@ -8,7 +8,7 @@ src = lambda i: ''.join(nb[i]['source'])
 for i in (2, 4, 6): exec(src(i))
 c23 = src(23); exec(c23[c23.index('def planches_candidats'):c23.index("planches_candidats(hough_c")])
 GRAINE_R = 20261219
-st = pd.read_csv('resultats/inventaire_provisoire_statuts.csv')
+st = pd.read_csv('resultats/annexes/inventaire_provisoire_statuts.csv')
 B = gpd.read_file('../data/sites_candidats.gpkg')
 r = B[B.id.isin(st.id[st.statut == 'non_relu'])].sample(frac=1, random_state=GRAINE_R).reset_index(drop=True)
 assert len(r) == 17

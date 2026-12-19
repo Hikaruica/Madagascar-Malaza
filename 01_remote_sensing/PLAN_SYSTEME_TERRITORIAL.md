@@ -1,7 +1,7 @@
 # Plan P1 – Le système territorial des sites à fossés (à partir du 17/12/2026)
 
 > **Pour Claude Code :** lis d'abord `CLAUDE.md`, `README.md`, `BINOME.md` (section 0) et `etat_projet.json`.
-> Ce plan **remplace les étapes 2 à 7** de `PLAN_AMELIORATIONS.md`. Les **règles de décision** de ce fichier-là (1 à 9, et 4 bis) restent valables ici.
+> Ce plan **remplace les étapes 2 à 7** de `docs/PLAN_AMELIORATIONS.md`. Les **règles de décision** de ce fichier-là (1 à 9, et 4 bis) restent valables ici.
 > Une étape à la fois. À la fin de chaque étape : contrôles du contrat → commit + push → mise à jour de `etat_projet.json` → résumé simple pour Lou. N'attends Lou que pour les vignettes 0 / « ? » (règle 7) ou si aucune règle ne couvre le cas.
 
 ## Pourquoi ce changement
@@ -125,4 +125,4 @@ Gadal a partagé une grille de relecture d'un article (géosimulation markovienn
 
 ## Ensuite
 
-Étape 8 de `PLAN_AMELIORATIONS.md` (rangement, allègement avec `ponytail`, README, `REFERENCES.md`), puis la rédaction. **Abandonnés faute de temps :** TerrSet, Planet NICFI, comparaison de Malaza seul à d'autres sommets (remplacée par l'étape D sur tous les sites).
+Étape 8 de `docs/PLAN_AMELIORATIONS.md` (rangement, allègement avec `ponytail`, README, `REFERENCES.md`), puis la rédaction. **Abandonnés faute de temps :** TerrSet, Planet NICFI, comparaison de Malaza seul à d'autres sommets (remplacée par l'étape D sur tous les sites).

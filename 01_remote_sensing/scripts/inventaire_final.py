@@ -2,10 +2,11 @@
 Règle de Lou (18/12) : confirmé = « 1 » des deux lecteurs ; possible = « 1 » d'un seul (couche `possibles`, hors statistiques).
 Ordre de priorité de la fusion (le premier garde son identifiant) : B option (a) > B relus en planche 4 > Z > anneaux D.
 Confiance mesurée : accord des deux lecteurs sur le lot d'où vient le site (kappa sans « ? », IC bootstrap 95 %).
-Lancer depuis la racine du dépôt, après accord_lecture_4.py."""
+Lancer depuis la racine du dépôt, après accord_lecture_4.py.
+Réécrit data/sites_inventaire.gpkg avec les seules colonnes d'identification : relancer ensuite inventaire_colonnes.py (ou le notebook 07) pour remettre les colonnes C, D et E."""
 import numpy as np, pandas as pd, geopandas as gpd
 R = '01_remote_sensing/resultats/'
-P = gpd.read_file('data/sites_inventaire_provisoire.gpkg', layer='sites'); A = gpd.read_file('data/sites_inventaire_provisoire.gpkg', layer='a_part')
+P = gpd.read_file('data/annexes/sites_inventaire_provisoire.gpkg', layer='sites'); A = gpd.read_file('data/annexes/sites_inventaire_provisoire.gpkg', layer='a_part')
 c4 = pd.read_csv(R + 'comparaison_lecture_4.csv', dtype=str)
 DA = gpd.read_file('data/d_repositionnes_zone_6x6.gpkg')
 K = {'B_option_a': 'kappa sans « ? » 0,65 [0,38 ; 0,92], n = 28 (option (a))',
