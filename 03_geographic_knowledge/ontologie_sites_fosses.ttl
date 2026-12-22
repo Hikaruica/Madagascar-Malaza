@@ -1,0 +1,217 @@
+# Ontologie des sites à fossés autour de Malaza (Mahitsy, Madagascar) et de leur paysage de l'eau et des rizières
+# P3 – Geographic knowledge (Master 1 GMS, Aix-Marseille Université, 2026-2027)
+#
+# Ce fichier décrit le SCHÉMA (classes, relations, attributs). Les individus (les 35 sites, leurs enceintes,
+# les vallées, les sources probables, les unités S1-S4) sont dans graphe_malaza.ttl, construit par
+# construire_graphe.py à partir de l'inventaire de la P1 et des résultats de la P2.
+#
+# Trois points de vue (Gadal) : chaque attribut porte l'annotation mlz:pointDeVue
+#   - sémantique     : ce qu'est l'objet (définition, type, usage) ;
+#   - biophysique    : sa signature spectrale (NDVI, NDMI, radar VH : P1) ;
+#   - morphologique  : sa forme et ses limites (diamètre, anneaux, relief, distances : P1 et P2).
+#
+# Règle : ce qui est une HYPOTHÈSE (type de Gadal, source probable, usage passé) est nommé comme tel
+# (classes « …Possible », « …Probable », propriété mlz:hypotheseUsagePasse). Les inférences du raisonneur
+# sur ces classes sont des hypothèses, jamais des faits.
+
+@prefix mlz:     <https://github.com/Hikaruica/Madagascar-Malaza/ontologie#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix geo:     <http://www.opengis.net/ont/geosparql#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+<https://github.com/Hikaruica/Madagascar-Malaza/ontologie> a owl:Ontology ;
+    rdfs:label "Ontologie des sites à fossés de Malaza"@fr ;
+    dcterms:description "Sites à fossés autour de Malaza, leurs enceintes, les vallées rizicoles, les sources probables et les unités S1-S4 du modèle de Gadal."@fr ;
+    owl:versionInfo "1.0 (décembre 2026)" .
+
+#################################################################
+# Annotation : les trois points de vue de Gadal
+#################################################################
+mlz:pointDeVue a owl:AnnotationProperty ; rdfs:label "point de vue"@fr .
+mlz:PointDeVue a owl:Class ; rdfs:label "point de vue de Gadal"@fr .
+mlz:Semantique a mlz:PointDeVue ; rdfs:label "sémantique"@fr ; skos:definition "Ce qu'est l'objet : définition, type, usage."@fr .
+mlz:Biophysique a mlz:PointDeVue ; rdfs:label "biophysique"@fr ; skos:definition "Ce que l'image en mesure : signature spectrale (optique et radar)."@fr .
+mlz:Morphologique a mlz:PointDeVue ; rdfs:label "morphologique"@fr ; skos:definition "Sa forme et ses limites : taille, anneaux, relief, distances."@fr .
+
+#################################################################
+# Classes : les sites et leurs éléments
+#################################################################
+mlz:ObjetGeographique a owl:Class ; rdfs:subClassOf geo:Feature ; rdfs:label "objet géographique"@fr .
+
+mlz:SiteAFosses a owl:Class ; rdfs:subClassOf mlz:ObjetGeographique ;
+    rdfs:label "site à fossés"@fr ;
+    skos:definition "Ancien lieu habité et défendu des Hautes Terres de Madagascar, entouré d'un ou plusieurs fossés creusés, souvent sur une hauteur."@fr .
+
+# Selon la forme des anneaux (P1, colonne forme_anneaux) : classes disjointes
+mlz:SiteSimple a owl:Class ; rdfs:subClassOf mlz:SiteAFosses ; rdfs:label "site simple"@fr ; skos:definition "Site à une seule enceinte."@fr .
+mlz:SiteEmboite a owl:Class ; rdfs:subClassOf mlz:SiteAFosses ; rdfs:label "site emboîté"@fr ;
+    skos:definition "Site dont les fossés sont l'un dans l'autre (« poupées russes »)."@fr .
+mlz:SiteAccole a owl:Class ; rdfs:subClassOf mlz:SiteAFosses ; rdfs:label "site accolé"@fr ; skos:definition "Site fait de deux enceintes côte à côte."@fr .
+[] a owl:AllDisjointClasses ; owl:members ( mlz:SiteSimple mlz:SiteEmboite mlz:SiteAccole ) .
+
+# Les deux types de Gadal (point de vue sémantique). On n'y range AUCUN site directement : ce sont des concepts.
+mlz:SiteFamilial a owl:Class ; rdfs:subClassOf mlz:SiteAFosses ; rdfs:label "site familial (type 1 de Gadal)"@fr ;
+    skos:definition "Site familial de plaine (type 1 de Gadal)."@fr ; mlz:pointDeVue mlz:Semantique .
+mlz:SiteSeigneurial a owl:Class ; rdfs:subClassOf mlz:SiteAFosses ; rdfs:label "site seigneurial (type 2 de Gadal)"@fr ;
+    skos:definition "Site « seigneurial » en hauteur qui contrôle une à trois vallées rizicoles (type 2 de Gadal)."@fr ;
+    mlz:pointDeVue mlz:Semantique .
+
+# Classes DÉFINIES (le raisonneur y range les sites à partir des faits) ------------------
+mlz:SiteDeSommet a owl:Class ; rdfs:label "site de sommet"@fr ;
+    owl:equivalentClass [ a owl:Restriction ; owl:onProperty mlz:aPourPosition ; owl:hasValue mlz:sommet ] .
+mlz:SiteDeReplat a owl:Class ; rdfs:label "site de replat"@fr ;
+    owl:equivalentClass [ a owl:Restriction ; owl:onProperty mlz:aPourPosition ; owl:hasValue mlz:replat ] .
+mlz:SiteEnHauteur a owl:Class ; rdfs:subClassOf mlz:SiteAFosses ; rdfs:label "site en hauteur"@fr ;
+    skos:definition "Site placé sur un sommet ou un replat (règle du TPI de la P1)."@fr ;
+    owl:equivalentClass [ a owl:Class ; owl:unionOf ( mlz:SiteDeSommet mlz:SiteDeReplat ) ] .
+
+mlz:SiteSeigneurialPossible a owl:Class ; rdfs:subClassOf mlz:SiteAFosses ;
+    rdfs:label "site seigneurial possible (hypothèse)"@fr ;
+    skos:definition "Site en hauteur qui contrôle au moins une vallée rizicole : il remplit les deux conditions observables du type 2 de Gadal. Hypothèse, pas un fait."@fr ;
+    owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( mlz:SiteEnHauteur
+                          [ a owl:Restriction ; owl:onProperty mlz:controle ; owl:someValuesFrom mlz:ValleeRizicole ] ) ] .
+
+# Éléments d'un site
+mlz:Enceinte a owl:Class ; rdfs:subClassOf mlz:ObjetGeographique ; rdfs:label "enceinte"@fr ;
+    skos:definition "Espace fermé par un fossé (et souvent un talus)."@fr .
+mlz:Fosse a owl:Class ; rdfs:subClassOf mlz:ObjetGeographique ; rdfs:label "fossé"@fr ;
+    skos:definition "Tranchée creusée qui limite une enceinte."@fr .
+mlz:Entree a owl:Class ; rdfs:subClassOf mlz:ObjetGeographique ; rdfs:label "entrée"@fr ;
+    skos:definition "Coupure de l'anneau du fossé (porte)."@fr .
+mlz:Tombe a owl:Class ; rdfs:subClassOf mlz:ObjetGeographique ; rdfs:label "tombe"@fr .
+mlz:CoffreFuneraire a owl:Class ; rdfs:subClassOf mlz:Tombe ; rdfs:label "coffre funéraire"@fr .
+
+#################################################################
+# Classes : le paysage de l'eau et des rizières
+#################################################################
+mlz:Vallee a owl:Class ; rdfs:subClassOf mlz:ObjetGeographique ; rdfs:label "vallée"@fr ;
+    skos:definition "Un talweg, de sa tête jusqu'à sa confluence avec un talweg plus grand, et le bassin qui s'y écoule (P2, MNT GLO-30, seuil 0,25 km²)."@fr .
+mlz:ValleeRizicole a owl:Class ; rdfs:subClassOf mlz:Vallee ; rdfs:label "vallée rizicole"@fr ;
+    skos:definition "Vallée qui contient au moins 2 ha de rizière (P2)."@fr .
+mlz:Talweg a owl:Class ; rdfs:subClassOf mlz:ObjetGeographique ; rdfs:label "talweg"@fr ;
+    skos:definition "Ligne de fond de vallée où l'eau se concentre."@fr .
+mlz:Riziere a owl:Class ; rdfs:subClassOf mlz:ObjetGeographique ; rdfs:label "rizière"@fr ;
+    skos:definition "Ensemble des parcelles de riz irrigué d'une vallée (carte Random Forest Sentinel-2 de la P1)."@fr .
+mlz:PointDEau a owl:Class ; rdfs:subClassOf mlz:ObjetGeographique ; rdfs:label "point d'eau"@fr .
+mlz:Source a owl:Class ; rdfs:subClassOf mlz:PointDEau ; rdfs:label "source"@fr .
+mlz:SourceProbable a owl:Class ; rdfs:subClassOf mlz:ObjetGeographique ; rdfs:label "source probable (hypothèse)"@fr ;
+    skos:definition "Tête de vallon (bassin de 5 ha) où une source est probable. Non vérifiée sur le terrain : ce n'est PAS une mlz:Source."@fr .
+mlz:CoursDEau a owl:Class ; rdfs:subClassOf mlz:PointDEau ; rdfs:label "cours d'eau"@fr .
+
+# Territoire et unités S1-S4 du modèle de Gadal
+mlz:Territoire a owl:Class ; rdfs:subClassOf mlz:ObjetGeographique ; rdfs:label "territoire d'un site"@fr ;
+    skos:definition "Cellules plus proches de ce site que de tout autre en temps de marche (Tobler), à moins de 30 min (P2)."@fr .
+mlz:UnitePaysagere a owl:Class ; rdfs:subClassOf mlz:ObjetGeographique ; rdfs:label "unité paysagère de Gadal"@fr .
+mlz:UniteS1 a owl:Class ; rdfs:subClassOf mlz:UnitePaysagere ; rdfs:label "S1 : replat en hauteur"@fr ;
+    skos:definition "Replat en hauteur avec l'habitat, les tombes, les sources et une vue étendue (Gadal) ; P2 : sommet ou replat d'un seul tenant autour du site."@fr .
+mlz:UniteS2 a owl:Class ; rdfs:subClassOf mlz:UnitePaysagere ; rdfs:label "S2 : populations dominées (hypothèse)"@fr ;
+    skos:definition "Zone des populations « dominées » (Gadal) ; P2 : pentes hors S1 et hors rizière à moins de 5 min du site. Unité sociale non visible sur les images : approximation."@fr .
+mlz:UniteS3 a owl:Class ; rdfs:subClassOf mlz:UnitePaysagere ; rdfs:label "S3 : cultures sèches"@fr ;
+    skos:definition "Cultures sèches des collines (manioc, riz pluvial) ; P2 : reste du territoire hors rizière."@fr .
+mlz:UniteS4 a owl:Class ; rdfs:subClassOf mlz:UnitePaysagere ; rdfs:label "S4 : rizières irriguées"@fr ;
+    skos:definition "Rizières irriguées des fonds de vallée ; P2 : cellules à au moins 50 % de rizière."@fr .
+[] a owl:AllDisjointClasses ; owl:members ( mlz:UniteS1 mlz:UniteS2 mlz:UniteS3 mlz:UniteS4 ) .
+
+# Valeurs contrôlées (listes fermées)
+mlz:PositionTopographique a owl:Class ; rdfs:label "position topographique"@fr ;
+    owl:equivalentClass [ a owl:Class ; owl:oneOf ( mlz:sommet mlz:replat mlz:versant mlz:basDePente ) ] .
+mlz:sommet a mlz:PositionTopographique ; rdfs:label "sommet"@fr ; skos:definition "TPI > +5 m."@fr .
+mlz:replat a mlz:PositionTopographique ; rdfs:label "replat"@fr ; skos:definition "TPI entre −5 et +5 m et pente < 5°."@fr .
+mlz:versant a mlz:PositionTopographique ; rdfs:label "versant"@fr ; skos:definition "TPI entre −5 et +5 m et pente ≥ 5°."@fr .
+mlz:basDePente a mlz:PositionTopographique ; rdfs:label "bas de pente ou fond"@fr ; skos:definition "TPI < −5 m."@fr .
+
+mlz:UsageActuel a owl:Class ; rdfs:label "usage actuel"@fr ;
+    owl:equivalentClass [ a owl:Class ; owl:oneOf ( mlz:habite mlz:cultive mlz:boise mlz:herbe mlz:indetermine ) ] .
+mlz:habite a mlz:UsageActuel ; rdfs:label "habité"@fr .
+mlz:cultive a mlz:UsageActuel ; rdfs:label "cultivé"@fr .
+mlz:boise a mlz:UsageActuel ; rdfs:label "boisé"@fr .
+mlz:herbe a mlz:UsageActuel ; rdfs:label "en herbe"@fr .
+mlz:indetermine a mlz:UsageActuel ; rdfs:label "indéterminé (lecteurs en désaccord)"@fr .
+
+#################################################################
+# Relations spatiales
+#################################################################
+mlz:aPourPosition a owl:ObjectProperty , owl:FunctionalProperty ; rdfs:label "est situé sur"@fr ;
+    rdfs:domain mlz:SiteAFosses ; rdfs:range mlz:PositionTopographique ; mlz:pointDeVue mlz:Morphologique .
+mlz:domine a owl:ObjectProperty ; rdfs:label "domine"@fr ;
+    skos:definition "Le site voit au moins 0,5 ha de la rizière de la vallée dans 2 km, depuis plus haut qu'elle (P2)."@fr ;
+    rdfs:domain mlz:SiteAFosses ; rdfs:range mlz:Vallee .
+mlz:estAdjacenteA a owl:ObjectProperty , owl:SymmetricProperty ; rdfs:label "est adjacente à"@fr ;
+    skos:definition "Deux vallées dont les bassins se touchent."@fr ; rdfs:domain mlz:Vallee ; rdfs:range mlz:Vallee .
+mlz:voit a owl:ObjectProperty , owl:SymmetricProperty ; rdfs:label "est intervisible avec"@fr ;
+    skos:definition "Une personne debout sur un site voit une personne debout sur l'autre (MNT nu, moins de 3 km)."@fr ;
+    rdfs:domain mlz:SiteAFosses ; rdfs:range mlz:SiteAFosses .
+mlz:estProcheDe a owl:ObjectProperty , owl:SymmetricProperty ; rdfs:label "est proche de"@fr ;
+    skos:definition "Deux sites à moins de 500 m l'un de l'autre (rayon de regroupement DBSCAN retenu en P2)."@fr ;
+    rdfs:domain mlz:SiteAFosses ; rdfs:range mlz:SiteAFosses .
+mlz:estDansTerritoireDe a owl:ObjectProperty ; rdfs:label "est dans le territoire de"@fr ;
+    rdfs:domain mlz:ObjetGeographique ; rdfs:range mlz:SiteAFosses .
+mlz:estDansUnite a owl:ObjectProperty ; rdfs:label "est dans l'unité"@fr ; rdfs:range mlz:UnitePaysagere .
+mlz:emboiteeDans a owl:ObjectProperty , owl:TransitiveProperty ; rdfs:label "est emboîtée dans"@fr ;
+    skos:definition "L'enceinte est à l'intérieur d'une autre enceinte du même site."@fr ;
+    rdfs:domain mlz:Enceinte ; rdfs:range mlz:Enceinte ; rdfs:subPropertyOf mlz:faitPartieDe ; mlz:pointDeVue mlz:Morphologique .
+mlz:accoleeA a owl:ObjectProperty , owl:SymmetricProperty ; rdfs:label "est accolée à"@fr ;
+    rdfs:domain mlz:Enceinte ; rdfs:range mlz:Enceinte ; mlz:pointDeVue mlz:Morphologique .
+
+#################################################################
+# Relations fonctionnelles
+#################################################################
+mlz:controle a owl:ObjectProperty ; rdfs:subPropertyOf mlz:domine ; rdfs:label "contrôle"@fr ;
+    skos:definition "Le site voit au moins 0,5 ha de la rizière de la vallée ET cette rizière est à moins de 15 min de marche (P2, réglage principal). Contrôler implique dominer."@fr ;
+    rdfs:domain mlz:SiteAFosses ; rdfs:range mlz:ValleeRizicole .
+mlz:aPourRiziere a owl:ObjectProperty ; rdfs:label "a pour rizière"@fr ; rdfs:domain mlz:Vallee ; rdfs:range mlz:Riziere .
+mlz:controleRiziere a owl:ObjectProperty ; rdfs:label "contrôle la rizière"@fr ;
+    owl:propertyChainAxiom ( mlz:controle mlz:aPourRiziere ) ;
+    skos:definition "Déduit : un site qui contrôle une vallée contrôle sa rizière."@fr .
+mlz:alimente a owl:ObjectProperty ; rdfs:label "alimente"@fr ;
+    skos:definition "La source probable s'écoule vers cette rizière (même vallée)."@fr ;
+    rdfs:domain mlz:SourceProbable ; rdfs:range mlz:Riziere .
+mlz:sEcouleVers a owl:ObjectProperty ; rdfs:label "s'écoule vers"@fr ; rdfs:range mlz:Vallee .
+
+#################################################################
+# Relations partie-tout
+#################################################################
+mlz:faitPartieDe a owl:ObjectProperty , owl:TransitiveProperty ; rdfs:label "fait partie de"@fr .
+mlz:aPourPartie a owl:ObjectProperty ; owl:inverseOf mlz:faitPartieDe ; rdfs:label "a pour partie"@fr .
+mlz:aPourEnceinte a owl:ObjectProperty ; rdfs:label "a pour enceinte"@fr ; owl:inverseOf mlz:enceinteDe ;
+    rdfs:domain mlz:SiteAFosses ; rdfs:range mlz:Enceinte .
+mlz:enceinteDe a owl:ObjectProperty ; rdfs:subPropertyOf mlz:faitPartieDe .
+mlz:aPourTerritoire a owl:ObjectProperty , owl:FunctionalProperty ; rdfs:label "a pour territoire"@fr ;
+    rdfs:domain mlz:SiteAFosses ; rdfs:range mlz:Territoire .
+mlz:aPourUsage a owl:ObjectProperty ; rdfs:label "a pour usage actuel"@fr ; rdfs:range mlz:UsageActuel ; mlz:pointDeVue mlz:Semantique .
+
+#################################################################
+# Attributs (propriétés de données), rangés par point de vue
+#################################################################
+# sémantique
+mlz:identifiant a owl:DatatypeProperty ; rdfs:range xsd:string ; mlz:pointDeVue mlz:Semantique .
+mlz:groupeP1 a owl:DatatypeProperty ; rdfs:label "groupe de la typologie de la P1 (A ou B, forme seule)"@fr ; rdfs:range xsd:string ; mlz:pointDeVue mlz:Semantique .
+mlz:periodeOccupation a owl:DatatypeProperty ; rdfs:range xsd:string ; mlz:pointDeVue mlz:Semantique .
+mlz:hypotheseUsagePasse a owl:DatatypeProperty ; rdfs:range xsd:string ; mlz:pointDeVue mlz:Semantique .
+mlz:fiabilite a owl:DatatypeProperty ; rdfs:label "comment l'information a été établie"@fr ; rdfs:range xsd:string .
+# morphologique
+mlz:diametreExterieur_m a owl:DatatypeProperty ; rdfs:range xsd:decimal ; mlz:pointDeVue mlz:Morphologique ;
+    skos:definition "Diamètre au bord extérieur du fossé, moyenne de deux lecteurs à l'œil (P1)."@fr .
+mlz:nombreAnneaux a owl:DatatypeProperty ; rdfs:range xsd:integer ; mlz:pointDeVue mlz:Morphologique .
+mlz:largeurFosse_m a owl:DatatypeProperty ; rdfs:range xsd:decimal ; mlz:pointDeVue mlz:Morphologique .
+mlz:circularite a owl:DatatypeProperty ; rdfs:range xsd:decimal ; mlz:pointDeVue mlz:Morphologique .
+mlz:altitude_m a owl:DatatypeProperty ; rdfs:range xsd:decimal ; mlz:pointDeVue mlz:Morphologique .
+mlz:tpi_m a owl:DatatypeProperty ; rdfs:range xsd:decimal ; mlz:pointDeVue mlz:Morphologique .
+mlz:distanceRiziere_m a owl:DatatypeProperty ; rdfs:range xsd:decimal ; mlz:pointDeVue mlz:Morphologique .
+mlz:deniveleRiziere_m a owl:DatatypeProperty ; rdfs:range xsd:decimal ; mlz:pointDeVue mlz:Morphologique .
+mlz:distanceSourceProbable_m a owl:DatatypeProperty ; rdfs:range xsd:decimal ; mlz:pointDeVue mlz:Morphologique .
+mlz:distanceTalweg_m a owl:DatatypeProperty ; rdfs:range xsd:decimal ; mlz:pointDeVue mlz:Morphologique .
+mlz:rizVue2km_ha a owl:DatatypeProperty ; rdfs:range xsd:decimal ; mlz:pointDeVue mlz:Morphologique .
+mlz:rizAccessible15min_ha a owl:DatatypeProperty ; rdfs:range xsd:decimal ; mlz:pointDeVue mlz:Morphologique .
+mlz:surface_ha a owl:DatatypeProperty ; rdfs:range xsd:decimal ; mlz:pointDeVue mlz:Morphologique .
+# biophysique
+mlz:deltaNDVIHumide a owl:DatatypeProperty ; rdfs:range xsd:decimal ; mlz:pointDeVue mlz:Biophysique ;
+    skos:definition "NDVI intérieur − anneau témoin, saison humide 2022-2025 (P1)."@fr .
+mlz:deltaNDVISeche a owl:DatatypeProperty ; rdfs:range xsd:decimal ; mlz:pointDeVue mlz:Biophysique .
+mlz:deltaVHSeche_dB a owl:DatatypeProperty ; rdfs:range xsd:decimal ; mlz:pointDeVue mlz:Biophysique .
+mlz:signatureFosseNDVISeche a owl:DatatypeProperty ; rdfs:range xsd:decimal ; mlz:pointDeVue mlz:Biophysique ;
+    skos:definition "NDVI du fossé − NDVI intérieur en saison sèche (P1)."@fr .

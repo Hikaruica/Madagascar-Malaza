@@ -277,6 +277,22 @@ def mesurer_tous(d, ctx, x, y, rayons):
     return pd.concat([pd.DataFrame(dict(x=x, y=y, rayon_m=rayons)), rel, m], axis=1)
 
 
+def mesurer_aleatoires(d, ctx, hasard, n=400, lot=25):
+    """Mesure n points aléatoires (hasard = 'zone' ou 'hauteur') par lots de 25, en reprenant là où un calcul
+    interrompu s'est arrêté (fichier resultats/aleatoires_<hasard>.csv). Graines fixes : 1 (zone), 2 (hauteur),
+    3 et 4 pour les rayons des enceintes fictives (tirés parmi ceux des 35 sites)."""
+    masque = None if hasard == 'zone' else np.isin(d['position'], ['sommet', 'replat'])
+    graine = 1 if hasard == 'zone' else 2
+    x, y = points_aleatoires(d, n, masque, graine=graine)
+    rayons = np.random.default_rng(graine + 2).choice(d['sites'].diametre_retenu_m.values / 2, n)
+    f = SORTIE / f'resultats/aleatoires_{hasard}.csv'
+    fait = pd.read_csv(f) if f.exists() else pd.DataFrame()
+    for i in range(len(fait), n, lot):
+        m = mesurer_tous(d, ctx, x[i:i + lot], y[i:i + lot], rayons[i:i + lot]); m.insert(0, 'hasard', hasard)
+        fait = pd.concat([fait, m], ignore_index=True); fait.to_csv(f, index=False)
+    return fait
+
+
 def cout_tobler(d):
     """Secondes par mètre selon la loi de Tobler (1993), rendue symétrique (moyenne montée / descente) :
     v = 6 exp(−3,5 |s + 0,05|) km/h, s = pente (tangente)."""
