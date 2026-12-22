@@ -7,15 +7,15 @@ B055,site B055,SiteSimple,sommet,6,233.74
 B041,site B041,SiteSimple,sommet,5,238.02
 B036,site B036,SiteSimple,replat,5,228.81
 B035,site B035,SiteSimple,sommet,5,228.81
-D21,site D21,SiteSimple,versant,4,221.19
 B031,site B031,SiteEmboite,sommet,4,221.19
 Z252,site Z252,SiteSimple,versant,4,221.19
+D21,site D21,SiteSimple,versant,4,221.19
 B049,site B049,SiteSimple,sommet,4,219.31
 Z480,site Z480,SiteSimple,sommet,4,213.92
 B059,site B059,SiteSimple,sommet,4,213.92
 B060,site B060,SiteSimple,sommet,4,212.28
-Z075,site Z075,SiteSimple,replat,3,254.32
 B008,site B008,SiteSimple,replat,3,254.32
+Z075,site Z075,SiteSimple,replat,3,254.32
 B003,site B003,SiteSimple,sommet,3,247.59
 B042,site B042,SiteSimple,sommet,3,215.82
 D05,site D05,SiteSimple,replat,3,212.20
@@ -26,7 +26,7 @@ B045,site B045,SiteSimple,versant,2,203.04
 B028,site B028,SiteAccole,sommet,2,191.36
 B014,site B014,SiteSimple,sommet,2,46.43
 B053,site B053,SiteSimple,replat,2,45.62
-B061,site B061,SiteSimple,sommet,2,32.36
 B048,site B048,SiteSimple,replat,2,32.36
+B061,site B061,SiteSimple,sommet,2,32.36
 B051,site B051,SiteSimple,sommet,2,30.32
 B056,site B056,SiteSimple,sommet,2,30.32

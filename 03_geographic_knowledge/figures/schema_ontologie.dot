@@ -49,19 +49,22 @@ rankdir=LR; splines=true; nodesep=0.25; ranksep=0.5; node [shape=box, style="rou
 "UniteS2" -> "UnitePaysagere" [style=dashed, arrowhead=empty, color="#777777"];
 "UniteS3" -> "UnitePaysagere" [style=dashed, arrowhead=empty, color="#777777"];
 "UniteS4" -> "UnitePaysagere" [style=dashed, arrowhead=empty, color="#777777"];
-"SiteAFosses" -> "SiteAFosses" [label="est intervisible avec", color="#0072B2", fontcolor="#0072B2"];
-"SiteAFosses" -> "SiteAFosses" [label="est proche de", color="#0072B2", fontcolor="#0072B2"];
+"SiteAFosses" -> "Enceinte" [label="a pour enceinte", color="#0072B2", fontcolor="#0072B2"];
 "SiteAFosses" -> "PositionTopographique" [label="est situé sur", color="#0072B2", fontcolor="#0072B2"];
 "Vallee" -> "Riziere" [label="a pour rizière", color="#0072B2", fontcolor="#0072B2"];
-"ObjetGeographique" -> "SiteAFosses" [label="est dans le territoire de", color="#0072B2", fontcolor="#0072B2"];
-"Vallee" -> "Vallee" [label="est adjacente à", color="#0072B2", fontcolor="#0072B2"];
-"Enceinte" -> "Enceinte" [label="est emboîtée dans", color="#0072B2", fontcolor="#0072B2"];
-"SiteAFosses" -> "Enceinte" [label="a pour enceinte", color="#0072B2", fontcolor="#0072B2"];
+"SiteAFosses" -> "Territoire" [label="a pour territoire", color="#0072B2", fontcolor="#0072B2"];
+"SiteAFosses" -> "UsageActuel" [label="a pour usage actuel", color="#0072B2", fontcolor="#0072B2"];
+"Enceinte" -> "Enceinte" [label="est accolée à\nest emboîtée dans", color="#0072B2", fontcolor="#0072B2"];
 "SourceProbable" -> "Riziere" [label="alimente", color="#0072B2", fontcolor="#0072B2"];
 "SiteAFosses" -> "ValleeRizicole" [label="contrôle", color="#0072B2", fontcolor="#0072B2"];
-"Enceinte" -> "Enceinte" [label="est accolée à", color="#0072B2", fontcolor="#0072B2"];
-"SiteAFosses" -> "Territoire" [label="a pour territoire", color="#0072B2", fontcolor="#0072B2"];
 "SiteAFosses" -> "Vallee" [label="domine", color="#0072B2", fontcolor="#0072B2"];
-"SiteAFosses" -> "UsageActuel" [label="a pour usage actuel", color="#0072B2", fontcolor="#0072B2"];
+"Vallee" -> "Vallee" [label="est adjacente à", color="#0072B2", fontcolor="#0072B2"];
+"ObjetGeographique" -> "SiteAFosses" [label="est dans le territoire de", color="#0072B2", fontcolor="#0072B2"];
+"SiteAFosses" -> "SiteAFosses" [label="est proche de\nest intervisible avec", color="#0072B2", fontcolor="#0072B2"];
 "UnitePaysagere" -> "Territoire" [label="fait partie de", color="#0072B2", fontcolor="#0072B2"];
-labelloc="t"; label="Ontologie des sites à fossés de Malaza (pointillé : sous-classe ; bleu : relation)"; fontname="Helvetica"; fontsize=14; }
+note [shape=note, style=filled, fillcolor="#ffffff", fontsize=10, label="contrôle ⊑ domine (contrôler implique dominer)
+emboîtée dans, fait partie de : transitives
+est intervisible avec, est proche de, est adjacente à, est accolée à : symétriques
+contrôle ∘ a pour rizière → contrôle la rizière"];
+labelloc="t"; label="Ontologie des sites à fossés de Malaza (pointillé : sous-classe ; bleu : relation)
+Source : ontologie_sites_fosses.ttl, version 1.0, décembre 2026 (P3)"; fontname="Helvetica"; fontsize=14; }

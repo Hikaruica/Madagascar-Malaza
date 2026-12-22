@@ -49,7 +49,7 @@ Autour de Malaza (Mahitsy, à environ 30 km au nord-ouest d'Antananarivo), 35 an
 
 ## Résultats
 
-**Raisonnement (OWL 2 RL, `owlrl`)** : 4 816 → 11 626 triplets (6 810 déduits). Les 120 relations « contrôle » deviennent aussi « domine » (100 → 220). La chaîne de propriétés donne 120 relations « contrôle la rizière ». Le raisonneur classe 31 sites « en hauteur » et 31 « seigneuriaux possibles ». Le graphe est **cohérent** : aucun individu dans `owl:Nothing`.
+**Raisonnement (OWL 2 RL, `owlrl`)** : 4 817 triplets avant, environ 11 630 après (environ 6 800 déduits ; le compte exact varie de quelques unités d'une exécution à l'autre). Les 120 relations « contrôle » deviennent aussi « domine » (100 → 220). La chaîne de propriétés donne 120 relations « contrôle la rizière ». Le raisonneur classe 31 sites « en hauteur » et 31 « seigneuriaux possibles ». Le graphe est **cohérent** : `owlrl` signale les incohérences par des triplets « ErrorMessage » (et non par `owl:Nothing`) ; il n'en produit aucun, alors que le même contrôle détecte bien une erreur volontaire (un site à la fois simple et emboîté).
 
 **Requêtes SPARQL** (les 3 premières répondent aux questions du sujet) :
 1. **Quels sites contrôlent plus d'une vallée rizicole ?** 31 sites, de 2 à 8 vallées. Malaza en contrôle 3 (200 ha de rizière dans ces vallées).

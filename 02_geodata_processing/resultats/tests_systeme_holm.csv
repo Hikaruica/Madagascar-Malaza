@@ -1,0 +1,9 @@
+test,p,p_holm
+"plus proche voisin, contre la zone",0.316,1.0
+"plus proche voisin, contre les hauteurs",0.832,1.0
+"Ripley L global, contre la zone",0.062,0.372
+"Ripley L global, contre les hauteurs",0.199,0.995
+"DBSCAN ε = 500 m, part des sites groupés",0.04,0.32
+distance des sites A au site B le plus proche,0.914,1.0
+intervisibilité des paires de 1 à 3 km (unilatéral),0.04,0.32
+vallées couvertes par les 35 sites (unilatéral),0.311,1.0

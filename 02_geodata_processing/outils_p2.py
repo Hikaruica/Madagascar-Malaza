@@ -326,6 +326,13 @@ def points_aleatoires(d, n, masque=None, graine=0):
     return np.array(xs[:n]), np.array(ys[:n])
 
 
+def masque_hauteurs(d):
+    """Hauteurs = sommets, et replats AU-DESSUS de leur voisinage (TPI > 0). La règle de la P1 classe aussi en
+    « replat » des fonds plats (TPI proche de 0, pente < 5°) : 75 % des replats tirés au hasard ont un TPI < 0 et
+    63 % sont dans la rizière, alors que les 6 sites sur replat ont tous un TPI de +2,3 à +4,6 m."""
+    return (d['position'] == 'sommet') | ((d['position'] == 'replat') & (d['tpi'] > 0))
+
+
 def rang(valeur, serie):
     """Part (%) des points aléatoires dont la valeur est inférieure à `valeur` (égalités comptées pour moitié)."""
     s = np.asarray(serie, float); s = s[~np.isnan(s)]

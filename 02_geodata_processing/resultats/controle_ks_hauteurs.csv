@@ -1,0 +1,14 @@
+mesure,p_ks,p_ks_holm
+altitude_m,0.6563,1.0
+tpi_m,0.2042,1.0
+pente_deg,0.0783,0.9396
+dist_riziere_m,0.8338,1.0
+denivele_riziere_m,0.4941,1.0
+dist_talweg_m,0.2139,1.0
+dist_source_m,0.2736,1.0
+denivele_source_m,0.9702,1.0
+n_sources_500m,0.9864,1.0
+riz_vue_1km_ha,0.0117,0.1525
+riz_vue_2km_ha,0.137,1.0
+part_vue_2km,0.5972,1.0
+riz_15min_ha,0.2377,1.0

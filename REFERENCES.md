@@ -45,7 +45,7 @@ Le contrôle confirme que la référence existe ; il ne dit pas si elle soutient
 - ✓ Ward, J. H. (1963). Hierarchical grouping to optimize an objective function. *Journal of the American Statistical Association, 58*(301), 236–244. https://doi.org/10.1080/01621459.1963.10500845
 - ✓ Rousseeuw, P. J. (1987). Silhouettes: A graphical aid to the interpretation and validation of cluster analysis. *Journal of Computational and Applied Mathematics, 20*, 53–65. https://doi.org/10.1016/0377-0427(87)90125-7
 - **À vérifier** – Weiss, A. (2001). *Topographic position and landforms analysis* [Poster]. ESRI User Conference, San Diego (origine de l'indice TPI).
-- **À vérifier** – Tobler, W. (1993). *Three presentations on geographical analysis and modeling* (NCGIA Technical Report 93-1).
+- ✓ Tobler, W. (1993). *Three presentations on geographical analysis and modeling: Non-isotropic geographic modeling; Speculations on the geometry of geography; and Global spatial analysis* (Technical Report 93-1). National Center for Geographic Information and Analysis, University of California, Santa Barbara. https://escholarship.org/uc/item/05r820mz (fonction de marche, vérifié le 23/12/2026)
 
 ## P2 – Analyse spatiale (Martin, contrôle du 23/12/2026 : ✓ = notice relue en ligne – Crossref, éditeur ou bibliothèque)
 - ✓ O'Callaghan, J. F., & Mark, D. M. (1984). The extraction of drainage networks from digital elevation data. *Computer Vision, Graphics, and Image Processing, 28*(3), 323–344. https://doi.org/10.1016/S0734-189X(84)80011-0
@@ -54,9 +54,8 @@ Le contrôle confirme que la référence existe ; il ne dit pas si elle soutient
 - ✓ Baddeley, A., Diggle, P. J., Hardegen, A., Lawrence, T., Milne, R. K., & Nair, G. (2014). On tests of spatial pattern based on simulation envelopes. *Ecological Monographs, 84*(3), 477–489. https://doi.org/10.1890/13-2042.1
 - ✓ Ester, M., Kriegel, H.-P., Sander, J., & Xu, X. (1996). A density-based algorithm for discovering clusters in large spatial databases with noise. In *Proceedings of the Second International Conference on Knowledge Discovery and Data Mining (KDD-96)* (pp. 226–231). AAAI Press.
 - ✓ Holm, S. (1979). A simple sequentially rejective multiple test procedure. *Scandinavian Journal of Statistics, 6*(2), 65–70.
-- ✓ Vita-Finzi, C., & Higgs, E. S. (1970). Prehistoric economy in the Mount Carmel area of Palestine: Site catchment analysis. *Proceedings of the Prehistoric Society, 36*, 1–37. https://doi.org/10.1017/S0079497X00013074
 - ✓ Chisholm, M. (1962). *Rural settlement and land use: An essay in location*. Hutchinson.
-- Tobler (1993) et Weiss (2001) : voir « Méthodes » ci-dessus (toujours à vérifier).
+- Tobler (1993) : voir « Méthodes » (vérifié) ; Weiss (2001) : toujours à vérifier. Vita-Finzi et al. (1970), méthode du *site catchment* : voir « Télédétection archéologique » (6 auteurs : appel « Vita-Finzi et al., 1970 »).
 
 ## P3 – Ontologie (Martin)
 - ✓ Open Geospatial Consortium. (2024). *OGC GeoSPARQL – A geographic query language for RDF data* (Version 1.1, OGC 22-047r1; N. J. Car, T. Homburg, M. Perry et al., Eds.). https://docs.ogc.org/is/22-047r1/22-047r1.html (**année de publication à vérifier** : soumis le 20/04/2023)
