@@ -1,0 +1,4 @@
+site,nom,position,enceintes,vallees_dominees,vallees_controlees,seigneurial_possible
+B018,site B018,sommet,2,7,2,True
+B024,Malaza,sommet,2,10,3,True
+B031,site B031,sommet,2,7,4,True

@@ -1,0 +1,4867 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix mlz: <https://github.com/Hikaruica/Madagascar-Malaza/ontologie#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://github.com/Hikaruica/Madagascar-Malaza/graphe> a owl:Ontology ;
+    owl:imports <https://github.com/Hikaruica/Madagascar-Malaza/ontologie> .
+
+mlz:coffre_B024_1 a mlz:CoffreFuneraire ;
+    mlz:faitPartieDe mlz:site_B024 ;
+    mlz:fiabilite "terrain (Gadal), rapporté dans BINOME.md ; non vérifié par la P1 ni la P2"@fr .
+
+mlz:coffre_B024_2 a mlz:CoffreFuneraire ;
+    mlz:faitPartieDe mlz:site_B024 ;
+    mlz:fiabilite "terrain (Gadal), rapporté dans BINOME.md ; non vérifié par la P1 ni la P2"@fr .
+
+mlz:coffre_B024_3 a mlz:CoffreFuneraire ;
+    mlz:faitPartieDe mlz:site_B024 ;
+    mlz:fiabilite "terrain (Gadal), rapporté dans BINOME.md ; non vérifié par la P1 ni la P2"@fr .
+
+mlz:fosse_B003_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B003_1 ;
+    mlz:largeurFosse_m 6.5 .
+
+mlz:fosse_B008_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B008_1 .
+
+mlz:fosse_B013_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B013_1 .
+
+mlz:fosse_B014_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B014_1 ;
+    mlz:largeurFosse_m 4.0 .
+
+mlz:fosse_B017_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B017_1 .
+
+mlz:fosse_B017_2 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B017_2 .
+
+mlz:fosse_B018_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B018_1 .
+
+mlz:fosse_B018_2 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B018_2 .
+
+mlz:fosse_B020_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B020_1 ;
+    mlz:largeurFosse_m 4.5 .
+
+mlz:fosse_B021_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B021_1 ;
+    mlz:largeurFosse_m 5.0 .
+
+mlz:fosse_B024_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B024_1 ;
+    mlz:largeurFosse_m 5.0 .
+
+mlz:fosse_B024_2 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B024_2 .
+
+mlz:fosse_B026_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B026_1 .
+
+mlz:fosse_B028_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B028_1 ;
+    mlz:largeurFosse_m 4.5 .
+
+mlz:fosse_B028_2 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B028_2 .
+
+mlz:fosse_B031_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B031_1 .
+
+mlz:fosse_B031_2 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B031_2 .
+
+mlz:fosse_B035_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B035_1 ;
+    mlz:largeurFosse_m 5.0 .
+
+mlz:fosse_B036_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B036_1 ;
+    mlz:largeurFosse_m 5.5 .
+
+mlz:fosse_B041_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B041_1 ;
+    mlz:largeurFosse_m 5.0 .
+
+mlz:fosse_B042_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B042_1 .
+
+mlz:fosse_B045_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B045_1 ;
+    mlz:largeurFosse_m 5.2 .
+
+mlz:fosse_B048_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B048_1 .
+
+mlz:fosse_B049_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B049_1 ;
+    mlz:largeurFosse_m 4.0 .
+
+mlz:fosse_B051_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B051_1 ;
+    mlz:largeurFosse_m 4.0 .
+
+mlz:fosse_B052_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B052_1 ;
+    mlz:largeurFosse_m 5.0 .
+
+mlz:fosse_B053_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B053_1 ;
+    mlz:largeurFosse_m 3.5 .
+
+mlz:fosse_B055_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B055_1 .
+
+mlz:fosse_B056_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B056_1 ;
+    mlz:largeurFosse_m 4.5 .
+
+mlz:fosse_B059_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B059_1 .
+
+mlz:fosse_B060_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B060_1 .
+
+mlz:fosse_B061_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_B061_1 ;
+    mlz:largeurFosse_m 3.5 .
+
+mlz:fosse_D04_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_D04_1 ;
+    mlz:largeurFosse_m 4.0 .
+
+mlz:fosse_D05_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_D05_1 ;
+    mlz:largeurFosse_m 5.0 .
+
+mlz:fosse_D21_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_D21_1 .
+
+mlz:fosse_Z075_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_Z075_1 ;
+    mlz:largeurFosse_m 6.0 .
+
+mlz:fosse_Z134_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_Z134_1 ;
+    mlz:largeurFosse_m 5.0 .
+
+mlz:fosse_Z134_2 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_Z134_2 .
+
+mlz:fosse_Z252_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_Z252_1 ;
+    mlz:largeurFosse_m 4.5 .
+
+mlz:fosse_Z427_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_Z427_1 ;
+    mlz:largeurFosse_m 6.8 .
+
+mlz:fosse_Z480_1 a mlz:Fosse ;
+    mlz:faitPartieDe mlz:enceinte_Z480_1 .
+
+mlz:source_S003 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750915 7925355)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_46 ;
+    mlz:altitude_m 1306.8 ;
+    mlz:estDansTerritoireDe mlz:site_B008 ;
+    mlz:estDansUnite mlz:unite_S3_B008 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_46 .
+
+mlz:source_S004 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745065 7925265)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_32 ;
+    mlz:altitude_m 1258.0 ;
+    mlz:estDansTerritoireDe mlz:site_D04 ;
+    mlz:estDansUnite mlz:unite_S3_D04 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_32 .
+
+mlz:source_S005 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748365 7925025)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_21 ;
+    mlz:altitude_m 1268.3 ;
+    mlz:estDansTerritoireDe mlz:site_B003 ;
+    mlz:estDansUnite mlz:unite_S3_B003 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_21 .
+
+mlz:source_S008 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747945 7924275)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_31 ;
+    mlz:altitude_m 1265.8 ;
+    mlz:estDansTerritoireDe mlz:site_B024 ;
+    mlz:estDansUnite mlz:unite_S3_B024 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_31 .
+
+mlz:source_S009 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750135 7924095)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_55 ;
+    mlz:altitude_m 1302.8 ;
+    mlz:estDansTerritoireDe mlz:site_B018 ;
+    mlz:estDansUnite mlz:unite_S3_B018 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_55 .
+
+mlz:source_S010 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745035 7923615)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_25 ;
+    mlz:altitude_m 1247.5 ;
+    mlz:estDansTerritoireDe mlz:site_B021 ;
+    mlz:estDansUnite mlz:unite_S4_B021 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_25 .
+
+mlz:source_S011 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745605 7923465)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_32 ;
+    mlz:altitude_m 1247.9 ;
+    mlz:estDansTerritoireDe mlz:site_B021 ;
+    mlz:estDansUnite mlz:unite_S4_B021 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_32 .
+
+mlz:source_S012 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747465 7923315)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_59 ;
+    mlz:altitude_m 1280.4 ;
+    mlz:estDansTerritoireDe mlz:site_B026 ;
+    mlz:estDansUnite mlz:unite_S3_B026 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_59 .
+
+mlz:source_S013 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745575 7923255)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_11 ;
+    mlz:altitude_m 1247.8 ;
+    mlz:estDansTerritoireDe mlz:site_B021 ;
+    mlz:estDansUnite mlz:unite_S4_B021 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_11 .
+
+mlz:source_S014 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749085 7923075)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_15 ;
+    mlz:altitude_m 1273.9 ;
+    mlz:estDansTerritoireDe mlz:site_B028 ;
+    mlz:estDansUnite mlz:unite_S3_B028 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_15 .
+
+mlz:source_S015 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750855 7922625)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_4 ;
+    mlz:altitude_m 1267.1 ;
+    mlz:estDansTerritoireDe mlz:site_B018 ;
+    mlz:estDansUnite mlz:unite_S3_B018 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_4 .
+
+mlz:source_S018 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745335 7921965)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_40 ;
+    mlz:altitude_m 1252.0 ;
+    mlz:estDansTerritoireDe mlz:site_B051 ;
+    mlz:estDansUnite mlz:unite_S1_B051 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_40 .
+
+mlz:source_S019 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746235 7921845)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_10 ;
+    mlz:altitude_m 1261.7 ;
+    mlz:estDansTerritoireDe mlz:site_D05 ;
+    mlz:estDansUnite mlz:unite_S1_D05 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_10 .
+
+mlz:source_S020 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746745 7921815)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_13 ;
+    mlz:altitude_m 1251.9 ;
+    mlz:estDansTerritoireDe mlz:site_D05 ;
+    mlz:estDansUnite mlz:unite_S4_D05 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_13 .
+
+mlz:source_S021 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747555 7921455)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_2 ;
+    mlz:altitude_m 1260.4 ;
+    mlz:estDansTerritoireDe mlz:site_B045 ;
+    mlz:estDansUnite mlz:unite_S4_B045 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_2 .
+
+mlz:source_S022 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750795 7921365)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_48 ;
+    mlz:altitude_m 1251.1 ;
+    mlz:estDansTerritoireDe mlz:site_B055 ;
+    mlz:estDansUnite mlz:unite_S4_B055 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_48 .
+
+mlz:source_S023 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748995 7921155)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_11 ;
+    mlz:altitude_m 1260.7 ;
+    mlz:estDansTerritoireDe mlz:site_B049 ;
+    mlz:estDansUnite mlz:unite_S4_B049 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_11 .
+
+mlz:source_S024 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747465 7920855)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_2 ;
+    mlz:altitude_m 1277.3 ;
+    mlz:estDansTerritoireDe mlz:site_Z427 ;
+    mlz:estDansUnite mlz:unite_S2_Z427 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_2 .
+
+mlz:source_S025 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750645 7920795)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_11 ;
+    mlz:altitude_m 1265.9 ;
+    mlz:estDansTerritoireDe mlz:site_B055 ;
+    mlz:estDansUnite mlz:unite_S3_B055 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_11 .
+
+mlz:source_S026 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746505 7920645)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_40 ;
+    mlz:altitude_m 1276.9 ;
+    mlz:estDansTerritoireDe mlz:site_B053 ;
+    mlz:estDansUnite mlz:unite_S2_B053 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_40 .
+
+mlz:source_S034 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750555 7925415)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_46 ;
+    mlz:altitude_m 1309.0 ;
+    mlz:estDansTerritoireDe mlz:site_B008 ;
+    mlz:estDansUnite mlz:unite_S3_B008 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_46 .
+
+mlz:source_S035 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745815 7924725)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_3 ;
+    mlz:altitude_m 1248.4 ;
+    mlz:estDansTerritoireDe mlz:site_D04 ;
+    mlz:estDansUnite mlz:unite_S4_D04 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_3 .
+
+mlz:source_S036 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746115 7924485)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_3 ;
+    mlz:altitude_m 1252.4 ;
+    mlz:estDansTerritoireDe mlz:site_B013 ;
+    mlz:estDansUnite mlz:unite_S3_B013 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_3 .
+
+mlz:source_S037 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745905 7924335)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_32 ;
+    mlz:altitude_m 1249.1 ;
+    mlz:estDansTerritoireDe mlz:site_B013 ;
+    mlz:estDansUnite mlz:unite_S3_B013 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_32 .
+
+mlz:source_S038 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749175 7924035)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_17 ;
+    mlz:altitude_m 1294.2 ;
+    mlz:estDansTerritoireDe mlz:site_B017 ;
+    mlz:estDansUnite mlz:unite_S3_B017 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_17 .
+
+mlz:source_S040 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749475 7923285)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_12 ;
+    mlz:altitude_m 1302.2 ;
+    mlz:estDansTerritoireDe mlz:site_B028 ;
+    mlz:estDansUnite mlz:unite_S3_B028 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_12 .
+
+mlz:source_S042 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745185 7923225)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_25 ;
+    mlz:altitude_m 1247.3 ;
+    mlz:estDansTerritoireDe mlz:site_B021 ;
+    mlz:estDansUnite mlz:unite_S4_B021 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_25 .
+
+mlz:source_S043 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749145 7923225)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_15 ;
+    mlz:altitude_m 1286.7 ;
+    mlz:estDansTerritoireDe mlz:site_B028 ;
+    mlz:estDansUnite mlz:unite_S3_B028 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_15 .
+
+mlz:source_S044 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746445 7922925)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_11 ;
+    mlz:altitude_m 1249.8 ;
+    mlz:estDansTerritoireDe mlz:site_B021 ;
+    mlz:estDansUnite mlz:unite_S4_B021 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_11 .
+
+mlz:source_S045 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750495 7922865)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_49 ;
+    mlz:altitude_m 1267.7 ;
+    mlz:estDansTerritoireDe mlz:site_B018 ;
+    mlz:estDansUnite mlz:unite_S3_B018 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_49 .
+
+mlz:source_S046 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748695 7922625)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_45 ;
+    mlz:altitude_m 1258.8 ;
+    mlz:estDansTerritoireDe mlz:site_B031 ;
+    mlz:estDansUnite mlz:unite_S2_B031 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_45 .
+
+mlz:source_S047 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747105 7922535)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_11 ;
+    mlz:altitude_m 1247.8 ;
+    mlz:estDansTerritoireDe mlz:site_B026 ;
+    mlz:estDansUnite mlz:unite_S4_B026 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_11 .
+
+mlz:source_S048 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749415 7922445)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_12 ;
+    mlz:altitude_m 1253.9 ;
+    mlz:estDansTerritoireDe mlz:site_B028 ;
+    mlz:estDansUnite mlz:unite_S4_B028 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_12 .
+
+mlz:source_S049 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745755 7922175)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_43 ;
+    mlz:altitude_m 1253.5 ;
+    mlz:estDansTerritoireDe mlz:site_D05 ;
+    mlz:estDansUnite mlz:unite_S1_D05 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_43 .
+
+mlz:source_S050 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747825 7922055)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_11 ;
+    mlz:altitude_m 1248.7 ;
+    mlz:estDansTerritoireDe mlz:site_B035 ;
+    mlz:estDansUnite mlz:unite_S4_B035 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_11 .
+
+mlz:source_S051 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748005 7921725)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_11 ;
+    mlz:altitude_m 1254.8 ;
+    mlz:estDansTerritoireDe mlz:site_D21 ;
+    mlz:estDansUnite mlz:unite_S2_D21 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_11 .
+
+mlz:source_S052 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747375 7921485)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_2 ;
+    mlz:altitude_m 1258.7 ;
+    mlz:estDansTerritoireDe mlz:site_B045 ;
+    mlz:estDansUnite mlz:unite_S4_B045 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_2 .
+
+mlz:source_S055 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749265 7920855)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_54 ;
+    mlz:altitude_m 1278.0 ;
+    mlz:estDansTerritoireDe mlz:site_B049 ;
+    mlz:estDansUnite mlz:unite_S2_B049 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_54 .
+
+mlz:source_S056 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748695 7920705)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_53 ;
+    mlz:altitude_m 1280.2 ;
+    mlz:estDansTerritoireDe mlz:site_B052 ;
+    mlz:estDansUnite mlz:unite_S3_B052 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_53 .
+
+mlz:source_S062 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747885 7925955)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_32 ;
+    mlz:altitude_m 1264.3 ;
+    mlz:estDansTerritoireDe mlz:site_B003 ;
+    mlz:estDansUnite mlz:unite_S3_B003 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_32 .
+
+mlz:source_S064 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745125 7925715)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_27 ;
+    mlz:altitude_m 1257.9 ;
+    mlz:estDansTerritoireDe mlz:site_D04 ;
+    mlz:estDansUnite mlz:unite_S3_D04 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_27 .
+
+mlz:source_S065 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750765 7925685)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_46 ;
+    mlz:altitude_m 1348.0 ;
+    mlz:estDansTerritoireDe mlz:site_B008 ;
+    mlz:estDansUnite mlz:unite_S3_B008 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_46 .
+
+mlz:source_S066 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745545 7925235)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_32 ;
+    mlz:altitude_m 1248.5 ;
+    mlz:estDansTerritoireDe mlz:site_D04 ;
+    mlz:estDansUnite mlz:unite_S4_D04 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_32 .
+
+mlz:source_S067 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750975 7925115)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_46 ;
+    mlz:altitude_m 1315.3 ;
+    mlz:estDansTerritoireDe mlz:site_Z134 ;
+    mlz:estDansUnite mlz:unite_S3_Z134 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_46 .
+
+mlz:source_S068 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748335 7924995)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_21 ;
+    mlz:altitude_m 1273.6 ;
+    mlz:estDansTerritoireDe mlz:site_B003 ;
+    mlz:estDansUnite mlz:unite_S3_B003 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_21 .
+
+mlz:source_S069 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750225 7924875)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_32 ;
+    mlz:altitude_m 1267.1 ;
+    mlz:estDansTerritoireDe mlz:site_B008 ;
+    mlz:estDansUnite mlz:unite_S3_B008 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_32 .
+
+mlz:source_S070 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745095 7924635)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_6 ;
+    mlz:altitude_m 1251.4 ;
+    mlz:estDansTerritoireDe mlz:site_D04 ;
+    mlz:estDansUnite mlz:unite_S4_D04 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_6 .
+
+mlz:source_S071 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750345 7924335)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_32 ;
+    mlz:altitude_m 1290.1 ;
+    mlz:estDansTerritoireDe mlz:site_Z134 ;
+    mlz:estDansUnite mlz:unite_S3_Z134 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_32 .
+
+mlz:source_S072 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746625 7924275)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_34 ;
+    mlz:altitude_m 1269.3 ;
+    mlz:estDansTerritoireDe mlz:site_B013 ;
+    mlz:estDansUnite mlz:unite_S2_B013 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_34 .
+
+mlz:source_S073 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750735 7924095)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_18 ;
+    mlz:altitude_m 1291.5 ;
+    mlz:estDansTerritoireDe mlz:site_B018 ;
+    mlz:estDansUnite mlz:unite_S4_B018 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_18 .
+
+mlz:source_S074 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750795 7924005)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_18 ;
+    mlz:altitude_m 1307.2 ;
+    mlz:estDansTerritoireDe mlz:site_B018 ;
+    mlz:estDansUnite mlz:unite_S3_B018 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_18 .
+
+mlz:source_S076 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746715 7922955)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_11 ;
+    mlz:altitude_m 1266.8 ;
+    mlz:estDansTerritoireDe mlz:site_B026 ;
+    mlz:estDansUnite mlz:unite_S3_B026 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_11 .
+
+mlz:source_S077 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749115 7922925)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_15 ;
+    mlz:altitude_m 1265.8 ;
+    mlz:estDansTerritoireDe mlz:site_B028 ;
+    mlz:estDansUnite mlz:unite_S2_B028 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_15 .
+
+mlz:source_S078 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745305 7922595)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_32 ;
+    mlz:altitude_m 1246.8 ;
+    mlz:estDansTerritoireDe mlz:site_B021 ;
+    mlz:estDansUnite mlz:unite_S4_B021 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_32 .
+
+mlz:source_S080 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750705 7921245)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_48 ;
+    mlz:altitude_m 1251.0 ;
+    mlz:estDansTerritoireDe mlz:site_B055 ;
+    mlz:estDansUnite mlz:unite_S4_B055 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_48 .
+
+mlz:source_S081 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747015 7921065)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_13 ;
+    mlz:altitude_m 1260.0 ;
+    mlz:estDansTerritoireDe mlz:site_B048 ;
+    mlz:estDansUnite mlz:unite_S4_B048 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_13 .
+
+mlz:source_S083 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750705 7920195)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_23 ;
+    mlz:altitude_m 1261.3 ;
+    mlz:estDansTerritoireDe mlz:site_B060 ;
+    mlz:estDansUnite mlz:unite_S4_B060 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_23 .
+
+mlz:source_S087 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750855 7926075)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_20 ;
+    mlz:altitude_m 1334.9 ;
+    mlz:estDansTerritoireDe mlz:site_B008 ;
+    mlz:estDansUnite mlz:unite_S3_B008 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_20 .
+
+mlz:source_S088 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748605 7925895)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_33 ;
+    mlz:altitude_m 1276.3 ;
+    mlz:estDansTerritoireDe mlz:site_B003 ;
+    mlz:estDansUnite mlz:unite_S3_B003 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_33 .
+
+mlz:source_S089 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749055 7925745)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_33 ;
+    mlz:altitude_m 1287.8 ;
+    mlz:estDansTerritoireDe mlz:site_B003 ;
+    mlz:estDansUnite mlz:unite_S3_B003 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_33 .
+
+mlz:source_S090 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748665 7925055)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_17 ;
+    mlz:altitude_m 1258.5 ;
+    mlz:estDansTerritoireDe mlz:site_B003 ;
+    mlz:estDansUnite mlz:unite_S3_B003 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_17 .
+
+mlz:source_S091 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750825 7924065)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_18 ;
+    mlz:altitude_m 1297.0 ;
+    mlz:estDansTerritoireDe mlz:site_B018 ;
+    mlz:estDansUnite mlz:unite_S3_B018 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_18 .
+
+mlz:source_S092 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750135 7923675)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_9 ;
+    mlz:altitude_m 1304.7 ;
+    mlz:estDansTerritoireDe mlz:site_B018 ;
+    mlz:estDansUnite mlz:unite_S3_B018 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_9 .
+
+mlz:source_S093 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747765 7923375)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_59 ;
+    mlz:altitude_m 1288.8 ;
+    mlz:estDansTerritoireDe mlz:site_B024 ;
+    mlz:estDansUnite mlz:unite_S3_B024 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_59 .
+
+mlz:source_S094 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746055 7923225)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_11 ;
+    mlz:altitude_m 1253.2 ;
+    mlz:estDansTerritoireDe mlz:site_B021 ;
+    mlz:estDansUnite mlz:unite_S2_B021 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_11 .
+
+mlz:source_S095 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745545 7922265)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_32 ;
+    mlz:altitude_m 1252.4 ;
+    mlz:estDansTerritoireDe mlz:site_B051 ;
+    mlz:estDansUnite mlz:unite_S1_B051 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_32 .
+
+mlz:source_S098 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745215 7921275)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_40 ;
+    mlz:altitude_m 1260.7 ;
+    mlz:estDansTerritoireDe mlz:site_B051 ;
+    mlz:estDansUnite mlz:unite_S1_B051 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_40 .
+
+mlz:source_S101 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745065 7920615)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_47 ;
+    mlz:altitude_m 1247.6 ;
+    mlz:estDansTerritoireDe mlz:site_B051 ;
+    mlz:estDansUnite mlz:unite_S4_B051 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_47 .
+
+mlz:source_S102 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747555 7920315)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_26 ;
+    mlz:altitude_m 1293.3 ;
+    mlz:estDansTerritoireDe mlz:site_Z427 ;
+    mlz:estDansUnite mlz:unite_S4_Z427 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_26 .
+
+mlz:source_S103 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748725 7920255)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_53 ;
+    mlz:altitude_m 1291.1 ;
+    mlz:estDansTerritoireDe mlz:site_B052 ;
+    mlz:estDansUnite mlz:unite_S3_B052 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_53 .
+
+mlz:source_S107 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747615 7926135)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_32 ;
+    mlz:altitude_m 1259.4 ;
+    mlz:estDansTerritoireDe mlz:site_B003 ;
+    mlz:estDansUnite mlz:unite_S3_B003 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_32 .
+
+mlz:source_S108 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748305 7926075)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_33 ;
+    mlz:altitude_m 1278.4 ;
+    mlz:estDansTerritoireDe mlz:site_B003 ;
+    mlz:estDansUnite mlz:unite_S3_B003 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_33 .
+
+mlz:source_S109 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745575 7926045)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_27 ;
+    mlz:altitude_m 1252.8 ;
+    mlz:estDansTerritoireDe mlz:site_D04 ;
+    mlz:estDansUnite mlz:unite_S4_D04 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_27 .
+
+mlz:source_S112 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749325 7923825)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_31 ;
+    mlz:altitude_m 1317.9 ;
+    mlz:estDansTerritoireDe mlz:site_B017 ;
+    mlz:estDansUnite mlz:unite_S2_B017 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_31 .
+
+mlz:source_S113 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749895 7923525)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_49 ;
+    mlz:altitude_m 1313.3 ;
+    mlz:estDansTerritoireDe mlz:site_B018 ;
+    mlz:estDansUnite mlz:unite_S3_B018 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_49 .
+
+mlz:source_S114 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749955 7923225)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_49 ;
+    mlz:altitude_m 1288.3 ;
+    mlz:estDansTerritoireDe mlz:site_B018 ;
+    mlz:estDansUnite mlz:unite_S3_B018 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_49 .
+
+mlz:source_S115 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746355 7923105)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_11 ;
+    mlz:altitude_m 1254.5 ;
+    mlz:estDansTerritoireDe mlz:site_B021 ;
+    mlz:estDansUnite mlz:unite_S3_B021 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_11 .
+
+mlz:source_S116 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747405 7922895)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_11 ;
+    mlz:altitude_m 1263.8 ;
+    mlz:estDansTerritoireDe mlz:site_B026 ;
+    mlz:estDansUnite mlz:unite_S3_B026 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_11 .
+
+mlz:source_S117 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745005 7922325)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_40 ;
+    mlz:altitude_m 1246.7 ;
+    mlz:estDansTerritoireDe mlz:site_B021 ;
+    mlz:estDansUnite mlz:unite_S4_B021 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_40 .
+
+mlz:source_S118 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745095 7922235)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_40 ;
+    mlz:altitude_m 1246.6 ;
+    mlz:estDansTerritoireDe mlz:site_B051 ;
+    mlz:estDansUnite mlz:unite_S4_B051 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_40 .
+
+mlz:source_S119 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746895 7921545)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_13 ;
+    mlz:altitude_m 1255.6 ;
+    mlz:estDansTerritoireDe mlz:site_D05 ;
+    mlz:estDansUnite mlz:unite_S4_D05 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_13 .
+
+mlz:source_S120 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746865 7921185)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_13 ;
+    mlz:altitude_m 1258.4 ;
+    mlz:estDansTerritoireDe mlz:site_B048 ;
+    mlz:estDansUnite mlz:unite_S2_B048 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_13 .
+
+mlz:source_S123 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746145 7925985)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_32 ;
+    mlz:altitude_m 1249.2 ;
+    mlz:estDansTerritoireDe mlz:site_D04 ;
+    mlz:estDansUnite mlz:unite_S4_D04 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_32 .
+
+mlz:source_S124 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749775 7925595)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_42 ;
+    mlz:altitude_m 1314.8 ;
+    mlz:estDansTerritoireDe mlz:site_Z075 ;
+    mlz:estDansUnite mlz:unite_S3_Z075 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_42 .
+
+mlz:source_S126 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747765 7925025)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_32 ;
+    mlz:altitude_m 1259.8 ;
+    mlz:estDansTerritoireDe mlz:site_B003 ;
+    mlz:estDansUnite mlz:unite_S3_B003 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_32 .
+
+mlz:source_S127 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746835 7923345)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_52 ;
+    mlz:altitude_m 1279.3 ;
+    mlz:estDansTerritoireDe mlz:site_B020 ;
+    mlz:estDansUnite mlz:unite_S2_B020 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_52 .
+
+mlz:source_S128 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750645 7923315)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_9 ;
+    mlz:altitude_m 1280.6 ;
+    mlz:estDansTerritoireDe mlz:site_B018 ;
+    mlz:estDansUnite mlz:unite_S3_B018 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_9 .
+
+mlz:source_S129 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749535 7923135)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_12 ;
+    mlz:altitude_m 1278.0 ;
+    mlz:estDansTerritoireDe mlz:site_B028 ;
+    mlz:estDansUnite mlz:unite_S3_B028 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_12 .
+
+mlz:source_S130 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745515 7922985)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_11 ;
+    mlz:altitude_m 1247.1 ;
+    mlz:estDansTerritoireDe mlz:site_B021 ;
+    mlz:estDansUnite mlz:unite_S4_B021 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_11 .
+
+mlz:source_S131 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746955 7922985)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_11 ;
+    mlz:altitude_m 1268.7 ;
+    mlz:estDansTerritoireDe mlz:site_B026 ;
+    mlz:estDansUnite mlz:unite_S3_B026 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_11 .
+
+mlz:source_S132 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748635 7922865)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_45 ;
+    mlz:altitude_m 1263.7 ;
+    mlz:estDansTerritoireDe mlz:site_Z252 ;
+    mlz:estDansUnite mlz:unite_S2_Z252 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_45 .
+
+mlz:source_S133 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750825 7922535)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_4 ;
+    mlz:altitude_m 1264.1 ;
+    mlz:estDansTerritoireDe mlz:site_B018 ;
+    mlz:estDansUnite mlz:unite_S3_B018 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_4 .
+
+mlz:source_S136 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746475 7926105)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_32 ;
+    mlz:altitude_m 1249.1 ;
+    mlz:estDansTerritoireDe mlz:site_D04 ;
+    mlz:estDansUnite mlz:unite_S4_D04 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_32 .
+
+mlz:source_S137 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749355 7924965)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_32 ;
+    mlz:altitude_m 1271.6 ;
+    mlz:estDansTerritoireDe mlz:site_Z075 ;
+    mlz:estDansUnite mlz:unite_S3_Z075 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_32 .
+
+mlz:source_S138 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749115 7924635)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_32 ;
+    mlz:altitude_m 1281.3 ;
+    mlz:estDansTerritoireDe mlz:site_B017 ;
+    mlz:estDansUnite mlz:unite_S3_B017 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_32 .
+
+mlz:source_S139 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748455 7923375)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_31 ;
+    mlz:altitude_m 1312.7 ;
+    mlz:estDansTerritoireDe mlz:site_B024 ;
+    mlz:estDansUnite mlz:unite_S3_B024 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_31 .
+
+mlz:source_S140 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748215 7923075)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_45 ;
+    mlz:altitude_m 1309.8 ;
+    mlz:estDansTerritoireDe mlz:site_B024 ;
+    mlz:estDansUnite mlz:unite_S3_B024 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_45 .
+
+mlz:source_S142 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745905 7922385)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_43 ;
+    mlz:altitude_m 1247.5 ;
+    mlz:estDansTerritoireDe mlz:site_B021 ;
+    mlz:estDansUnite mlz:unite_S4_B021 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_43 .
+
+mlz:source_S144 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749595 7920345)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_16 ;
+    mlz:altitude_m 1265.5 ;
+    mlz:estDansTerritoireDe mlz:site_Z480 ;
+    mlz:estDansUnite mlz:unite_S3_Z480 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_16 .
+
+mlz:source_S151 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747915 7925865)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_32 ;
+    mlz:altitude_m 1256.7 ;
+    mlz:estDansTerritoireDe mlz:site_B003 ;
+    mlz:estDansUnite mlz:unite_S4_B003 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_32 .
+
+mlz:source_S153 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749475 7924545)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_32 ;
+    mlz:altitude_m 1291.4 ;
+    mlz:estDansTerritoireDe mlz:site_B017 ;
+    mlz:estDansUnite mlz:unite_S3_B017 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_32 .
+
+mlz:source_S154 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745935 7924005)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_52 ;
+    mlz:altitude_m 1249.6 ;
+    mlz:estDansTerritoireDe mlz:site_B021 ;
+    mlz:estDansUnite mlz:unite_S4_B021 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_52 .
+
+mlz:source_S155 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749625 7923945)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_55 ;
+    mlz:altitude_m 1307.6 ;
+    mlz:estDansTerritoireDe mlz:site_B017 ;
+    mlz:estDansUnite mlz:unite_S2_B017 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_55 .
+
+mlz:source_S156 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746235 7923525)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_52 ;
+    mlz:altitude_m 1258.2 ;
+    mlz:estDansTerritoireDe mlz:site_B021 ;
+    mlz:estDansUnite mlz:unite_S2_B021 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_52 .
+
+mlz:source_S158 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745575 7925415)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_32 ;
+    mlz:altitude_m 1249.3 ;
+    mlz:estDansTerritoireDe mlz:site_D04 ;
+    mlz:estDansUnite mlz:unite_S4_D04 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_32 .
+
+mlz:source_S160 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750345 7923555)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_9 ;
+    mlz:altitude_m 1295.3 ;
+    mlz:estDansTerritoireDe mlz:site_B018 ;
+    mlz:estDansUnite mlz:unite_S3_B018 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_9 .
+
+mlz:source_S161 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748155 7923495)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_36 ;
+    mlz:altitude_m 1295.8 ;
+    mlz:estDansTerritoireDe mlz:site_B024 ;
+    mlz:estDansUnite mlz:unite_S3_B024 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_36 .
+
+mlz:source_S162 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750105 7922415)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_49 ;
+    mlz:altitude_m 1254.2 ;
+    mlz:estDansTerritoireDe mlz:site_B041 ;
+    mlz:estDansUnite mlz:unite_S3_B041 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_49 .
+
+mlz:source_S163 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746055 7922115)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_10 ;
+    mlz:altitude_m 1257.9 ;
+    mlz:estDansTerritoireDe mlz:site_D05 ;
+    mlz:estDansUnite mlz:unite_S1_D05 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_10 .
+
+mlz:source_S170 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746175 7926135)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_41 ;
+    mlz:altitude_m 1249.2 ;
+    mlz:estDansTerritoireDe mlz:site_D04 ;
+    mlz:estDansUnite mlz:unite_S4_D04 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_41 .
+
+mlz:source_S171 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746625 7925655)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_31 ;
+    mlz:altitude_m 1249.6 ;
+    mlz:estDansTerritoireDe mlz:site_D04 ;
+    mlz:estDansUnite mlz:unite_S4_D04 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_31 .
+
+mlz:source_S172 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748665 7924725)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_17 ;
+    mlz:altitude_m 1264.1 ;
+    mlz:estDansTerritoireDe mlz:site_B003 ;
+    mlz:estDansUnite mlz:unite_S4_B003 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_17 .
+
+mlz:source_S174 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748125 7922265)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_11 ;
+    mlz:altitude_m 1248.4 ;
+    mlz:estDansTerritoireDe mlz:site_D21 ;
+    mlz:estDansUnite mlz:unite_S4_D21 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_11 .
+
+mlz:source_S177 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746295 7924665)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_22 ;
+    mlz:altitude_m 1257.7 ;
+    mlz:estDansTerritoireDe mlz:site_D04 ;
+    mlz:estDansUnite mlz:unite_S2_D04 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_22 .
+
+mlz:source_S178 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748335 7922175)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_19 ;
+    mlz:altitude_m 1249.2 ;
+    mlz:estDansTerritoireDe mlz:site_D21 ;
+    mlz:estDansUnite mlz:unite_S4_D21 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_19 .
+
+mlz:source_S179 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745065 7921785)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_28 ;
+    mlz:altitude_m 1249.5 ;
+    mlz:estDansTerritoireDe mlz:site_B051 ;
+    mlz:estDansUnite mlz:unite_S1_B051 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_28 .
+
+mlz:source_S180 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749445 7921305)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_11 ;
+    mlz:altitude_m 1256.5 ;
+    mlz:estDansTerritoireDe mlz:site_B041 ;
+    mlz:estDansUnite mlz:unite_S2_B041 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_11 .
+
+mlz:source_S184 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747075 7925985)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_32 ;
+    mlz:altitude_m 1251.2 ;
+    mlz:estDansTerritoireDe mlz:site_B003 ;
+    mlz:estDansUnite mlz:unite_S4_B003 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_32 .
+
+mlz:source_S185 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748185 7924485)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_31 ;
+    mlz:altitude_m 1274.0 ;
+    mlz:estDansTerritoireDe mlz:site_B003 ;
+    mlz:estDansUnite mlz:unite_S3_B003 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_31 .
+
+mlz:source_S188 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747165 7923585)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_8 ;
+    mlz:altitude_m 1281.5 ;
+    mlz:estDansTerritoireDe mlz:site_B020 ;
+    mlz:estDansUnite mlz:unite_S3_B020 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_8 .
+
+mlz:source_S189 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748365 7920405)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_53 ;
+    mlz:altitude_m 1283.8 ;
+    mlz:estDansTerritoireDe mlz:site_B052 ;
+    mlz:estDansUnite mlz:unite_S3_B052 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_53 .
+
+mlz:source_S191 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749625 7924215)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_55 ;
+    mlz:altitude_m 1296.0 ;
+    mlz:estDansTerritoireDe mlz:site_B017 ;
+    mlz:estDansUnite mlz:unite_S3_B017 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_55 .
+
+mlz:source_S192 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746685 7922085)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_13 ;
+    mlz:altitude_m 1250.1 ;
+    mlz:estDansTerritoireDe mlz:site_D05 ;
+    mlz:estDansUnite mlz:unite_S4_D05 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_13 .
+
+mlz:source_S194 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746235 7924035)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_29 ;
+    mlz:altitude_m 1252.4 ;
+    mlz:estDansTerritoireDe mlz:site_B013 ;
+    mlz:estDansUnite mlz:unite_S3_B013 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_29 .
+
+mlz:source_S196 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749295 7923165)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_12 ;
+    mlz:altitude_m 1285.9 ;
+    mlz:estDansTerritoireDe mlz:site_B028 ;
+    mlz:estDansUnite mlz:unite_S3_B028 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_12 .
+
+mlz:source_S197 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748035 7922085)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_11 ;
+    mlz:altitude_m 1248.4 ;
+    mlz:estDansTerritoireDe mlz:site_D21 ;
+    mlz:estDansUnite mlz:unite_S4_D21 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_11 .
+
+mlz:source_S198 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746145 7921665)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_40 ;
+    mlz:altitude_m 1262.6 ;
+    mlz:estDansTerritoireDe mlz:site_D05 ;
+    mlz:estDansUnite mlz:unite_S1_D05 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_40 .
+
+mlz:source_S200 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746595 7925895)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_32 ;
+    mlz:altitude_m 1249.2 ;
+    mlz:estDansTerritoireDe mlz:site_D04 ;
+    mlz:estDansUnite mlz:unite_S4_D04 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_32 .
+
+mlz:source_S201 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749535 7925385)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_32 ;
+    mlz:altitude_m 1269.3 ;
+    mlz:estDansTerritoireDe mlz:site_Z075 ;
+    mlz:estDansUnite mlz:unite_S4_Z075 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_32 .
+
+mlz:source_S203 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749895 7920885)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_11 ;
+    mlz:altitude_m 1255.8 ;
+    mlz:estDansTerritoireDe mlz:site_B055 ;
+    mlz:estDansUnite mlz:unite_S2_B055 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_11 .
+
+mlz:source_S205 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745335 7926045)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_27 ;
+    mlz:altitude_m 1256.7 ;
+    mlz:estDansTerritoireDe mlz:site_D04 ;
+    mlz:estDansUnite mlz:unite_S4_D04 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_27 .
+
+mlz:source_S206 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750585 7924695)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_32 ;
+    mlz:altitude_m 1276.7 ;
+    mlz:estDansTerritoireDe mlz:site_Z134 ;
+    mlz:estDansUnite mlz:unite_S2_Z134 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_32 .
+
+mlz:source_S207 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746295 7920825)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_40 ;
+    mlz:altitude_m 1269.5 ;
+    mlz:estDansTerritoireDe mlz:site_B056 ;
+    mlz:estDansUnite mlz:unite_S2_B056 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_40 .
+
+mlz:source_S210 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747075 7924125)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_59 ;
+    mlz:altitude_m 1264.2 ;
+    mlz:estDansTerritoireDe mlz:site_B014 ;
+    mlz:estDansUnite mlz:unite_S3_B014 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_59 .
+
+mlz:source_S211 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750915 7923555)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_9 ;
+    mlz:altitude_m 1284.4 ;
+    mlz:estDansTerritoireDe mlz:site_B018 ;
+    mlz:estDansUnite mlz:unite_S3_B018 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_9 .
+
+mlz:source_S212 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748095 7922655)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_45 ;
+    mlz:altitude_m 1249.8 ;
+    mlz:estDansTerritoireDe mlz:site_Z252 ;
+    mlz:estDansUnite mlz:unite_S4_Z252 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_45 .
+
+mlz:source_S213 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750525 7921185)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_48 ;
+    mlz:altitude_m 1250.7 ;
+    mlz:estDansTerritoireDe mlz:site_B055 ;
+    mlz:estDansUnite mlz:unite_S4_B055 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_48 .
+
+mlz:source_S215 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750525 7926135)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_50 ;
+    mlz:altitude_m 1330.6 ;
+    mlz:estDansTerritoireDe mlz:site_B008 ;
+    mlz:estDansUnite mlz:unite_S3_B008 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_50 .
+
+mlz:source_S216 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747495 7925565)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_32 ;
+    mlz:altitude_m 1252.6 ;
+    mlz:estDansTerritoireDe mlz:site_B003 ;
+    mlz:estDansUnite mlz:unite_S4_B003 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_32 .
+
+mlz:source_S217 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747075 7925235)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_31 ;
+    mlz:altitude_m 1253.8 ;
+    mlz:estDansTerritoireDe mlz:site_D04 ;
+    mlz:estDansUnite mlz:unite_S3_D04 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_31 .
+
+mlz:source_S218 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747105 7921845)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_35 ;
+    mlz:altitude_m 1255.4 ;
+    mlz:estDansTerritoireDe mlz:site_B042 ;
+    mlz:estDansUnite mlz:unite_S4_B042 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_35 .
+
+mlz:source_S221 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750255 7925265)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_46 ;
+    mlz:altitude_m 1285.9 ;
+    mlz:estDansTerritoireDe mlz:site_B008 ;
+    mlz:estDansUnite mlz:unite_S2_B008 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_46 .
+
+mlz:source_S222 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745185 7923915)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_25 ;
+    mlz:altitude_m 1247.6 ;
+    mlz:estDansTerritoireDe mlz:site_B021 ;
+    mlz:estDansUnite mlz:unite_S4_B021 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_25 .
+
+mlz:source_S223 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747735 7922955)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_11 ;
+    mlz:altitude_m 1263.6 ;
+    mlz:estDansTerritoireDe mlz:site_B026 ;
+    mlz:estDansUnite mlz:unite_S3_B026 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_11 .
+
+mlz:source_S224 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749055 7921605)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_11 ;
+    mlz:altitude_m 1249.6 ;
+    mlz:estDansTerritoireDe mlz:site_B041 ;
+    mlz:estDansUnite mlz:unite_S4_B041 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_11 .
+
+mlz:source_S226 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747405 7923345)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_59 ;
+    mlz:altitude_m 1279.4 ;
+    mlz:estDansTerritoireDe mlz:site_B026 ;
+    mlz:estDansUnite mlz:unite_S3_B026 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_59 .
+
+mlz:source_S227 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748185 7920645)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_53 ;
+    mlz:altitude_m 1270.7 ;
+    mlz:estDansTerritoireDe mlz:site_B052 ;
+    mlz:estDansUnite mlz:unite_S3_B052 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_53 .
+
+mlz:source_S228 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745695 7923765)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_32 ;
+    mlz:altitude_m 1248.2 ;
+    mlz:estDansTerritoireDe mlz:site_B021 ;
+    mlz:estDansUnite mlz:unite_S4_B021 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_32 .
+
+mlz:source_S229 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749385 7925715)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_30 ;
+    mlz:altitude_m 1314.9 ;
+    mlz:estDansTerritoireDe mlz:site_Z075 ;
+    mlz:estDansUnite mlz:unite_S3_Z075 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_30 .
+
+mlz:source_S230 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746535 7923645)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_52 ;
+    mlz:altitude_m 1263.6 ;
+    mlz:estDansTerritoireDe mlz:site_B020 ;
+    mlz:estDansUnite mlz:unite_S3_B020 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_52 .
+
+mlz:source_S232 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749115 7922385)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_12 ;
+    mlz:altitude_m 1261.6 ;
+    mlz:estDansTerritoireDe mlz:site_B028 ;
+    mlz:estDansUnite mlz:unite_S3_B028 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_12 .
+
+mlz:source_S233 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749355 7922055)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_12 ;
+    mlz:altitude_m 1250.9 ;
+    mlz:estDansTerritoireDe mlz:site_B041 ;
+    mlz:estDansUnite mlz:unite_S4_B041 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_12 .
+
+mlz:source_S234 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748695 7920915)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_53 ;
+    mlz:altitude_m 1266.6 ;
+    mlz:estDansTerritoireDe mlz:site_B052 ;
+    mlz:estDansUnite mlz:unite_S3_B052 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_53 .
+
+mlz:source_S236 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748845 7921725)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_11 ;
+    mlz:altitude_m 1255.8 ;
+    mlz:estDansTerritoireDe mlz:site_B041 ;
+    mlz:estDansUnite mlz:unite_S3_B041 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_11 .
+
+mlz:source_S237 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749865 7926135)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_50 ;
+    mlz:altitude_m 1345.9 ;
+    mlz:estDansTerritoireDe mlz:site_Z075 ;
+    mlz:estDansUnite mlz:unite_S3_Z075 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_50 .
+
+mlz:source_S238 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746205 7925265)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_32 ;
+    mlz:altitude_m 1248.7 ;
+    mlz:estDansTerritoireDe mlz:site_D04 ;
+    mlz:estDansUnite mlz:unite_S4_D04 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_32 .
+
+mlz:source_S243 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747795 7923675)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_59 ;
+    mlz:altitude_m 1292.9 ;
+    mlz:estDansTerritoireDe mlz:site_B024 ;
+    mlz:estDansUnite mlz:unite_S3_B024 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_59 .
+
+mlz:source_S246 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749805 7921785)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_11 ;
+    mlz:altitude_m 1252.1 ;
+    mlz:estDansTerritoireDe mlz:site_B041 ;
+    mlz:estDansUnite mlz:unite_S3_B041 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_11 .
+
+mlz:source_S247 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749445 7920345)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_16 ;
+    mlz:altitude_m 1280.4 ;
+    mlz:estDansTerritoireDe mlz:site_Z480 ;
+    mlz:estDansUnite mlz:unite_S3_Z480 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_16 .
+
+mlz:source_S249 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748935 7926135)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_33 ;
+    mlz:altitude_m 1320.7 ;
+    mlz:estDansTerritoireDe mlz:site_B003 ;
+    mlz:estDansUnite mlz:unite_S3_B003 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_33 .
+
+mlz:source_S252 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748005 7921125)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_53 ;
+    mlz:altitude_m 1258.2 ;
+    mlz:estDansTerritoireDe mlz:site_B052 ;
+    mlz:estDansUnite mlz:unite_S4_B052 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_53 .
+
+mlz:source_S255 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748635 7922175)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_19 ;
+    mlz:altitude_m 1255.9 ;
+    mlz:estDansTerritoireDe mlz:site_B031 ;
+    mlz:estDansUnite mlz:unite_S2_B031 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_19 .
+
+mlz:source_S256 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747555 7920195)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_26 ;
+    mlz:altitude_m 1307.2 ;
+    mlz:estDansTerritoireDe mlz:site_Z427 ;
+    mlz:estDansUnite mlz:unite_S3_Z427 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_26 .
+
+mlz:source_S259 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750195 7926045)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_50 ;
+    mlz:altitude_m 1339.1 ;
+    mlz:estDansTerritoireDe mlz:site_Z075 ;
+    mlz:estDansUnite mlz:unite_S3_Z075 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_50 .
+
+mlz:source_S260 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746535 7921965)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_13 ;
+    mlz:altitude_m 1250.6 ;
+    mlz:estDansTerritoireDe mlz:site_D05 ;
+    mlz:estDansUnite mlz:unite_S4_D05 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_13 .
+
+mlz:source_S261 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749355 7920525)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_54 ;
+    mlz:altitude_m 1276.6 ;
+    mlz:estDansTerritoireDe mlz:site_B049 ;
+    mlz:estDansUnite mlz:unite_S3_B049 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_54 .
+
+mlz:source_S262 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749475 7922805)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_12 ;
+    mlz:altitude_m 1262.1 ;
+    mlz:estDansTerritoireDe mlz:site_B028 ;
+    mlz:estDansUnite mlz:unite_S3_B028 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_12 .
+
+mlz:source_S263 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746625 7923915)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_29 ;
+    mlz:altitude_m 1264.3 ;
+    mlz:estDansTerritoireDe mlz:site_B020 ;
+    mlz:estDansUnite mlz:unite_S3_B020 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_29 .
+
+mlz:source_S264 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750885 7920945)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_48 ;
+    mlz:altitude_m 1252.7 ;
+    mlz:estDansTerritoireDe mlz:site_B060 ;
+    mlz:estDansUnite mlz:unite_S4_B060 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_48 .
+
+mlz:source_S265 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747315 7925745)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_32 ;
+    mlz:altitude_m 1251.2 ;
+    mlz:estDansTerritoireDe mlz:site_B003 ;
+    mlz:estDansUnite mlz:unite_S4_B003 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_32 .
+
+mlz:source_S268 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749985 7925505)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_42 ;
+    mlz:altitude_m 1294.2 ;
+    mlz:estDansTerritoireDe mlz:site_Z075 ;
+    mlz:estDansUnite mlz:unite_S3_Z075 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_42 .
+
+mlz:source_S269 a mlz:SourceProbable ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745575 7921305)"^^geo:wktLiteral ] ;
+    mlz:alimente mlz:riziere_40 ;
+    mlz:altitude_m 1260.0 ;
+    mlz:estDansTerritoireDe mlz:site_B051 ;
+    mlz:estDansUnite mlz:unite_S1_B051 ;
+    mlz:fiabilite "tête de vallon de 5 ha sur le MNT GLO-30 (hypothèse, non vérifiée)"@fr ;
+    mlz:sEcouleVers mlz:vallee_40 .
+
+mlz:talweg_0 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_0 .
+
+mlz:talweg_1 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_1 .
+
+mlz:talweg_10 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_10 .
+
+mlz:talweg_11 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_11 .
+
+mlz:talweg_12 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_12 .
+
+mlz:talweg_13 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_13 .
+
+mlz:talweg_14 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_14 .
+
+mlz:talweg_15 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_15 .
+
+mlz:talweg_16 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_16 .
+
+mlz:talweg_17 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_17 .
+
+mlz:talweg_18 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_18 .
+
+mlz:talweg_19 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_19 .
+
+mlz:talweg_2 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_2 .
+
+mlz:talweg_20 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_20 .
+
+mlz:talweg_21 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_21 .
+
+mlz:talweg_22 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_22 .
+
+mlz:talweg_23 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_23 .
+
+mlz:talweg_24 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_24 .
+
+mlz:talweg_25 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_25 .
+
+mlz:talweg_26 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_26 .
+
+mlz:talweg_27 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_27 .
+
+mlz:talweg_28 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_28 .
+
+mlz:talweg_29 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_29 .
+
+mlz:talweg_3 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_3 .
+
+mlz:talweg_30 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_30 .
+
+mlz:talweg_31 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_31 .
+
+mlz:talweg_32 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_32 .
+
+mlz:talweg_33 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_33 .
+
+mlz:talweg_34 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_34 .
+
+mlz:talweg_35 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_35 .
+
+mlz:talweg_36 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_36 .
+
+mlz:talweg_37 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_37 .
+
+mlz:talweg_38 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_38 .
+
+mlz:talweg_39 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_39 .
+
+mlz:talweg_4 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_4 .
+
+mlz:talweg_40 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_40 .
+
+mlz:talweg_41 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_41 .
+
+mlz:talweg_42 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_42 .
+
+mlz:talweg_43 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_43 .
+
+mlz:talweg_44 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_44 .
+
+mlz:talweg_45 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_45 .
+
+mlz:talweg_46 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_46 .
+
+mlz:talweg_47 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_47 .
+
+mlz:talweg_48 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_48 .
+
+mlz:talweg_49 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_49 .
+
+mlz:talweg_5 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_5 .
+
+mlz:talweg_50 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_50 .
+
+mlz:talweg_51 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_51 .
+
+mlz:talweg_52 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_52 .
+
+mlz:talweg_53 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_53 .
+
+mlz:talweg_54 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_54 .
+
+mlz:talweg_55 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_55 .
+
+mlz:talweg_56 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_56 .
+
+mlz:talweg_57 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_57 .
+
+mlz:talweg_58 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_58 .
+
+mlz:talweg_59 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_59 .
+
+mlz:talweg_6 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_6 .
+
+mlz:talweg_7 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_7 .
+
+mlz:talweg_8 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_8 .
+
+mlz:talweg_9 a mlz:Talweg ;
+    mlz:faitPartieDe mlz:vallee_9 .
+
+mlz:unite_S1_B003 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B003 ;
+    mlz:surface_ha 21.8 .
+
+mlz:unite_S1_B008 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B008 ;
+    mlz:surface_ha 0.2 .
+
+mlz:unite_S1_B013 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B013 ;
+    mlz:surface_ha 24.2 .
+
+mlz:unite_S1_B014 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B014 ;
+    mlz:surface_ha 32.7 .
+
+mlz:unite_S1_B017 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B017 ;
+    mlz:surface_ha 37.9 .
+
+mlz:unite_S1_B018 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B018 ;
+    mlz:surface_ha 40.4 .
+
+mlz:unite_S1_B020 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B020 ;
+    mlz:surface_ha 26.8 .
+
+mlz:unite_S1_B021 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B021 ;
+    mlz:surface_ha 22.1 .
+
+mlz:unite_S1_B024 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B024 ;
+    mlz:surface_ha 52.0 .
+
+mlz:unite_S1_B026 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B026 ;
+    mlz:surface_ha 48.2 .
+
+mlz:unite_S1_B028 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B028 ;
+    mlz:surface_ha 11.2 .
+
+mlz:unite_S1_B031 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B031 ;
+    mlz:surface_ha 28.9 .
+
+mlz:unite_S1_B035 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B035 ;
+    mlz:surface_ha 10.4 .
+
+mlz:unite_S1_B036 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B036 ;
+    mlz:surface_ha 10.8 .
+
+mlz:unite_S1_B041 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B041 ;
+    mlz:surface_ha 10.7 .
+
+mlz:unite_S1_B042 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B042 ;
+    mlz:surface_ha 26.3 .
+
+mlz:unite_S1_B045 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B045 ;
+    mlz:surface_ha 0.4 .
+
+mlz:unite_S1_B048 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B048 ;
+    mlz:surface_ha 9.2 .
+
+mlz:unite_S1_B049 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B049 ;
+    mlz:surface_ha 47.2 .
+
+mlz:unite_S1_B052 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B052 ;
+    mlz:surface_ha 18.7 .
+
+mlz:unite_S1_B053 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B053 ;
+    mlz:surface_ha 11.5 .
+
+mlz:unite_S1_B055 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B055 ;
+    mlz:surface_ha 19.5 .
+
+mlz:unite_S1_B056 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B056 ;
+    mlz:surface_ha 22.3 .
+
+mlz:unite_S1_B059 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B059 ;
+    mlz:surface_ha 2.1 .
+
+mlz:unite_S1_B060 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B060 ;
+    mlz:surface_ha 19.0 .
+
+mlz:unite_S1_B061 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B061 ;
+    mlz:surface_ha 14.2 .
+
+mlz:unite_S1_D04 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_D04 ;
+    mlz:surface_ha 21.6 .
+
+mlz:unite_S1_D21 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_D21 ;
+    mlz:surface_ha 0.4 .
+
+mlz:unite_S1_Z075 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_Z075 ;
+    mlz:surface_ha 0.8 .
+
+mlz:unite_S1_Z134 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_Z134 ;
+    mlz:surface_ha 0.4 .
+
+mlz:unite_S1_Z252 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_Z252 ;
+    mlz:surface_ha 0.4 .
+
+mlz:unite_S1_Z427 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_Z427 ;
+    mlz:surface_ha 16.8 .
+
+mlz:unite_S1_Z480 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_Z480 ;
+    mlz:surface_ha 1.1 .
+
+mlz:unite_S2_B003 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B003 ;
+    mlz:surface_ha 11.8 .
+
+mlz:unite_S2_B014 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B014 ;
+    mlz:surface_ha 14.4 .
+
+mlz:unite_S2_B018 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B018 ;
+    mlz:surface_ha 0.3 .
+
+mlz:unite_S2_B024 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B024 ;
+    mlz:surface_ha 0.4 .
+
+mlz:unite_S2_B026 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B026 ;
+    mlz:surface_ha 4.0 .
+
+mlz:unite_S2_B035 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B035 ;
+    mlz:surface_ha 8.6 .
+
+mlz:unite_S2_B036 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B036 ;
+    mlz:surface_ha 1.3 .
+
+mlz:unite_S2_B042 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B042 ;
+    mlz:surface_ha 5.0 .
+
+mlz:unite_S2_B045 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B045 ;
+    mlz:surface_ha 21.5 .
+
+mlz:unite_S2_B051 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B051 ;
+    mlz:surface_ha 8.4 .
+
+mlz:unite_S2_B052 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B052 ;
+    mlz:surface_ha 11.3 .
+
+mlz:unite_S2_B059 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B059 ;
+    mlz:surface_ha 8.7 .
+
+mlz:unite_S2_B060 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B060 ;
+    mlz:surface_ha 3.8 .
+
+mlz:unite_S2_B061 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B061 ;
+    mlz:surface_ha 4.2 .
+
+mlz:unite_S2_D05 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_D05 ;
+    mlz:surface_ha 6.0 .
+
+mlz:unite_S2_Z075 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_Z075 ;
+    mlz:surface_ha 19.2 .
+
+mlz:unite_S2_Z480 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_Z480 ;
+    mlz:surface_ha 5.5 .
+
+mlz:unite_S3_B031 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B031 ;
+    mlz:surface_ha 5.0 .
+
+mlz:unite_S3_B035 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B035 ;
+    mlz:surface_ha 15.3 .
+
+mlz:unite_S3_B036 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B036 ;
+    mlz:surface_ha 0.7 .
+
+mlz:unite_S3_B042 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B042 ;
+    mlz:surface_ha 3.8 .
+
+mlz:unite_S3_B045 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B045 ;
+    mlz:surface_ha 7.4 .
+
+mlz:unite_S3_B048 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B048 ;
+    mlz:surface_ha 1.5 .
+
+mlz:unite_S3_B051 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B051 ;
+    mlz:surface_ha 46.4 .
+
+mlz:unite_S3_B053 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B053 ;
+    mlz:surface_ha 5.0 .
+
+mlz:unite_S3_B056 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B056 ;
+    mlz:surface_ha 19.3 .
+
+mlz:unite_S3_B059 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B059 ;
+    mlz:surface_ha 3.4 .
+
+mlz:unite_S3_B060 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B060 ;
+    mlz:surface_ha 1.7 .
+
+mlz:unite_S3_B061 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B061 ;
+    mlz:surface_ha 9.2 .
+
+mlz:unite_S3_D05 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_D05 ;
+    mlz:surface_ha 10.9 .
+
+mlz:unite_S3_D21 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_D21 ;
+    mlz:surface_ha 14.4 .
+
+mlz:unite_S3_Z252 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_Z252 ;
+    mlz:surface_ha 18.8 .
+
+mlz:unite_S4_B008 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B008 ;
+    mlz:surface_ha 11.7 .
+
+mlz:unite_S4_B013 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B013 ;
+    mlz:surface_ha 19.7 .
+
+mlz:unite_S4_B014 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B014 ;
+    mlz:surface_ha 20.2 .
+
+mlz:unite_S4_B017 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B017 ;
+    mlz:surface_ha 5.8 .
+
+mlz:unite_S4_B020 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B020 ;
+    mlz:surface_ha 0.2 .
+
+mlz:unite_S4_B024 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B024 ;
+    mlz:surface_ha 2.7 .
+
+mlz:unite_S4_B031 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B031 ;
+    mlz:surface_ha 11.3 .
+
+mlz:unite_S4_B036 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B036 ;
+    mlz:surface_ha 8.1 .
+
+mlz:unite_S4_B053 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B053 ;
+    mlz:surface_ha 1.4 .
+
+mlz:unite_S4_B056 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B056 ;
+    mlz:surface_ha 4.0 .
+
+mlz:unite_S4_B059 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B059 ;
+    mlz:surface_ha 9.7 .
+
+mlz:unite_S4_B061 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B061 ;
+    mlz:surface_ha 2.0 .
+
+mlz:unite_S4_Z134 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_Z134 ;
+    mlz:surface_ha 5.4 .
+
+mlz:unite_S4_Z480 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_Z480 ;
+    mlz:surface_ha 7.9 .
+
+mlz:riziere_14 a mlz:Riziere ;
+    mlz:surface_ha 10.17 .
+
+mlz:riziere_24 a mlz:Riziere ;
+    mlz:surface_ha 1.83 .
+
+mlz:riziere_39 a mlz:Riziere ;
+    mlz:surface_ha 0.87 .
+
+mlz:riziere_57 a mlz:Riziere ;
+    mlz:surface_ha 0.12 .
+
+mlz:riziere_58 a mlz:Riziere ;
+    mlz:surface_ha 17.3 .
+
+mlz:riziere_7 a mlz:Riziere ;
+    mlz:surface_ha 2.52 .
+
+mlz:site_B061 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site B061"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746863.888840623 7920196.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B061_1 ;
+    mlz:aPourPosition mlz:sommet ;
+    mlz:aPourTerritoire mlz:territoire_B061 ;
+    mlz:aPourUsage mlz:indetermine ;
+    mlz:altitude_m 1303.4 ;
+    mlz:circularite 0.96 ;
+    mlz:controle mlz:vallee_13,
+        mlz:vallee_26 ;
+    mlz:deltaNDVIHumide 0.07 ;
+    mlz:deltaNDVISeche 0.02 ;
+    mlz:deltaVHSeche_dB -0.17 ;
+    mlz:deniveleRiziere_m 32.4 ;
+    mlz:diametreExterieur_m 62.5 ;
+    mlz:distanceRiziere_m 103.0 ;
+    mlz:distanceSourceProbable_m 340.95 ;
+    mlz:distanceTalweg_m 108.17 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, B_option_a)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "B061" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 14.61 ;
+    mlz:rizVue2km_ha 21.89 ;
+    mlz:signatureFosseNDVISeche -0.01 ;
+    mlz:tpi_m 7.9 ;
+    mlz:voit mlz:site_B031,
+        mlz:site_B042,
+        mlz:site_D05 .
+
+mlz:unite_S2_B008 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B008 ;
+    mlz:surface_ha 19.7 .
+
+mlz:unite_S2_B013 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B013 ;
+    mlz:surface_ha 8.8 .
+
+mlz:unite_S2_B020 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B020 ;
+    mlz:surface_ha 8.0 .
+
+mlz:unite_S2_B028 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B028 ;
+    mlz:surface_ha 14.6 .
+
+mlz:unite_S2_B041 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B041 ;
+    mlz:surface_ha 13.4 .
+
+mlz:unite_S2_B048 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B048 ;
+    mlz:surface_ha 6.1 .
+
+mlz:unite_S2_B049 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B049 ;
+    mlz:surface_ha 9.4 .
+
+mlz:unite_S2_B053 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B053 ;
+    mlz:surface_ha 13.7 .
+
+mlz:unite_S2_B055 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B055 ;
+    mlz:surface_ha 8.3 .
+
+mlz:unite_S2_B056 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B056 ;
+    mlz:surface_ha 9.2 .
+
+mlz:unite_S2_D04 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_D04 ;
+    mlz:surface_ha 11.8 .
+
+mlz:unite_S2_D21 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_D21 ;
+    mlz:surface_ha 7.0 .
+
+mlz:unite_S2_Z134 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_Z134 ;
+    mlz:surface_ha 13.5 .
+
+mlz:unite_S2_Z252 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_Z252 ;
+    mlz:surface_ha 13.8 .
+
+mlz:unite_S2_Z427 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_Z427 ;
+    mlz:surface_ha 16.8 .
+
+mlz:unite_S3_B014 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B014 ;
+    mlz:surface_ha 48.0 .
+
+mlz:unite_S3_B021 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B021 ;
+    mlz:surface_ha 49.8 .
+
+mlz:unite_S3_B049 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B049 ;
+    mlz:surface_ha 23.9 .
+
+mlz:unite_S3_B055 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B055 ;
+    mlz:surface_ha 93.8 .
+
+mlz:unite_S3_Z427 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_Z427 ;
+    mlz:surface_ha 23.9 .
+
+mlz:unite_S4_B018 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B018 ;
+    mlz:surface_ha 6.7 .
+
+mlz:unite_S4_B026 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B026 ;
+    mlz:surface_ha 11.2 .
+
+mlz:unite_S4_B028 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B028 ;
+    mlz:surface_ha 10.0 .
+
+mlz:unite_S4_B035 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B035 ;
+    mlz:surface_ha 46.2 .
+
+mlz:unite_S4_B042 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B042 ;
+    mlz:surface_ha 1.5 .
+
+mlz:unite_S4_B048 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B048 ;
+    mlz:surface_ha 4.4 .
+
+mlz:unite_S4_B049 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B049 ;
+    mlz:surface_ha 2.0 .
+
+mlz:unite_S4_B052 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B052 ;
+    mlz:surface_ha 13.8 .
+
+mlz:unite_S4_Z075 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_Z075 ;
+    mlz:surface_ha 9.3 .
+
+mlz:unite_S4_Z252 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_Z252 ;
+    mlz:surface_ha 5.3 .
+
+mlz:unite_S4_Z427 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_Z427 ;
+    mlz:surface_ha 7.2 .
+
+mlz:vallee_0 a mlz:Vallee ;
+    rdfs:label "vallée 0"@fr ;
+    mlz:estAdjacenteA mlz:vallee_32,
+        mlz:vallee_9 ;
+    mlz:surface_ha 34.7 .
+
+mlz:vallee_1 a mlz:Vallee ;
+    rdfs:label "vallée 1"@fr ;
+    mlz:estAdjacenteA mlz:vallee_24,
+        mlz:vallee_47 ;
+    mlz:surface_ha 25.0 .
+
+mlz:vallee_5 a mlz:Vallee ;
+    rdfs:label "vallée 5"@fr ;
+    mlz:estAdjacenteA mlz:vallee_20 ;
+    mlz:surface_ha 32.6 .
+
+mlz:enceinte_B003_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 122.5 .
+
+mlz:enceinte_B008_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 112.5 .
+
+mlz:enceinte_B013_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 142.5 .
+
+mlz:enceinte_B014_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 62.5 .
+
+mlz:enceinte_B017_1 a mlz:Enceinte ;
+    mlz:accoleeA mlz:enceinte_B017_2 ;
+    mlz:diametreExterieur_m 90.0 .
+
+mlz:enceinte_B018_2 a mlz:Enceinte ;
+    mlz:emboiteeDans mlz:enceinte_B018_1 .
+
+mlz:enceinte_B020_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 60.0 .
+
+mlz:enceinte_B021_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 105.0 .
+
+mlz:enceinte_B024_2 a mlz:Enceinte ;
+    mlz:emboiteeDans mlz:enceinte_B024_1 .
+
+mlz:enceinte_B026_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 155.0 .
+
+mlz:enceinte_B028_1 a mlz:Enceinte ;
+    mlz:accoleeA mlz:enceinte_B028_2 ;
+    mlz:diametreExterieur_m 45.0 .
+
+mlz:enceinte_B031_2 a mlz:Enceinte ;
+    mlz:emboiteeDans mlz:enceinte_B031_1 .
+
+mlz:enceinte_B035_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 50.0 .
+
+mlz:enceinte_B036_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 55.0 .
+
+mlz:enceinte_B041_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 80.0 .
+
+mlz:enceinte_B042_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 130.0 .
+
+mlz:enceinte_B045_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 37.5 .
+
+mlz:enceinte_B048_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 40.0 .
+
+mlz:enceinte_B049_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 52.5 .
+
+mlz:enceinte_B051_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 52.5 .
+
+mlz:enceinte_B052_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 127.5 .
+
+mlz:enceinte_B053_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 45.0 .
+
+mlz:enceinte_B055_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 35.0 .
+
+mlz:enceinte_B056_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 155.0 .
+
+mlz:enceinte_B059_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 57.5 .
+
+mlz:enceinte_B060_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 125.0 .
+
+mlz:enceinte_B061_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 62.5 .
+
+mlz:enceinte_D04_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 80.0 .
+
+mlz:enceinte_D05_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 52.5 .
+
+mlz:enceinte_D21_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 32.5 .
+
+mlz:enceinte_Z075_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 100.0 .
+
+mlz:enceinte_Z134_1 a mlz:Enceinte ;
+    mlz:accoleeA mlz:enceinte_Z134_2 ;
+    mlz:diametreExterieur_m 30.0 .
+
+mlz:enceinte_Z252_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 55.0 .
+
+mlz:enceinte_Z427_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 50.0 .
+
+mlz:enceinte_Z480_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 40.0 .
+
+mlz:riziere_20 a mlz:Riziere ;
+    mlz:surface_ha 0.2 .
+
+mlz:riziere_22 a mlz:Riziere ;
+    mlz:surface_ha 9.82 .
+
+mlz:riziere_23 a mlz:Riziere ;
+    mlz:surface_ha 8.98 .
+
+mlz:riziere_28 a mlz:Riziere ;
+    mlz:surface_ha 0.49 .
+
+mlz:riziere_30 a mlz:Riziere ;
+    mlz:surface_ha 2.63 .
+
+mlz:riziere_34 a mlz:Riziere ;
+    mlz:surface_ha 0.74 .
+
+mlz:riziere_35 a mlz:Riziere ;
+    mlz:surface_ha 7.62 .
+
+mlz:riziere_36 a mlz:Riziere ;
+    mlz:surface_ha 1.29 .
+
+mlz:riziere_41 a mlz:Riziere ;
+    mlz:surface_ha 7.06 .
+
+mlz:riziere_47 a mlz:Riziere ;
+    mlz:surface_ha 13.06 .
+
+mlz:riziere_6 a mlz:Riziere ;
+    mlz:surface_ha 13.87 .
+
+mlz:riziere_8 a mlz:Riziere ;
+    mlz:surface_ha 0.65 .
+
+mlz:site_B059 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site B059"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750325.888840623 7920507.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B059_1 ;
+    mlz:aPourPosition mlz:sommet ;
+    mlz:aPourTerritoire mlz:territoire_B059 ;
+    mlz:aPourUsage mlz:boise ;
+    mlz:altitude_m 1271.0 ;
+    mlz:controle mlz:vallee_11,
+        mlz:vallee_16,
+        mlz:vallee_23,
+        mlz:vallee_48 ;
+    mlz:deltaNDVIHumide 0.22 ;
+    mlz:deltaNDVISeche 0.16 ;
+    mlz:deltaVHSeche_dB 6.65 ;
+    mlz:deniveleRiziere_m 9.5 ;
+    mlz:diametreExterieur_m 57.5 ;
+    mlz:distanceRiziere_m 61.0 ;
+    mlz:distanceSourceProbable_m 430.7 ;
+    mlz:distanceTalweg_m 123.69 ;
+    mlz:estProcheDe mlz:site_Z480 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, B_option_a)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "B059" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 69.81 ;
+    mlz:rizVue2km_ha 24.29 ;
+    mlz:signatureFosseNDVISeche -0.06 ;
+    mlz:tpi_m 7.1 ;
+    mlz:voit mlz:site_B060,
+        mlz:site_Z480 .
+
+mlz:unite_S2_B017 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B017 ;
+    mlz:surface_ha 14.6 .
+
+mlz:unite_S2_B021 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B021 ;
+    mlz:surface_ha 12.2 .
+
+mlz:unite_S2_B031 a mlz:UniteS2 ;
+    mlz:faitPartieDe mlz:territoire_B031 ;
+    mlz:surface_ha 12.7 .
+
+mlz:unite_S3_Z134 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_Z134 ;
+    mlz:surface_ha 35.6 .
+
+mlz:unite_S3_Z480 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_Z480 ;
+    mlz:surface_ha 19.8 .
+
+mlz:unite_S4_B041 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B041 ;
+    mlz:surface_ha 34.6 .
+
+mlz:unite_S4_B045 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B045 ;
+    mlz:surface_ha 7.6 .
+
+mlz:unite_S4_B051 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B051 ;
+    mlz:surface_ha 21.5 .
+
+mlz:unite_S4_B060 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B060 ;
+    mlz:surface_ha 4.3 .
+
+mlz:vallee_24 a mlz:Vallee ;
+    rdfs:label "vallée 24"@fr ;
+    mlz:aPourRiziere mlz:riziere_24 ;
+    mlz:estAdjacenteA mlz:vallee_38,
+        mlz:vallee_47 ;
+    mlz:surface_ha 35.7 .
+
+mlz:vallee_28 a mlz:Vallee ;
+    rdfs:label "vallée 28"@fr ;
+    mlz:aPourRiziere mlz:riziere_28 ;
+    mlz:estAdjacenteA mlz:vallee_40,
+        mlz:vallee_47 ;
+    mlz:surface_ha 42.8 .
+
+mlz:vallee_37 a mlz:Vallee ;
+    rdfs:label "vallée 37"@fr ;
+    mlz:estAdjacenteA mlz:vallee_56 ;
+    mlz:surface_ha 35.8 .
+
+mlz:vallee_38 a mlz:Vallee ;
+    rdfs:label "vallée 38"@fr ;
+    mlz:estAdjacenteA mlz:vallee_47 ;
+    mlz:surface_ha 33.5 .
+
+mlz:vallee_39 a mlz:Vallee ;
+    rdfs:label "vallée 39"@fr ;
+    mlz:aPourRiziere mlz:riziere_39 ;
+    mlz:estAdjacenteA mlz:vallee_46 ;
+    mlz:surface_ha 33.1 .
+
+mlz:vallee_51 a mlz:Vallee ;
+    rdfs:label "vallée 51"@fr ;
+    mlz:estAdjacenteA mlz:vallee_56,
+        mlz:vallee_57 ;
+    mlz:surface_ha 32.6 .
+
+mlz:vallee_8 a mlz:Vallee ;
+    rdfs:label "vallée 8"@fr ;
+    mlz:aPourRiziere mlz:riziere_8 ;
+    mlz:estAdjacenteA mlz:vallee_29,
+        mlz:vallee_52,
+        mlz:vallee_59 ;
+    mlz:surface_ha 28.0 .
+
+mlz:enceinte_B017_2 a mlz:Enceinte .
+
+mlz:enceinte_B018_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 135.0 .
+
+mlz:enceinte_B024_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 115.0 .
+
+mlz:enceinte_B028_2 a mlz:Enceinte .
+
+mlz:enceinte_B031_1 a mlz:Enceinte ;
+    mlz:diametreExterieur_m 165.0 .
+
+mlz:enceinte_Z134_2 a mlz:Enceinte .
+
+mlz:riziere_10 a mlz:Riziere ;
+    mlz:surface_ha 4.17 .
+
+mlz:riziere_16 a mlz:Riziere ;
+    mlz:surface_ha 4.16 .
+
+mlz:riziere_19 a mlz:Riziere ;
+    mlz:surface_ha 6.63 .
+
+mlz:riziere_21 a mlz:Riziere ;
+    mlz:surface_ha 1.36 .
+
+mlz:riziere_26 a mlz:Riziere ;
+    mlz:surface_ha 4.0 .
+
+mlz:riziere_29 a mlz:Riziere ;
+    mlz:surface_ha 1.54 .
+
+mlz:riziere_3 a mlz:Riziere ;
+    mlz:surface_ha 14.36 .
+
+mlz:riziere_4 a mlz:Riziere ;
+    mlz:surface_ha 3.85 .
+
+mlz:riziere_42 a mlz:Riziere ;
+    mlz:surface_ha 1.87 .
+
+mlz:riziere_43 a mlz:Riziere ;
+    mlz:surface_ha 12.44 .
+
+mlz:riziere_54 a mlz:Riziere ;
+    mlz:surface_ha 3.77 .
+
+mlz:unite_S3_B013 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B013 ;
+    mlz:surface_ha 18.4 .
+
+mlz:unite_S3_B020 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B020 ;
+    mlz:surface_ha 22.0 .
+
+mlz:unite_S3_B041 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B041 ;
+    mlz:surface_ha 77.0 .
+
+mlz:unite_S3_D04 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_D04 ;
+    mlz:surface_ha 106.7 .
+
+mlz:unite_S4_B055 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B055 ;
+    mlz:surface_ha 57.1 .
+
+mlz:unite_S4_D21 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_D21 ;
+    mlz:surface_ha 25.6 .
+
+mlz:vallee_20 a mlz:Vallee ;
+    rdfs:label "vallée 20"@fr ;
+    mlz:aPourRiziere mlz:riziere_20 ;
+    mlz:estAdjacenteA mlz:vallee_46,
+        mlz:vallee_50 ;
+    mlz:surface_ha 64.5 .
+
+mlz:vallee_30 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 30"@fr ;
+    mlz:aPourRiziere mlz:riziere_30 ;
+    mlz:estAdjacenteA mlz:vallee_32,
+        mlz:vallee_33,
+        mlz:vallee_42,
+        mlz:vallee_50,
+        mlz:vallee_57 ;
+    mlz:surface_ha 31.1 .
+
+mlz:vallee_36 a mlz:Vallee ;
+    rdfs:label "vallée 36"@fr ;
+    mlz:aPourRiziere mlz:riziere_36 ;
+    mlz:estAdjacenteA mlz:vallee_45,
+        mlz:vallee_59 ;
+    mlz:surface_ha 30.5 .
+
+mlz:vallee_44 a mlz:Vallee ;
+    rdfs:label "vallée 44"@fr ;
+    mlz:surface_ha 44.8 .
+
+mlz:vallee_7 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 7"@fr ;
+    mlz:aPourRiziere mlz:riziere_7 ;
+    mlz:estAdjacenteA mlz:vallee_11,
+        mlz:vallee_23 ;
+    mlz:surface_ha 29.4 .
+
+mlz:riziere_15 a mlz:Riziere ;
+    mlz:surface_ha 1.03 .
+
+mlz:riziere_17 a mlz:Riziere ;
+    mlz:surface_ha 3.2 .
+
+mlz:riziere_18 a mlz:Riziere ;
+    mlz:surface_ha 0.92 .
+
+mlz:riziere_2 a mlz:Riziere ;
+    mlz:surface_ha 23.2 .
+
+mlz:riziere_25 a mlz:Riziere ;
+    mlz:surface_ha 34.42 .
+
+mlz:riziere_27 a mlz:Riziere ;
+    mlz:surface_ha 22.08 .
+
+mlz:riziere_50 a mlz:Riziere ;
+    mlz:surface_ha 0.38 .
+
+mlz:riziere_55 a mlz:Riziere ;
+    mlz:surface_ha 10.18 .
+
+mlz:site_B014 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site B014"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746935.888840623 7924391.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B014_1 ;
+    mlz:aPourPosition mlz:sommet ;
+    mlz:aPourTerritoire mlz:territoire_B014 ;
+    mlz:aPourUsage mlz:herbe ;
+    mlz:altitude_m 1287.8 ;
+    mlz:circularite 0.92 ;
+    mlz:controle mlz:vallee_31,
+        mlz:vallee_59 ;
+    mlz:deltaNDVIHumide 0.14 ;
+    mlz:deltaNDVISeche 0.07 ;
+    mlz:deltaVHSeche_dB 2.96 ;
+    mlz:deniveleRiziere_m -6.1 ;
+    mlz:diametreExterieur_m 62.5 ;
+    mlz:distanceRiziere_m 139.0 ;
+    mlz:distanceSourceProbable_m 299.82 ;
+    mlz:distanceTalweg_m 276.59 ;
+    mlz:domine mlz:vallee_32,
+        mlz:vallee_41 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, B_planche_4)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "B014" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 40.97 ;
+    mlz:rizVue2km_ha 27.17 ;
+    mlz:signatureFosseNDVISeche -0.02 ;
+    mlz:tpi_m 14.1 ;
+    mlz:voit mlz:site_B003,
+        mlz:site_B013 .
+
+mlz:site_B036 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site B036"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747948.888840623 7921914.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B036_1 ;
+    mlz:aPourPosition mlz:replat ;
+    mlz:aPourTerritoire mlz:territoire_B036 ;
+    mlz:aPourUsage mlz:boise ;
+    mlz:altitude_m 1261.0 ;
+    mlz:circularite 0.93 ;
+    mlz:controle mlz:vallee_11,
+        mlz:vallee_19,
+        mlz:vallee_2,
+        mlz:vallee_35,
+        mlz:vallee_45 ;
+    mlz:deltaNDVIHumide 0.12 ;
+    mlz:deltaNDVISeche 0.06 ;
+    mlz:deltaVHSeche_dB 2.69 ;
+    mlz:deniveleRiziere_m 0.0 ;
+    mlz:diametreExterieur_m 55.0 ;
+    mlz:distanceRiziere_m 14.0 ;
+    mlz:distanceSourceProbable_m 190.24 ;
+    mlz:distanceTalweg_m 228.47 ;
+    mlz:domine mlz:vallee_10,
+        mlz:vallee_13,
+        mlz:vallee_53 ;
+    mlz:estProcheDe mlz:site_D21 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, B_option_a)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "B036" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 126.37 ;
+    mlz:rizVue2km_ha 104.88 ;
+    mlz:signatureFosseNDVISeche -0.01 ;
+    mlz:tpi_m 3.9 ;
+    mlz:voit mlz:site_B031,
+        mlz:site_B035,
+        mlz:site_B041,
+        mlz:site_B049,
+        mlz:site_B052,
+        mlz:site_D21,
+        mlz:site_Z252 .
+
+mlz:site_B048 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site B048"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746668.888840623 7921097.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B048_1 ;
+    mlz:aPourPosition mlz:replat ;
+    mlz:aPourTerritoire mlz:territoire_B048 ;
+    mlz:aPourUsage mlz:indetermine ;
+    mlz:altitude_m 1275.2 ;
+    mlz:controle mlz:vallee_13,
+        mlz:vallee_26 ;
+    mlz:deltaNDVIHumide -0.07 ;
+    mlz:deltaNDVISeche 0.01 ;
+    mlz:deltaVHSeche_dB 0.99 ;
+    mlz:deniveleRiziere_m 8.2 ;
+    mlz:diametreExterieur_m 40.0 ;
+    mlz:distanceRiziere_m 152.0 ;
+    mlz:distanceSourceProbable_m 218.31 ;
+    mlz:distanceTalweg_m 258.07 ;
+    mlz:domine mlz:vallee_10,
+        mlz:vallee_11 ;
+    mlz:estProcheDe mlz:site_B053,
+        mlz:site_D05 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, B_option_a)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "B048" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 50.7 ;
+    mlz:rizVue2km_ha 48.11 ;
+    mlz:signatureFosseNDVISeche 0.01 ;
+    mlz:tpi_m 4.0 ;
+    mlz:voit mlz:site_B021,
+        mlz:site_B042,
+        mlz:site_B056,
+        mlz:site_D05 .
+
+mlz:site_B060 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site B060"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750917.888840623 7920324.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B060_1 ;
+    mlz:aPourPosition mlz:sommet ;
+    mlz:aPourTerritoire mlz:territoire_B060 ;
+    mlz:aPourUsage mlz:herbe ;
+    mlz:altitude_m 1289.3 ;
+    mlz:controle mlz:vallee_11,
+        mlz:vallee_23,
+        mlz:vallee_48,
+        mlz:vallee_7 ;
+    mlz:deltaNDVIHumide 0.07 ;
+    mlz:deltaNDVISeche 0.01 ;
+    mlz:deltaVHSeche_dB -1.84 ;
+    mlz:deniveleRiziere_m -0.1 ;
+    mlz:diametreExterieur_m 125.0 ;
+    mlz:distanceRiziere_m 36.0 ;
+    mlz:distanceSourceProbable_m 168.54 ;
+    mlz:distanceTalweg_m 342.05 ;
+    mlz:domine mlz:vallee_16,
+        mlz:vallee_54,
+        mlz:vallee_58 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, B_option_a)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "B060" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 49.04 ;
+    mlz:rizVue2km_ha 38.4 ;
+    mlz:signatureFosseNDVISeche 0.02 ;
+    mlz:tpi_m 10.5 ;
+    mlz:voit mlz:site_B049,
+        mlz:site_Z480 .
+
+mlz:unite_S1_D05 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_D05 ;
+    mlz:surface_ha 77.8 .
+
+mlz:unite_S3_B017 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B017 ;
+    mlz:surface_ha 135.1 .
+
+mlz:unite_S4_D05 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_D05 ;
+    mlz:surface_ha 31.3 .
+
+mlz:vallee_21 a mlz:Vallee ;
+    rdfs:label "vallée 21"@fr ;
+    mlz:aPourRiziere mlz:riziere_21 ;
+    mlz:estAdjacenteA mlz:vallee_31,
+        mlz:vallee_32 ;
+    mlz:surface_ha 25.8 .
+
+mlz:riziere_33 a mlz:Riziere ;
+    mlz:surface_ha 6.65 .
+
+mlz:riziere_45 a mlz:Riziere ;
+    mlz:surface_ha 11.52 .
+
+mlz:riziere_48 a mlz:Riziere ;
+    mlz:surface_ha 20.94 .
+
+mlz:riziere_49 a mlz:Riziere ;
+    mlz:surface_ha 9.99 .
+
+mlz:riziere_52 a mlz:Riziere ;
+    mlz:surface_ha 13.96 .
+
+mlz:riziere_9 a mlz:Riziere ;
+    mlz:surface_ha 4.79 .
+
+mlz:site_B020 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site B020"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746863.888840623 7923527.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B020_1 ;
+    mlz:aPourPosition mlz:sommet ;
+    mlz:aPourTerritoire mlz:territoire_B020 ;
+    mlz:aPourUsage mlz:cultive ;
+    mlz:altitude_m 1315.5 ;
+    mlz:circularite 0.91 ;
+    mlz:controle mlz:vallee_52 ;
+    mlz:deltaNDVIHumide -0.04 ;
+    mlz:deltaNDVISeche -0.0 ;
+    mlz:deltaVHSeche_dB 1.97 ;
+    mlz:deniveleRiziere_m 1.0 ;
+    mlz:diametreExterieur_m 60.0 ;
+    mlz:distanceRiziere_m 160.0 ;
+    mlz:distanceSourceProbable_m 188.91 ;
+    mlz:distanceTalweg_m 531.6 ;
+    mlz:domine mlz:vallee_11,
+        mlz:vallee_14,
+        mlz:vallee_25,
+        mlz:vallee_3,
+        mlz:vallee_31,
+        mlz:vallee_32,
+        mlz:vallee_40,
+        mlz:vallee_43,
+        mlz:vallee_6 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, B_option_a)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "B020" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 13.54 ;
+    mlz:rizVue2km_ha 130.02 ;
+    mlz:signatureFosseNDVISeche 0.01 ;
+    mlz:tpi_m 21.1 ;
+    mlz:voit mlz:site_B003,
+        mlz:site_B013,
+        mlz:site_B021,
+        mlz:site_B024,
+        mlz:site_B026,
+        mlz:site_B051,
+        mlz:site_B056,
+        mlz:site_Z427 .
+
+mlz:site_B055 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site B055"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750216.888840623 7920887.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B055_1 ;
+    mlz:aPourPosition mlz:sommet ;
+    mlz:aPourTerritoire mlz:territoire_B055 ;
+    mlz:aPourUsage mlz:herbe ;
+    mlz:altitude_m 1269.2 ;
+    mlz:controle mlz:vallee_11,
+        mlz:vallee_16,
+        mlz:vallee_23,
+        mlz:vallee_48,
+        mlz:vallee_58,
+        mlz:vallee_7 ;
+    mlz:deltaNDVIHumide -0.06 ;
+    mlz:deltaNDVISeche -0.02 ;
+    mlz:deltaVHSeche_dB -1.06 ;
+    mlz:deniveleRiziere_m -0.1 ;
+    mlz:diametreExterieur_m 35.0 ;
+    mlz:distanceRiziere_m 67.0 ;
+    mlz:distanceSourceProbable_m 318.68 ;
+    mlz:distanceTalweg_m 123.69 ;
+    mlz:domine mlz:vallee_12,
+        mlz:vallee_4,
+        mlz:vallee_49 ;
+    mlz:estProcheDe mlz:site_B059,
+        mlz:site_Z480 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, B_option_a)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "B055" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 88.29 ;
+    mlz:rizVue2km_ha 59.03 ;
+    mlz:signatureFosseNDVISeche 0.01 ;
+    mlz:tpi_m 9.6 ;
+    mlz:voit mlz:site_B049,
+        mlz:site_B059,
+        mlz:site_B060,
+        mlz:site_Z252,
+        mlz:site_Z480 .
+
+mlz:territoire_B003 a mlz:Territoire ;
+    mlz:surface_ha 277.29 .
+
+mlz:territoire_B008 a mlz:Territoire ;
+    mlz:surface_ha 142.11 .
+
+mlz:territoire_B013 a mlz:Territoire ;
+    mlz:surface_ha 71.1 .
+
+mlz:territoire_B014 a mlz:Territoire ;
+    mlz:surface_ha 115.2 .
+
+mlz:territoire_B017 a mlz:Territoire ;
+    mlz:surface_ha 193.32 .
+
+mlz:territoire_B018 a mlz:Territoire ;
+    mlz:surface_ha 165.51 .
+
+mlz:territoire_B020 a mlz:Territoire ;
+    mlz:surface_ha 56.97 .
+
+mlz:territoire_B021 a mlz:Territoire ;
+    mlz:surface_ha 275.04 .
+
+mlz:territoire_B024 a mlz:Territoire ;
+    mlz:surface_ha 110.16 .
+
+mlz:territoire_B026 a mlz:Territoire ;
+    mlz:surface_ha 107.64 .
+
+mlz:territoire_B028 a mlz:Territoire ;
+    mlz:surface_ha 142.11 .
+
+mlz:territoire_B031 a mlz:Territoire ;
+    mlz:surface_ha 57.96 .
+
+mlz:territoire_B035 a mlz:Territoire ;
+    mlz:surface_ha 80.55 .
+
+mlz:territoire_B036 a mlz:Territoire ;
+    mlz:surface_ha 20.88 .
+
+mlz:territoire_B041 a mlz:Territoire ;
+    mlz:surface_ha 135.72 .
+
+mlz:territoire_B042 a mlz:Territoire ;
+    mlz:surface_ha 36.63 .
+
+mlz:territoire_B045 a mlz:Territoire ;
+    mlz:surface_ha 36.9 .
+
+mlz:territoire_B048 a mlz:Territoire ;
+    mlz:surface_ha 21.24 .
+
+mlz:territoire_B049 a mlz:Territoire ;
+    mlz:surface_ha 82.44 .
+
+mlz:territoire_B051 a mlz:Territoire ;
+    mlz:surface_ha 183.42 .
+
+mlz:territoire_B052 a mlz:Territoire ;
+    mlz:surface_ha 95.58 .
+
+mlz:territoire_B053 a mlz:Territoire ;
+    mlz:surface_ha 31.68 .
+
+mlz:territoire_B055 a mlz:Territoire ;
+    mlz:surface_ha 178.65 .
+
+mlz:territoire_B056 a mlz:Territoire ;
+    mlz:surface_ha 54.9 .
+
+mlz:territoire_B059 a mlz:Territoire ;
+    mlz:surface_ha 23.94 .
+
+mlz:territoire_B060 a mlz:Territoire ;
+    mlz:surface_ha 28.8 .
+
+mlz:territoire_B061 a mlz:Territoire ;
+    mlz:surface_ha 29.61 .
+
+mlz:territoire_D04 a mlz:Territoire ;
+    mlz:surface_ha 325.35 .
+
+mlz:territoire_D05 a mlz:Territoire ;
+    mlz:surface_ha 126.09 .
+
+mlz:territoire_D21 a mlz:Territoire ;
+    mlz:surface_ha 47.52 .
+
+mlz:territoire_Z075 a mlz:Territoire ;
+    mlz:surface_ha 153.36 .
+
+mlz:territoire_Z134 a mlz:Territoire ;
+    mlz:surface_ha 54.9 .
+
+mlz:territoire_Z252 a mlz:Territoire ;
+    mlz:surface_ha 38.34 .
+
+mlz:territoire_Z427 a mlz:Territoire ;
+    mlz:surface_ha 64.8 .
+
+mlz:territoire_Z480 a mlz:Territoire ;
+    mlz:surface_ha 34.29 .
+
+mlz:unite_S1_B051 a mlz:UniteS1 ;
+    mlz:faitPartieDe mlz:territoire_B051 ;
+    mlz:surface_ha 107.1 .
+
+mlz:unite_S3_B052 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B052 ;
+    mlz:surface_ha 51.8 .
+
+mlz:unite_S4_B003 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B003 ;
+    mlz:surface_ha 51.8 .
+
+mlz:vallee_15 a mlz:Vallee ;
+    rdfs:label "vallée 15"@fr ;
+    mlz:aPourRiziere mlz:riziere_15 ;
+    mlz:estAdjacenteA mlz:vallee_31,
+        mlz:vallee_45 ;
+    mlz:surface_ha 26.2 .
+
+mlz:vallee_17 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 17"@fr ;
+    mlz:aPourRiziere mlz:riziere_17 ;
+    mlz:estAdjacenteA mlz:vallee_21,
+        mlz:vallee_31,
+        mlz:vallee_32,
+        mlz:vallee_55 ;
+    mlz:surface_ha 69.8 .
+
+mlz:vallee_18 a mlz:Vallee ;
+    rdfs:label "vallée 18"@fr ;
+    mlz:aPourRiziere mlz:riziere_18 ;
+    mlz:estAdjacenteA mlz:vallee_32,
+        mlz:vallee_55 ;
+    mlz:surface_ha 25.6 .
+
+mlz:vallee_29 a mlz:Vallee ;
+    rdfs:label "vallée 29"@fr ;
+    mlz:aPourRiziere mlz:riziere_29 ;
+    mlz:estAdjacenteA mlz:vallee_32,
+        mlz:vallee_34,
+        mlz:vallee_52,
+        mlz:vallee_59 ;
+    mlz:surface_ha 27.4 .
+
+mlz:vallee_4 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 4"@fr ;
+    mlz:aPourRiziere mlz:riziere_4 ;
+    mlz:estAdjacenteA mlz:vallee_49,
+        mlz:vallee_58,
+        mlz:vallee_9 ;
+    mlz:surface_ha 38.4 .
+
+mlz:vallee_42 a mlz:Vallee ;
+    rdfs:label "vallée 42"@fr ;
+    mlz:aPourRiziere mlz:riziere_42 ;
+    mlz:estAdjacenteA mlz:vallee_46,
+        mlz:vallee_50 ;
+    mlz:surface_ha 29.1 .
+
+mlz:vallee_56 a mlz:Vallee ;
+    rdfs:label "vallée 56"@fr ;
+    mlz:surface_ha 37.6 .
+
+mlz:vallee_57 a mlz:Vallee ;
+    rdfs:label "vallée 57"@fr ;
+    mlz:aPourRiziere mlz:riziere_57 ;
+    mlz:surface_ha 39.6 .
+
+mlz:riziere_46 a mlz:Riziere ;
+    mlz:surface_ha 6.4 .
+
+mlz:riziere_59 a mlz:Riziere ;
+    mlz:surface_ha 8.63 .
+
+mlz:site_B056 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site B056"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746086.888840623 7920748.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B056_1 ;
+    mlz:aPourPosition mlz:sommet ;
+    mlz:aPourTerritoire mlz:territoire_B056 ;
+    mlz:aPourUsage mlz:herbe ;
+    mlz:altitude_m 1287.6 ;
+    mlz:circularite 0.98 ;
+    mlz:controle mlz:vallee_40,
+        mlz:vallee_47 ;
+    mlz:deltaNDVIHumide 0.09 ;
+    mlz:deltaNDVISeche 0.05 ;
+    mlz:deltaVHSeche_dB 2.07 ;
+    mlz:deniveleRiziere_m 0.5 ;
+    mlz:diametreExterieur_m 155.0 ;
+    mlz:distanceRiziere_m 61.0 ;
+    mlz:distanceSourceProbable_m 222.85 ;
+    mlz:distanceTalweg_m 268.33 ;
+    mlz:domine mlz:vallee_11,
+        mlz:vallee_13,
+        mlz:vallee_32,
+        mlz:vallee_43 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, B_option_a)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "B056" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 31.73 ;
+    mlz:rizVue2km_ha 44.95 ;
+    mlz:signatureFosseNDVISeche -0.01 ;
+    mlz:tpi_m 14.2 ;
+    mlz:voit mlz:site_B021,
+        mlz:site_B042,
+        mlz:site_B051,
+        mlz:site_B053,
+        mlz:site_D05 .
+
+mlz:site_Z134 a mlz:SiteAFosses,
+        mlz:SiteAccole ;
+    rdfs:label "site Z134"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750790.888840623 7924688.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_Z134_1,
+        mlz:enceinte_Z134_2 ;
+    mlz:aPourPosition mlz:versant ;
+    mlz:aPourTerritoire mlz:territoire_Z134 ;
+    mlz:aPourUsage mlz:indetermine ;
+    mlz:altitude_m 1311.5 ;
+    mlz:circularite 0.88 ;
+    mlz:controle mlz:vallee_32 ;
+    mlz:deltaNDVIHumide 0.08 ;
+    mlz:deltaNDVISeche 0.05 ;
+    mlz:deltaVHSeche_dB 2.72 ;
+    mlz:deniveleRiziere_m 33.5 ;
+    mlz:diametreExterieur_m 30.0 ;
+    mlz:distanceRiziere_m 130.0 ;
+    mlz:distanceSourceProbable_m 206.78 ;
+    mlz:distanceTalweg_m 150.0 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, Z_planche_4)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "indéterminé : site de versant, ni type 1 ni type 2 de Gadal" ;
+    mlz:identifiant "Z134" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 14.27 ;
+    mlz:rizVue2km_ha 5.75 ;
+    mlz:signatureFosseNDVISeche -0.01 ;
+    mlz:tpi_m -3.9 .
+
+mlz:unite_S3_B008 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B008 ;
+    mlz:surface_ha 110.5 .
+
+mlz:unite_S3_B024 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B024 ;
+    mlz:surface_ha 55.1 .
+
+mlz:unite_S3_B026 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B026 ;
+    mlz:surface_ha 44.2 .
+
+mlz:unite_S3_Z075 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_Z075 ;
+    mlz:surface_ha 124.1 .
+
+mlz:vallee_14 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 14"@fr ;
+    mlz:aPourRiziere mlz:riziere_14 ;
+    mlz:estAdjacenteA mlz:vallee_27,
+        mlz:vallee_32 ;
+    mlz:surface_ha 46.0 .
+
+mlz:vallee_22 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 22"@fr ;
+    mlz:aPourRiziere mlz:riziere_22 ;
+    mlz:estAdjacenteA mlz:vallee_31,
+        mlz:vallee_32,
+        mlz:vallee_34 ;
+    mlz:surface_ha 29.5 .
+
+mlz:vallee_34 a mlz:Vallee ;
+    rdfs:label "vallée 34"@fr ;
+    mlz:aPourRiziere mlz:riziere_34 ;
+    mlz:estAdjacenteA mlz:vallee_59 ;
+    mlz:surface_ha 30.6 .
+
+mlz:vallee_6 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 6"@fr ;
+    mlz:aPourRiziere mlz:riziere_6 ;
+    mlz:estAdjacenteA mlz:vallee_14,
+        mlz:vallee_32 ;
+    mlz:surface_ha 41.8 .
+
+mlz:riziere_13 a mlz:Riziere ;
+    mlz:surface_ha 28.36 .
+
+mlz:riziere_31 a mlz:Riziere ;
+    mlz:surface_ha 37.8 .
+
+mlz:riziere_53 a mlz:Riziere ;
+    mlz:surface_ha 18.71 .
+
+mlz:site_B008 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site B008"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750120.888840623 7925139.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B008_1 ;
+    mlz:aPourPosition mlz:replat ;
+    mlz:aPourTerritoire mlz:territoire_B008 ;
+    mlz:aPourUsage mlz:herbe ;
+    mlz:altitude_m 1296.4 ;
+    mlz:controle mlz:vallee_32,
+        mlz:vallee_46,
+        mlz:vallee_55 ;
+    mlz:deltaNDVIHumide 0.04 ;
+    mlz:deltaNDVISeche 0.05 ;
+    mlz:deltaVHSeche_dB 1.68 ;
+    mlz:deniveleRiziere_m -2.3 ;
+    mlz:diametreExterieur_m 112.5 ;
+    mlz:distanceRiziere_m 45.0 ;
+    mlz:distanceSourceProbable_m 200.7 ;
+    mlz:distanceTalweg_m 84.85 ;
+    mlz:estProcheDe mlz:site_Z075 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, B_option_a)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "B008" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 26.77 ;
+    mlz:rizVue2km_ha 15.91 ;
+    mlz:signatureFosseNDVISeche -0.04 ;
+    mlz:tpi_m 3.6 ;
+    mlz:voit mlz:site_B017,
+        mlz:site_B018,
+        mlz:site_Z075 .
+
+mlz:site_B017 a mlz:SiteAFosses,
+        mlz:SiteAccole ;
+    rdfs:label "site B017"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749430.888840623 7923948.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B017_1,
+        mlz:enceinte_B017_2 ;
+    mlz:aPourPosition mlz:sommet ;
+    mlz:aPourTerritoire mlz:territoire_B017 ;
+    mlz:aPourUsage mlz:indetermine ;
+    mlz:altitude_m 1346.3 ;
+    mlz:controle mlz:vallee_55 ;
+    mlz:deltaNDVIHumide 0.13 ;
+    mlz:deltaNDVISeche 0.04 ;
+    mlz:deltaVHSeche_dB -2.36 ;
+    mlz:deniveleRiziere_m 46.5 ;
+    mlz:diametreExterieur_m 90.0 ;
+    mlz:distanceRiziere_m 210.0 ;
+    mlz:distanceSourceProbable_m 152.09 ;
+    mlz:distanceTalweg_m 494.77 ;
+    mlz:domine mlz:vallee_32,
+        mlz:vallee_46 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, B_option_a)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "B017" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 11.3 ;
+    mlz:rizVue2km_ha 10.32 ;
+    mlz:signatureFosseNDVISeche -0.01 ;
+    mlz:tpi_m 14.7 ;
+    mlz:voit mlz:site_B013,
+        mlz:site_B014,
+        mlz:site_B018,
+        mlz:site_B020,
+        mlz:site_B024,
+        mlz:site_B026,
+        mlz:site_Z075,
+        mlz:site_Z134 .
+
+mlz:site_B035 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site B035"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747760.888840623 7921928.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B035_1 ;
+    mlz:aPourPosition mlz:sommet ;
+    mlz:aPourTerritoire mlz:territoire_B035 ;
+    mlz:aPourUsage mlz:cultive ;
+    mlz:altitude_m 1262.3 ;
+    mlz:circularite 0.96 ;
+    mlz:controle mlz:vallee_11,
+        mlz:vallee_19,
+        mlz:vallee_2,
+        mlz:vallee_35,
+        mlz:vallee_45 ;
+    mlz:deltaNDVIHumide -0.03 ;
+    mlz:deltaNDVISeche 0.03 ;
+    mlz:deltaVHSeche_dB 1.11 ;
+    mlz:deniveleRiziere_m 1.0 ;
+    mlz:diametreExterieur_m 50.0 ;
+    mlz:distanceRiziere_m 64.0 ;
+    mlz:distanceSourceProbable_m 141.82 ;
+    mlz:distanceTalweg_m 241.87 ;
+    mlz:domine mlz:vallee_10,
+        mlz:vallee_13,
+        mlz:vallee_43,
+        mlz:vallee_53 ;
+    mlz:estProcheDe mlz:site_B036,
+        mlz:site_D21 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, B_planche_4)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "B035" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 140.76 ;
+    mlz:rizVue2km_ha 117.38 ;
+    mlz:signatureFosseNDVISeche 0.02 ;
+    mlz:tpi_m 5.3 ;
+    mlz:voit mlz:site_B041,
+        mlz:site_B045,
+        mlz:site_B052,
+        mlz:site_D21,
+        mlz:site_Z252,
+        mlz:site_Z427 .
+
+mlz:site_B053 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site B053"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746556.888840623 7920874.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B053_1 ;
+    mlz:aPourPosition mlz:replat ;
+    mlz:aPourTerritoire mlz:territoire_B053 ;
+    mlz:aPourUsage mlz:cultive ;
+    mlz:altitude_m 1281.5 ;
+    mlz:circularite 0.98 ;
+    mlz:controle mlz:vallee_13,
+        mlz:vallee_40 ;
+    mlz:deltaNDVIHumide -0.01 ;
+    mlz:deltaNDVISeche -0.01 ;
+    mlz:deltaVHSeche_dB -0.05 ;
+    mlz:deniveleRiziere_m 11.6 ;
+    mlz:diametreExterieur_m 45.0 ;
+    mlz:distanceRiziere_m 78.0 ;
+    mlz:distanceSourceProbable_m 234.01 ;
+    mlz:distanceTalweg_m 241.87 ;
+    mlz:domine mlz:vallee_11 ;
+    mlz:estProcheDe mlz:site_B056 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, B_planche_4)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "B053" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 37.37 ;
+    mlz:rizVue2km_ha 29.47 ;
+    mlz:signatureFosseNDVISeche 0.01 ;
+    mlz:tpi_m 4.6 ;
+    mlz:voit mlz:site_Z252 .
+
+mlz:site_Z480 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site Z480"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750246.888840623 7920586.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_Z480_1 ;
+    mlz:aPourPosition mlz:sommet ;
+    mlz:aPourTerritoire mlz:territoire_Z480 ;
+    mlz:aPourUsage mlz:herbe ;
+    mlz:altitude_m 1269.2 ;
+    mlz:controle mlz:vallee_11,
+        mlz:vallee_16,
+        mlz:vallee_23,
+        mlz:vallee_48 ;
+    mlz:deltaNDVIHumide 0.06 ;
+    mlz:deltaNDVISeche 0.02 ;
+    mlz:deltaVHSeche_dB -0.26 ;
+    mlz:deniveleRiziere_m 1.5 ;
+    mlz:diametreExterieur_m 40.0 ;
+    mlz:distanceRiziere_m 36.0 ;
+    mlz:distanceSourceProbable_m 437.62 ;
+    mlz:distanceTalweg_m 120.0 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, Z_planche_4)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "Z480" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 74.12 ;
+    mlz:rizVue2km_ha 24.79 ;
+    mlz:signatureFosseNDVISeche -0.02 ;
+    mlz:tpi_m 6.1 ;
+    mlz:voit mlz:site_Z252 .
+
+mlz:unite_S3_B028 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B028 ;
+    mlz:surface_ha 106.3 .
+
+mlz:vallee_27 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 27"@fr ;
+    mlz:aPourRiziere mlz:riziere_27 ;
+    mlz:estAdjacenteA mlz:vallee_32,
+        mlz:vallee_41 ;
+    mlz:surface_ha 95.9 .
+
+mlz:vallee_3 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 3"@fr ;
+    mlz:aPourRiziere mlz:riziere_3 ;
+    mlz:estAdjacenteA mlz:vallee_22,
+        mlz:vallee_29,
+        mlz:vallee_32,
+        mlz:vallee_34 ;
+    mlz:surface_ha 26.6 .
+
+mlz:vallee_54 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 54"@fr ;
+    mlz:aPourRiziere mlz:riziere_54 ;
+    mlz:surface_ha 48.6 .
+
+mlz:riziere_12 a mlz:Riziere ;
+    mlz:surface_ha 12.18 .
+
+mlz:site_B031 a mlz:SiteAFosses,
+        mlz:SiteEmboite ;
+    rdfs:label "site B031"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748608.888840623 7922408.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B031_1,
+        mlz:enceinte_B031_2 ;
+    mlz:aPourPosition mlz:sommet ;
+    mlz:aPourTerritoire mlz:territoire_B031 ;
+    mlz:aPourUsage mlz:boise ;
+    mlz:altitude_m 1280.4 ;
+    mlz:controle mlz:vallee_11,
+        mlz:vallee_19,
+        mlz:vallee_2,
+        mlz:vallee_45 ;
+    mlz:deltaNDVIHumide 0.29 ;
+    mlz:deltaNDVISeche 0.19 ;
+    mlz:deltaVHSeche_dB 3.15 ;
+    mlz:deniveleRiziere_m -1.7 ;
+    mlz:diametreExterieur_m 165.0 ;
+    mlz:distanceRiziere_m 78.0 ;
+    mlz:distanceSourceProbable_m 235.74 ;
+    mlz:distanceTalweg_m 216.33 ;
+    mlz:domine mlz:vallee_13,
+        mlz:vallee_35,
+        mlz:vallee_53 ;
+    mlz:estProcheDe mlz:site_Z252 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, B_planche_4)"@fr ;
+    mlz:groupeP1 "B" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible (site seigneurial en hauteur), emboîté" ;
+    mlz:identifiant "B031" ;
+    mlz:nombreAnneaux 2 ;
+    mlz:rizAccessible15min_ha 101.05 ;
+    mlz:rizVue2km_ha 101.38 ;
+    mlz:signatureFosseNDVISeche -0.14 ;
+    mlz:tpi_m 13.5 ;
+    mlz:voit mlz:site_B018,
+        mlz:site_B035,
+        mlz:site_B042,
+        mlz:site_B045,
+        mlz:site_B049,
+        mlz:site_B052,
+        mlz:site_D21,
+        mlz:site_Z252,
+        mlz:site_Z427 .
+
+mlz:site_B045 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site B045"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747468.888840623 7921248.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B045_1 ;
+    mlz:aPourPosition mlz:versant ;
+    mlz:aPourTerritoire mlz:territoire_B045 ;
+    mlz:aPourUsage mlz:herbe ;
+    mlz:altitude_m 1278.6 ;
+    mlz:circularite 0.95 ;
+    mlz:controle mlz:vallee_11,
+        mlz:vallee_2 ;
+    mlz:deltaNDVIHumide 0.17 ;
+    mlz:deltaNDVISeche 0.07 ;
+    mlz:deltaVHSeche_dB 2.35 ;
+    mlz:deniveleRiziere_m 15.3 ;
+    mlz:diametreExterieur_m 37.5 ;
+    mlz:distanceRiziere_m 98.0 ;
+    mlz:distanceSourceProbable_m 223.54 ;
+    mlz:distanceTalweg_m 134.16 ;
+    mlz:domine mlz:vallee_45 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, B_planche_4)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "indéterminé : site de versant, ni type 1 ni type 2 de Gadal" ;
+    mlz:identifiant "B045" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 76.3 ;
+    mlz:rizVue2km_ha 39.09 ;
+    mlz:signatureFosseNDVISeche -0.0 ;
+    mlz:tpi_m 0.3 ;
+    mlz:voit mlz:site_Z252,
+        mlz:site_Z427 .
+
+mlz:vallee_16 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 16"@fr ;
+    mlz:aPourRiziere mlz:riziere_16 ;
+    mlz:estAdjacenteA mlz:vallee_53,
+        mlz:vallee_54 ;
+    mlz:surface_ha 32.7 .
+
+mlz:vallee_23 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 23"@fr ;
+    mlz:aPourRiziere mlz:riziere_23 ;
+    mlz:estAdjacenteA mlz:vallee_48 ;
+    mlz:surface_ha 62.6 .
+
+mlz:vallee_26 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 26"@fr ;
+    mlz:aPourRiziere mlz:riziere_26 ;
+    mlz:surface_ha 35.8 .
+
+mlz:vallee_33 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 33"@fr ;
+    mlz:aPourRiziere mlz:riziere_33 ;
+    mlz:estAdjacenteA mlz:vallee_51,
+        mlz:vallee_56,
+        mlz:vallee_57 ;
+    mlz:surface_ha 80.7 .
+
+mlz:vallee_41 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 41"@fr ;
+    mlz:aPourRiziere mlz:riziere_41 ;
+    mlz:surface_ha 107.0 .
+
+mlz:vallee_50 a mlz:Vallee ;
+    rdfs:label "vallée 50"@fr ;
+    mlz:aPourRiziere mlz:riziere_50 ;
+    mlz:estAdjacenteA mlz:vallee_57 ;
+    mlz:surface_ha 79.4 .
+
+mlz:vallee_9 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 9"@fr ;
+    mlz:aPourRiziere mlz:riziere_9 ;
+    mlz:estAdjacenteA mlz:vallee_18,
+        mlz:vallee_32,
+        mlz:vallee_49,
+        mlz:vallee_55 ;
+    mlz:surface_ha 142.5 .
+
+mlz:riziere_40 a mlz:Riziere ;
+    mlz:surface_ha 17.26 .
+
+mlz:site_B013 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site B013"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746501.888840623 7924403.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B013_1 ;
+    mlz:aPourPosition mlz:sommet ;
+    mlz:aPourTerritoire mlz:territoire_B013 ;
+    mlz:aPourUsage mlz:habite ;
+    mlz:altitude_m 1289.4 ;
+    mlz:controle mlz:vallee_22,
+        mlz:vallee_3,
+        mlz:vallee_31,
+        mlz:vallee_32,
+        mlz:vallee_52,
+        mlz:vallee_59,
+        mlz:vallee_6 ;
+    mlz:deltaNDVIHumide 0.14 ;
+    mlz:deltaNDVISeche 0.04 ;
+    mlz:deltaVHSeche_dB 1.04 ;
+    mlz:deniveleRiziere_m 2.1 ;
+    mlz:diametreExterieur_m 142.5 ;
+    mlz:distanceRiziere_m 100.0 ;
+    mlz:distanceSourceProbable_m 163.44 ;
+    mlz:distanceTalweg_m 474.34 ;
+    mlz:domine mlz:vallee_14,
+        mlz:vallee_25,
+        mlz:vallee_27,
+        mlz:vallee_41 ;
+    mlz:estProcheDe mlz:site_B014,
+        mlz:site_D04 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, B_planche_4)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "B013" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 131.27 ;
+    mlz:rizVue2km_ha 255.22 ;
+    mlz:signatureFosseNDVISeche -0.03 ;
+    mlz:tpi_m 15.6 ;
+    mlz:voit mlz:site_D04 .
+
+mlz:site_B028 a mlz:SiteAFosses,
+        mlz:SiteAccole ;
+    rdfs:label "site B028"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748864.888840623 7922744.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B028_1,
+        mlz:enceinte_B028_2 ;
+    mlz:aPourPosition mlz:sommet ;
+    mlz:aPourTerritoire mlz:territoire_B028 ;
+    mlz:aPourUsage mlz:cultive ;
+    mlz:altitude_m 1290.2 ;
+    mlz:circularite 0.9 ;
+    mlz:controle mlz:vallee_11,
+        mlz:vallee_45 ;
+    mlz:deltaNDVIHumide 0.09 ;
+    mlz:deltaNDVISeche 0.02 ;
+    mlz:deltaVHSeche_dB 2.07 ;
+    mlz:deniveleRiziere_m 4.9 ;
+    mlz:diametreExterieur_m 45.0 ;
+    mlz:distanceRiziere_m 200.0 ;
+    mlz:distanceSourceProbable_m 209.43 ;
+    mlz:distanceTalweg_m 323.11 ;
+    mlz:domine mlz:vallee_2,
+        mlz:vallee_35,
+        mlz:vallee_53 ;
+    mlz:estProcheDe mlz:site_B031,
+        mlz:site_Z252 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, B_option_a)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "B028" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 58.91 ;
+    mlz:rizVue2km_ha 74.38 ;
+    mlz:signatureFosseNDVISeche 0.04 ;
+    mlz:tpi_m 9.5 ;
+    mlz:voit mlz:site_B031,
+        mlz:site_B035,
+        mlz:site_B036,
+        mlz:site_B041,
+        mlz:site_B042,
+        mlz:site_B045,
+        mlz:site_B049,
+        mlz:site_B052,
+        mlz:site_D21,
+        mlz:site_Z252,
+        mlz:site_Z427 .
+
+mlz:site_B042 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site B042"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747123.888840623 7921381.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B042_1 ;
+    mlz:aPourPosition mlz:sommet ;
+    mlz:aPourTerritoire mlz:territoire_B042 ;
+    mlz:aPourUsage mlz:boise ;
+    mlz:altitude_m 1287.2 ;
+    mlz:controle mlz:vallee_11,
+        mlz:vallee_13,
+        mlz:vallee_35 ;
+    mlz:deltaNDVIHumide 0.05 ;
+    mlz:deltaNDVISeche 0.03 ;
+    mlz:deltaVHSeche_dB 1.57 ;
+    mlz:deniveleRiziere_m 2.3 ;
+    mlz:diametreExterieur_m 130.0 ;
+    mlz:distanceRiziere_m 32.0 ;
+    mlz:distanceSourceProbable_m 268.81 ;
+    mlz:distanceTalweg_m 254.56 ;
+    mlz:domine mlz:vallee_10,
+        mlz:vallee_19,
+        mlz:vallee_2,
+        mlz:vallee_32,
+        mlz:vallee_40,
+        mlz:vallee_43,
+        mlz:vallee_45 ;
+    mlz:estProcheDe mlz:site_B045,
+        mlz:site_D05 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, B_planche_4)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "B042" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 81.35 ;
+    mlz:rizVue2km_ha 116.66 ;
+    mlz:signatureFosseNDVISeche 0.01 ;
+    mlz:tpi_m 17.1 ;
+    mlz:voit mlz:site_B021,
+        mlz:site_B041,
+        mlz:site_B052,
+        mlz:site_B053,
+        mlz:site_D05,
+        mlz:site_Z252,
+        mlz:site_Z427 .
+
+mlz:vallee_25 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 25"@fr ;
+    mlz:aPourRiziere mlz:riziere_25 ;
+    mlz:estAdjacenteA mlz:vallee_32,
+        mlz:vallee_44 ;
+    mlz:surface_ha 129.2 .
+
+mlz:site_B026 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site B026"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747265.888840623 7923113.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B026_1 ;
+    mlz:aPourPosition mlz:sommet ;
+    mlz:aPourTerritoire mlz:territoire_B026 ;
+    mlz:aPourUsage mlz:herbe ;
+    mlz:altitude_m 1323.9 ;
+    mlz:controle mlz:vallee_11,
+        mlz:vallee_13,
+        mlz:vallee_2,
+        mlz:vallee_35,
+        mlz:vallee_45,
+        mlz:vallee_59 ;
+    mlz:deltaNDVIHumide 0.1 ;
+    mlz:deltaNDVISeche 0.04 ;
+    mlz:deltaVHSeche_dB 1.61 ;
+    mlz:deniveleRiziere_m 47.5 ;
+    mlz:diametreExterieur_m 155.0 ;
+    mlz:distanceRiziere_m 227.0 ;
+    mlz:distanceSourceProbable_m 270.73 ;
+    mlz:distanceTalweg_m 512.64 ;
+    mlz:domine mlz:vallee_10,
+        mlz:vallee_19,
+        mlz:vallee_31,
+        mlz:vallee_32,
+        mlz:vallee_40,
+        mlz:vallee_43,
+        mlz:vallee_53 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, B_option_a)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "B026" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 55.4 ;
+    mlz:rizVue2km_ha 184.13 ;
+    mlz:signatureFosseNDVISeche -0.03 ;
+    mlz:tpi_m 30.6 ;
+    mlz:voit mlz:site_B003,
+        mlz:site_B031,
+        mlz:site_B035,
+        mlz:site_B036,
+        mlz:site_B041,
+        mlz:site_B042,
+        mlz:site_B045,
+        mlz:site_B048,
+        mlz:site_B049,
+        mlz:site_B051,
+        mlz:site_B052,
+        mlz:site_B053,
+        mlz:site_B056,
+        mlz:site_B061,
+        mlz:site_D05,
+        mlz:site_D21,
+        mlz:site_Z427 .
+
+mlz:site_B051 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site B051"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745724.888840623 7920967.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B051_1 ;
+    mlz:aPourPosition mlz:sommet ;
+    mlz:aPourTerritoire mlz:territoire_B051 ;
+    mlz:aPourUsage mlz:herbe ;
+    mlz:altitude_m 1277.0 ;
+    mlz:circularite 0.91 ;
+    mlz:controle mlz:vallee_40,
+        mlz:vallee_47 ;
+    mlz:deltaNDVIHumide 0.07 ;
+    mlz:deltaNDVISeche 0.01 ;
+    mlz:deltaVHSeche_dB 1.33 ;
+    mlz:deniveleRiziere_m -4.8 ;
+    mlz:diametreExterieur_m 52.5 ;
+    mlz:distanceRiziere_m 186.0 ;
+    mlz:distanceSourceProbable_m 364.27 ;
+    mlz:distanceTalweg_m 256.32 ;
+    mlz:domine mlz:vallee_11,
+        mlz:vallee_25,
+        mlz:vallee_32,
+        mlz:vallee_43 ;
+    mlz:estProcheDe mlz:site_B056 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, B_planche_4)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "B051" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 25.69 ;
+    mlz:rizVue2km_ha 48.03 ;
+    mlz:signatureFosseNDVISeche 0.01 ;
+    mlz:tpi_m 8.8 ;
+    mlz:voit mlz:site_B021 .
+
+mlz:vallee_47 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 47"@fr ;
+    mlz:aPourRiziere mlz:riziere_47 ;
+    mlz:surface_ha 212.8 .
+
+mlz:vallee_58 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 58"@fr ;
+    mlz:aPourRiziere mlz:riziere_58 ;
+    mlz:surface_ha 141.3 .
+
+mlz:site_B024 a mlz:SiteAFosses,
+        mlz:SiteEmboite ;
+    rdfs:label "Malaza"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747980.888840623 7923194.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B024_1,
+        mlz:enceinte_B024_2 ;
+    mlz:aPourPosition mlz:sommet ;
+    mlz:aPourTerritoire mlz:territoire_B024 ;
+    mlz:aPourUsage mlz:herbe ;
+    mlz:altitude_m 1354.8 ;
+    mlz:circularite 0.97 ;
+    mlz:controle mlz:vallee_11,
+        mlz:vallee_45,
+        mlz:vallee_59 ;
+    mlz:deltaNDVIHumide 0.18 ;
+    mlz:deltaNDVISeche 0.05 ;
+    mlz:deltaVHSeche_dB 3.31 ;
+    mlz:deniveleRiziere_m 45.0 ;
+    mlz:diametreExterieur_m 115.0 ;
+    mlz:distanceRiziere_m 246.0 ;
+    mlz:distanceSourceProbable_m 262.7 ;
+    mlz:distanceTalweg_m 579.4 ;
+    mlz:domine mlz:vallee_10,
+        mlz:vallee_13,
+        mlz:vallee_19,
+        mlz:vallee_2,
+        mlz:vallee_31,
+        mlz:vallee_35,
+        mlz:vallee_53 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, reference)"@fr ;
+    mlz:groupeP1 "B" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible (site seigneurial en hauteur), emboîté" ;
+    mlz:identifiant "B024" ;
+    mlz:nombreAnneaux 2 ;
+    mlz:periodeOccupation "XIIIe-XIVe siècle – XIXe siècle"@fr ;
+    mlz:rizAccessible15min_ha 28.42 ;
+    mlz:rizVue2km_ha 135.74 ;
+    mlz:signatureFosseNDVISeche 0.01 ;
+    mlz:tpi_m 51.3 ;
+    mlz:voit mlz:site_B003,
+        mlz:site_B013,
+        mlz:site_B014,
+        mlz:site_B021,
+        mlz:site_B026,
+        mlz:site_B031,
+        mlz:site_B035,
+        mlz:site_B036,
+        mlz:site_B041,
+        mlz:site_B042,
+        mlz:site_B045,
+        mlz:site_B048,
+        mlz:site_B049,
+        mlz:site_B052,
+        mlz:site_B053,
+        mlz:site_D05,
+        mlz:site_D21,
+        mlz:site_Z075,
+        mlz:site_Z427 .
+
+mlz:site_B049 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site B049"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749214.888840623 7921132.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B049_1 ;
+    mlz:aPourPosition mlz:sommet ;
+    mlz:aPourTerritoire mlz:territoire_B049 ;
+    mlz:aPourUsage mlz:herbe ;
+    mlz:altitude_m 1294.5 ;
+    mlz:circularite 0.94 ;
+    mlz:controle mlz:vallee_11,
+        mlz:vallee_12,
+        mlz:vallee_49,
+        mlz:vallee_58 ;
+    mlz:deltaNDVIHumide 0.05 ;
+    mlz:deltaNDVISeche 0.01 ;
+    mlz:deltaVHSeche_dB -0.71 ;
+    mlz:deniveleRiziere_m 4.4 ;
+    mlz:diametreExterieur_m 52.5 ;
+    mlz:distanceRiziere_m 58.0 ;
+    mlz:distanceSourceProbable_m 220.35 ;
+    mlz:distanceTalweg_m 349.86 ;
+    mlz:domine mlz:vallee_2,
+        mlz:vallee_48 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, B_planche_4)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "B049" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 64.51 ;
+    mlz:rizVue2km_ha 72.47 ;
+    mlz:signatureFosseNDVISeche 0.06 ;
+    mlz:tpi_m 16.2 ;
+    mlz:voit mlz:site_B018,
+        mlz:site_B035,
+        mlz:site_B042,
+        mlz:site_B052,
+        mlz:site_D21,
+        mlz:site_Z252 .
+
+mlz:site_Z427 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site Z427"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (747574.888840623 7920668.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_Z427_1 ;
+    mlz:aPourPosition mlz:sommet ;
+    mlz:aPourTerritoire mlz:territoire_Z427 ;
+    mlz:aPourUsage mlz:cultive ;
+    mlz:altitude_m 1298.4 ;
+    mlz:circularite 0.92 ;
+    mlz:controle mlz:vallee_2 ;
+    mlz:deltaNDVIHumide -0.01 ;
+    mlz:deltaNDVISeche 0.01 ;
+    mlz:deltaVHSeche_dB -1.36 ;
+    mlz:deniveleRiziere_m -6.5 ;
+    mlz:diametreExterieur_m 50.0 ;
+    mlz:distanceRiziere_m 127.0 ;
+    mlz:distanceSourceProbable_m 217.37 ;
+    mlz:distanceTalweg_m 182.48 ;
+    mlz:domine mlz:vallee_11,
+        mlz:vallee_45 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, Z_planche_4)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "Z427" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 31.05 ;
+    mlz:rizVue2km_ha 31.62 ;
+    mlz:signatureFosseNDVISeche 0.0 ;
+    mlz:tpi_m 5.2 ;
+    mlz:voit mlz:site_Z252 .
+
+mlz:unite_S3_B003 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B003 ;
+    mlz:surface_ha 191.9 .
+
+mlz:site_Z075 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site Z075"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749708.888840623 7925298.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_Z075_1 ;
+    mlz:aPourPosition mlz:replat ;
+    mlz:aPourTerritoire mlz:territoire_Z075 ;
+    mlz:aPourUsage mlz:habite ;
+    mlz:altitude_m 1299.3 ;
+    mlz:circularite 0.95 ;
+    mlz:controle mlz:vallee_32,
+        mlz:vallee_46,
+        mlz:vallee_55 ;
+    mlz:deltaNDVIHumide 0.11 ;
+    mlz:deltaNDVISeche 0.06 ;
+    mlz:deltaVHSeche_dB 2.82 ;
+    mlz:deniveleRiziere_m 16.0 ;
+    mlz:diametreExterieur_m 100.0 ;
+    mlz:distanceRiziere_m 130.0 ;
+    mlz:distanceSourceProbable_m 204.65 ;
+    mlz:distanceTalweg_m 189.74 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, Z_planche_4)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "Z075" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 25.03 ;
+    mlz:rizVue2km_ha 17.27 ;
+    mlz:signatureFosseNDVISeche 0.03 ;
+    mlz:tpi_m 3.9 .
+
+mlz:unite_S3_B018 a mlz:UniteS3 ;
+    mlz:faitPartieDe mlz:territoire_B018 ;
+    mlz:surface_ha 118.2 .
+
+mlz:unite_S4_B021 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_B021 ;
+    mlz:surface_ha 191.0 .
+
+mlz:unite_S4_D04 a mlz:UniteS4 ;
+    mlz:faitPartieDe mlz:territoire_D04 ;
+    mlz:surface_ha 185.2 .
+
+mlz:vallee_10 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 10"@fr ;
+    mlz:aPourRiziere mlz:riziere_10 ;
+    mlz:estAdjacenteA mlz:vallee_11,
+        mlz:vallee_13,
+        mlz:vallee_40,
+        mlz:vallee_43 ;
+    mlz:surface_ha 27.7 .
+
+mlz:site_B041 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site B041"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (749166.888840623 7921466.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B041_1 ;
+    mlz:aPourPosition mlz:sommet ;
+    mlz:aPourTerritoire mlz:territoire_B041 ;
+    mlz:aPourUsage mlz:herbe ;
+    mlz:altitude_m 1276.1 ;
+    mlz:circularite 0.91 ;
+    mlz:controle mlz:vallee_11,
+        mlz:vallee_12,
+        mlz:vallee_49,
+        mlz:vallee_53,
+        mlz:vallee_58 ;
+    mlz:deltaNDVIHumide 0.03 ;
+    mlz:deltaNDVISeche 0.01 ;
+    mlz:deltaVHSeche_dB 2.29 ;
+    mlz:deniveleRiziere_m 26.1 ;
+    mlz:diametreExterieur_m 80.0 ;
+    mlz:distanceRiziere_m 149.0 ;
+    mlz:distanceSourceProbable_m 178.87 ;
+    mlz:distanceTalweg_m 276.59 ;
+    mlz:domine mlz:vallee_2,
+        mlz:vallee_48 ;
+    mlz:estProcheDe mlz:site_B049 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, B_planche_4)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "B041" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 74.44 ;
+    mlz:rizVue2km_ha 43.8 ;
+    mlz:signatureFosseNDVISeche 0.06 ;
+    mlz:tpi_m 12.1 ;
+    mlz:voit mlz:site_B052,
+        mlz:site_D21 .
+
+mlz:vallee_12 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 12"@fr ;
+    mlz:aPourRiziere mlz:riziere_12 ;
+    mlz:estAdjacenteA mlz:vallee_15,
+        mlz:vallee_19,
+        mlz:vallee_31,
+        mlz:vallee_45,
+        mlz:vallee_49 ;
+    mlz:surface_ha 129.7 .
+
+mlz:vallee_48 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 48"@fr ;
+    mlz:aPourRiziere mlz:riziere_48 ;
+    mlz:estAdjacenteA mlz:vallee_58 ;
+    mlz:surface_ha 143.7 .
+
+mlz:vallee_52 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 52"@fr ;
+    mlz:aPourRiziere mlz:riziere_52 ;
+    mlz:estAdjacenteA mlz:vallee_59 ;
+    mlz:surface_ha 98.9 .
+
+mlz:vallee_19 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 19"@fr ;
+    mlz:aPourRiziere mlz:riziere_19 ;
+    mlz:estAdjacenteA mlz:vallee_45 ;
+    mlz:surface_ha 29.1 .
+
+mlz:vallee_35 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 35"@fr ;
+    mlz:aPourRiziere mlz:riziere_35 ;
+    mlz:surface_ha 27.4 .
+
+mlz:vallee_43 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 43"@fr ;
+    mlz:aPourRiziere mlz:riziere_43 ;
+    mlz:surface_ha 28.7 .
+
+mlz:vallee_46 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 46"@fr ;
+    mlz:aPourRiziere mlz:riziere_46 ;
+    mlz:estAdjacenteA mlz:vallee_50 ;
+    mlz:surface_ha 129.0 .
+
+mlz:vallee_55 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 55"@fr ;
+    mlz:aPourRiziere mlz:riziere_55 ;
+    mlz:surface_ha 72.5 .
+
+mlz:site_B052 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site B052"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748155.888840623 7920973.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B052_1 ;
+    mlz:aPourPosition mlz:sommet ;
+    mlz:aPourTerritoire mlz:territoire_B052 ;
+    mlz:aPourUsage mlz:habite ;
+    mlz:altitude_m 1295.3 ;
+    mlz:circularite 0.95 ;
+    mlz:controle mlz:vallee_11,
+        mlz:vallee_19,
+        mlz:vallee_53 ;
+    mlz:deltaNDVIHumide 0.18 ;
+    mlz:deltaNDVISeche 0.12 ;
+    mlz:deltaVHSeche_dB 4.5 ;
+    mlz:deniveleRiziere_m 28.8 ;
+    mlz:diametreExterieur_m 127.5 ;
+    mlz:distanceRiziere_m 166.0 ;
+    mlz:distanceSourceProbable_m 214.26 ;
+    mlz:distanceTalweg_m 247.39 ;
+    mlz:domine mlz:vallee_12,
+        mlz:vallee_2,
+        mlz:vallee_45,
+        mlz:vallee_49 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, B_planche_4)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "B052" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 44.3 ;
+    mlz:rizVue2km_ha 72.51 ;
+    mlz:signatureFosseNDVISeche -0.07 ;
+    mlz:tpi_m 19.2 ;
+    mlz:voit mlz:site_D21,
+        mlz:site_Z252 .
+
+mlz:vallee_49 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 49"@fr ;
+    mlz:aPourRiziere mlz:riziere_49 ;
+    mlz:estAdjacenteA mlz:vallee_55,
+        mlz:vallee_58 ;
+    mlz:surface_ha 125.8 .
+
+mlz:site_D21 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site D21"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748040 7921905)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_D21_1 ;
+    mlz:aPourPosition mlz:versant ;
+    mlz:aPourTerritoire mlz:territoire_D21 ;
+    mlz:aPourUsage mlz:herbe ;
+    mlz:altitude_m 1259.4 ;
+    mlz:controle mlz:vallee_11,
+        mlz:vallee_19,
+        mlz:vallee_2,
+        mlz:vallee_45 ;
+    mlz:deltaNDVIHumide 0.04 ;
+    mlz:deltaNDVISeche 0.02 ;
+    mlz:deltaVHSeche_dB -0.18 ;
+    mlz:deniveleRiziere_m 8.4 ;
+    mlz:diametreExterieur_m 32.5 ;
+    mlz:distanceRiziere_m 45.0 ;
+    mlz:distanceSourceProbable_m 180.07 ;
+    mlz:distanceTalweg_m 150.0 ;
+    mlz:domine mlz:vallee_10,
+        mlz:vallee_13,
+        mlz:vallee_53 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, D_relecture)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "indéterminé : site de versant, ni type 1 ni type 2 de Gadal" ;
+    mlz:identifiant "D21" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 123.59 ;
+    mlz:rizVue2km_ha 93.68 ;
+    mlz:signatureFosseNDVISeche -0.02 ;
+    mlz:tpi_m 2.2 .
+
+mlz:site_Z252 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site Z252"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748424.888840623 7922864.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_Z252_1 ;
+    mlz:aPourPosition mlz:versant ;
+    mlz:aPourTerritoire mlz:territoire_Z252 ;
+    mlz:aPourUsage mlz:herbe ;
+    mlz:altitude_m 1293.1 ;
+    mlz:circularite 0.89 ;
+    mlz:controle mlz:vallee_11,
+        mlz:vallee_19,
+        mlz:vallee_2,
+        mlz:vallee_45 ;
+    mlz:deltaNDVIHumide 0.15 ;
+    mlz:deltaNDVISeche 0.1 ;
+    mlz:deltaVHSeche_dB 4.04 ;
+    mlz:deniveleRiziere_m 30.5 ;
+    mlz:diametreExterieur_m 55.0 ;
+    mlz:distanceRiziere_m 146.0 ;
+    mlz:distanceSourceProbable_m 208.4 ;
+    mlz:distanceTalweg_m 256.32 ;
+    mlz:domine mlz:vallee_13,
+        mlz:vallee_35,
+        mlz:vallee_53 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, Z_planche_4)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "indéterminé : site de versant, ni type 1 ni type 2 de Gadal" ;
+    mlz:identifiant "Z252" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 66.64 ;
+    mlz:rizVue2km_ha 99.68 ;
+    mlz:signatureFosseNDVISeche -0.04 ;
+    mlz:tpi_m 0.9 ;
+    mlz:voit mlz:site_D05,
+        mlz:site_D21 .
+
+mlz:site_B018 a mlz:SiteAFosses,
+        mlz:SiteEmboite ;
+    rdfs:label "site B018"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (750629.888840623 7923781.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B018_1,
+        mlz:enceinte_B018_2 ;
+    mlz:aPourPosition mlz:sommet ;
+    mlz:aPourTerritoire mlz:territoire_B018 ;
+    mlz:aPourUsage mlz:herbe ;
+    mlz:altitude_m 1381.2 ;
+    mlz:controle mlz:vallee_32,
+        mlz:vallee_9 ;
+    mlz:deltaNDVIHumide 0.07 ;
+    mlz:deltaNDVISeche 0.01 ;
+    mlz:deltaVHSeche_dB 0.2 ;
+    mlz:deniveleRiziere_m 16.0 ;
+    mlz:diametreExterieur_m 135.0 ;
+    mlz:distanceRiziere_m 80.0 ;
+    mlz:distanceSourceProbable_m 286.36 ;
+    mlz:distanceTalweg_m 456.95 ;
+    mlz:domine mlz:vallee_4,
+        mlz:vallee_46,
+        mlz:vallee_49,
+        mlz:vallee_55,
+        mlz:vallee_58 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, B_planche_4)"@fr ;
+    mlz:groupeP1 "B" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible (site seigneurial en hauteur), emboîté" ;
+    mlz:identifiant "B018" ;
+    mlz:nombreAnneaux 2 ;
+    mlz:rizAccessible15min_ha 12.86 ;
+    mlz:rizVue2km_ha 26.44 ;
+    mlz:signatureFosseNDVISeche -0.02 ;
+    mlz:tpi_m 55.0 ;
+    mlz:voit mlz:site_B041,
+        mlz:site_Z075,
+        mlz:site_Z134 .
+
+mlz:vallee_31 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 31"@fr ;
+    mlz:aPourRiziere mlz:riziere_31 ;
+    mlz:estAdjacenteA mlz:vallee_32,
+        mlz:vallee_34,
+        mlz:vallee_36,
+        mlz:vallee_45,
+        mlz:vallee_49,
+        mlz:vallee_55,
+        mlz:vallee_59 ;
+    mlz:surface_ha 417.0 .
+
+mlz:site_D04 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site D04"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746425 7924830)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_D04_1 ;
+    mlz:aPourPosition mlz:sommet ;
+    mlz:aPourTerritoire mlz:territoire_D04 ;
+    mlz:aPourUsage mlz:cultive ;
+    mlz:altitude_m 1273.1 ;
+    mlz:circularite 0.9 ;
+    mlz:controle mlz:vallee_14,
+        mlz:vallee_22,
+        mlz:vallee_27,
+        mlz:vallee_3,
+        mlz:vallee_32,
+        mlz:vallee_52,
+        mlz:vallee_6 ;
+    mlz:deltaNDVIHumide 0.12 ;
+    mlz:deltaNDVISeche 0.04 ;
+    mlz:deltaVHSeche_dB 1.73 ;
+    mlz:deniveleRiziere_m -0.2 ;
+    mlz:diametreExterieur_m 80.0 ;
+    mlz:distanceRiziere_m 91.0 ;
+    mlz:distanceSourceProbable_m 215.95 ;
+    mlz:distanceTalweg_m 484.66 ;
+    mlz:domine mlz:vallee_25,
+        mlz:vallee_41 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, D_planche_4)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "D04" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 177.33 ;
+    mlz:rizVue2km_ha 216.79 ;
+    mlz:signatureFosseNDVISeche 0.01 ;
+    mlz:tpi_m 9.9 .
+
+mlz:site_D05 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site D05"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (746637 7921408)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_D05_1 ;
+    mlz:aPourPosition mlz:replat ;
+    mlz:aPourTerritoire mlz:territoire_D05 ;
+    mlz:aPourUsage mlz:herbe ;
+    mlz:altitude_m 1268.9 ;
+    mlz:circularite 0.9 ;
+    mlz:controle mlz:vallee_11,
+        mlz:vallee_13,
+        mlz:vallee_26 ;
+    mlz:deltaNDVIHumide 0.08 ;
+    mlz:deltaNDVISeche 0.01 ;
+    mlz:deltaVHSeche_dB 1.17 ;
+    mlz:deniveleRiziere_m 0.0 ;
+    mlz:diametreExterieur_m 52.5 ;
+    mlz:distanceRiziere_m 0.0 ;
+    mlz:distanceSourceProbable_m 293.05 ;
+    mlz:distanceTalweg_m 210.0 ;
+    mlz:domine mlz:vallee_10 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, D_planche_4)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "D05" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 75.55 ;
+    mlz:rizVue2km_ha 56.42 ;
+    mlz:signatureFosseNDVISeche 0.01 ;
+    mlz:tpi_m 2.3 .
+
+mlz:vallee_2 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 2"@fr ;
+    mlz:aPourRiziere mlz:riziere_2 ;
+    mlz:estAdjacenteA mlz:vallee_11,
+        mlz:vallee_13,
+        mlz:vallee_26,
+        mlz:vallee_35,
+        mlz:vallee_53 ;
+    mlz:surface_ha 116.4 .
+
+mlz:vallee_59 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 59"@fr ;
+    mlz:aPourRiziere mlz:riziere_59 ;
+    mlz:surface_ha 169.1 .
+
+mlz:site_B003 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site B003"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (748033.888840623 7925689.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B003_1 ;
+    mlz:aPourPosition mlz:sommet ;
+    mlz:aPourTerritoire mlz:territoire_B003 ;
+    mlz:aPourUsage mlz:cultive ;
+    mlz:altitude_m 1282.9 ;
+    mlz:circularite 0.94 ;
+    mlz:controle mlz:vallee_17,
+        mlz:vallee_32,
+        mlz:vallee_33 ;
+    mlz:deltaNDVIHumide 0.02 ;
+    mlz:deltaNDVISeche -0.01 ;
+    mlz:deltaVHSeche_dB -0.28 ;
+    mlz:deniveleRiziere_m 1.0 ;
+    mlz:diametreExterieur_m 122.5 ;
+    mlz:distanceRiziere_m 22.0 ;
+    mlz:distanceSourceProbable_m 216.89 ;
+    mlz:distanceTalweg_m 228.47 ;
+    mlz:domine mlz:vallee_30,
+        mlz:vallee_41 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, B_planche_4)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "B003" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 54.64 ;
+    mlz:rizVue2km_ha 42.49 ;
+    mlz:signatureFosseNDVISeche 0.07 ;
+    mlz:tpi_m 13.5 ;
+    mlz:voit mlz:site_B013,
+        mlz:site_Z134 .
+
+mlz:vallee_40 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 40"@fr ;
+    mlz:aPourRiziere mlz:riziere_40 ;
+    mlz:estAdjacenteA mlz:vallee_43,
+        mlz:vallee_47 ;
+    mlz:surface_ha 226.5 .
+
+mlz:vallee_53 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 53"@fr ;
+    mlz:aPourRiziere mlz:riziere_53 ;
+    mlz:estAdjacenteA mlz:vallee_54 ;
+    mlz:surface_ha 159.6 .
+
+mlz:site_B021 a mlz:SiteAFosses,
+        mlz:SiteSimple ;
+    rdfs:label "site B021"@fr ;
+    dcterms:source "P1 : data/sites_inventaire.gpkg ; P2 : resultats/mesures_sites.csv" ;
+    geo:hasGeometry [ a geo:Geometry ;
+            geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/32738> POINT (745956.888840623 7923442.030610334)"^^geo:wktLiteral ] ;
+    mlz:aPourEnceinte mlz:enceinte_B021_1 ;
+    mlz:aPourPosition mlz:sommet ;
+    mlz:aPourTerritoire mlz:territoire_B021 ;
+    mlz:aPourUsage mlz:cultive ;
+    mlz:altitude_m 1286.5 ;
+    mlz:circularite 0.96 ;
+    mlz:controle mlz:vallee_10,
+        mlz:vallee_11,
+        mlz:vallee_25,
+        mlz:vallee_3,
+        mlz:vallee_32,
+        mlz:vallee_43,
+        mlz:vallee_52,
+        mlz:vallee_6 ;
+    mlz:deltaNDVIHumide 0.14 ;
+    mlz:deltaNDVISeche 0.02 ;
+    mlz:deltaVHSeche_dB 2.42 ;
+    mlz:deniveleRiziere_m 0.8 ;
+    mlz:diametreExterieur_m 105.0 ;
+    mlz:distanceRiziere_m 20.0 ;
+    mlz:distanceSourceProbable_m 230.53 ;
+    mlz:distanceTalweg_m 424.26 ;
+    mlz:domine mlz:vallee_13,
+        mlz:vallee_14,
+        mlz:vallee_22,
+        mlz:vallee_35,
+        mlz:vallee_40 ;
+    mlz:fiabilite "site confirmé par deux lecteurs à l'aveugle (P1, B_planche_4)"@fr ;
+    mlz:groupeP1 "A" ;
+    mlz:hypotheseUsagePasse "hypothèse : type 2 de Gadal possible par la position (en hauteur), mais simple (non emboîté)" ;
+    mlz:identifiant "B021" ;
+    mlz:nombreAnneaux 1 ;
+    mlz:rizAccessible15min_ha 188.29 ;
+    mlz:rizVue2km_ha 281.22 ;
+    mlz:signatureFosseNDVISeche 0.01 ;
+    mlz:tpi_m 24.8 ;
+    mlz:voit mlz:site_B053,
+        mlz:site_D05 .
+
+mlz:riziere_11 a mlz:Riziere ;
+    mlz:surface_ha 179.84 .
+
+mlz:vallee_45 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 45"@fr ;
+    mlz:aPourRiziere mlz:riziere_45 ;
+    mlz:estAdjacenteA mlz:vallee_59 ;
+    mlz:surface_ha 69.8 .
+
+mlz:vallee_13 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 13"@fr ;
+    mlz:aPourRiziere mlz:riziere_13 ;
+    mlz:estAdjacenteA mlz:vallee_26,
+        mlz:vallee_35,
+        mlz:vallee_40,
+        mlz:vallee_47 ;
+    mlz:surface_ha 211.1 .
+
+mlz:riziere_32 a mlz:Riziere ;
+    mlz:surface_ha 237.74 .
+
+mlz:vallee_11 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 11"@fr ;
+    mlz:aPourRiziere mlz:riziere_11 ;
+    mlz:estAdjacenteA mlz:vallee_12,
+        mlz:vallee_13,
+        mlz:vallee_16,
+        mlz:vallee_19,
+        mlz:vallee_23,
+        mlz:vallee_32,
+        mlz:vallee_35,
+        mlz:vallee_43,
+        mlz:vallee_45,
+        mlz:vallee_48,
+        mlz:vallee_49,
+        mlz:vallee_52,
+        mlz:vallee_53,
+        mlz:vallee_54,
+        mlz:vallee_58,
+        mlz:vallee_59 ;
+    mlz:surface_ha 1870.7 .
+
+mlz:vallee_32 a mlz:ValleeRizicole ;
+    rdfs:label "vallée 32"@fr ;
+    mlz:aPourRiziere mlz:riziere_32 ;
+    mlz:estAdjacenteA mlz:vallee_33,
+        mlz:vallee_37,
+        mlz:vallee_39,
+        mlz:vallee_40,
+        mlz:vallee_41,
+        mlz:vallee_42,
+        mlz:vallee_43,
+        mlz:vallee_44,
+        mlz:vallee_46,
+        mlz:vallee_52,
+        mlz:vallee_55,
+        mlz:vallee_56 ;
+    mlz:surface_ha 4243.0 .
+

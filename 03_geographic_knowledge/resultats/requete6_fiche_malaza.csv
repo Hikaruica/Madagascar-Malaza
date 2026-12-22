@@ -1,0 +1,22 @@
+point_de_vue,attribut,valeur
+Biophysique,deltaNDVIHumide,0.18
+Biophysique,deltaNDVISeche,0.05
+Biophysique,deltaVHSeche_dB,3.31
+Biophysique,signatureFosseNDVISeche,0.01
+Morphologique,aPourPosition,sommet
+Morphologique,altitude_m,1354.8
+Morphologique,circularite,0.97
+Morphologique,deniveleRiziere_m,45.0
+Morphologique,diametreExterieur_m,115.0
+Morphologique,distanceRiziere_m,246.0
+Morphologique,distanceSourceProbable_m,262.7
+Morphologique,distanceTalweg_m,579.4
+Morphologique,nombreAnneaux,2
+Morphologique,rizAccessible15min_ha,28.42
+Morphologique,rizVue2km_ha,135.74
+Morphologique,tpi_m,51.3
+Semantique,aPourUsage,herbe
+Semantique,groupeP1,B
+Semantique,hypotheseUsagePasse,"hypothèse : type 2 de Gadal possible (site seigneurial en hauteur), emboîté"
+Semantique,identifiant,B024
+Semantique,periodeOccupation,XIIIe-XIVe siècle – XIXe siècle

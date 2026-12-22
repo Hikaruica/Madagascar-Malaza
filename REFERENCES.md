@@ -46,3 +46,20 @@ Le contrôle confirme que la référence existe ; il ne dit pas si elle soutient
 - ✓ Rousseeuw, P. J. (1987). Silhouettes: A graphical aid to the interpretation and validation of cluster analysis. *Journal of Computational and Applied Mathematics, 20*, 53–65. https://doi.org/10.1016/0377-0427(87)90125-7
 - **À vérifier** – Weiss, A. (2001). *Topographic position and landforms analysis* [Poster]. ESRI User Conference, San Diego (origine de l'indice TPI).
 - **À vérifier** – Tobler, W. (1993). *Three presentations on geographical analysis and modeling* (NCGIA Technical Report 93-1).
+
+## P2 – Analyse spatiale (Martin, contrôle du 23/12/2026 : ✓ = notice relue en ligne – Crossref, éditeur ou bibliothèque)
+- ✓ O'Callaghan, J. F., & Mark, D. M. (1984). The extraction of drainage networks from digital elevation data. *Computer Vision, Graphics, and Image Processing, 28*(3), 323–344. https://doi.org/10.1016/S0734-189X(84)80011-0
+- ✓ Clark, P. J., & Evans, F. C. (1954). Distance to nearest neighbor as a measure of spatial relationships in populations. *Ecology, 35*(4), 445–453. https://doi.org/10.2307/1931034
+- ✓ Ripley, B. D. (1977). Modelling spatial patterns. *Journal of the Royal Statistical Society: Series B (Methodological), 39*(2), 172–192. https://doi.org/10.1111/j.2517-6161.1977.tb01615.x
+- ✓ Baddeley, A., Diggle, P. J., Hardegen, A., Lawrence, T., Milne, R. K., & Nair, G. (2014). On tests of spatial pattern based on simulation envelopes. *Ecological Monographs, 84*(3), 477–489. https://doi.org/10.1890/13-2042.1
+- ✓ Ester, M., Kriegel, H.-P., Sander, J., & Xu, X. (1996). A density-based algorithm for discovering clusters in large spatial databases with noise. In *Proceedings of the Second International Conference on Knowledge Discovery and Data Mining (KDD-96)* (pp. 226–231). AAAI Press.
+- ✓ Holm, S. (1979). A simple sequentially rejective multiple test procedure. *Scandinavian Journal of Statistics, 6*(2), 65–70.
+- ✓ Vita-Finzi, C., & Higgs, E. S. (1970). Prehistoric economy in the Mount Carmel area of Palestine: Site catchment analysis. *Proceedings of the Prehistoric Society, 36*, 1–37. https://doi.org/10.1017/S0079497X00013074
+- ✓ Chisholm, M. (1962). *Rural settlement and land use: An essay in location*. Hutchinson.
+- Tobler (1993) et Weiss (2001) : voir « Méthodes » ci-dessus (toujours à vérifier).
+
+## P3 – Ontologie (Martin)
+- ✓ Open Geospatial Consortium. (2024). *OGC GeoSPARQL – A geographic query language for RDF data* (Version 1.1, OGC 22-047r1; N. J. Car, T. Homburg, M. Perry et al., Eds.). https://docs.ogc.org/is/22-047r1/22-047r1.html (**année de publication à vérifier** : soumis le 20/04/2023)
+- **À vérifier** – W3C OWL Working Group. (2012). *OWL 2 Web Ontology Language: Profiles (Second Edition)*. W3C Recommendation. https://www.w3.org/TR/owl2-profiles/ (profil OWL 2 RL, utilisé par le raisonneur `owlrl`)
+- **À vérifier** – Harris, S., & Seaborne, A. (Eds.). (2013). *SPARQL 1.1 Query Language*. W3C Recommendation. https://www.w3.org/TR/sparql11-query/
+- Logiciels : `rdflib` (graphe et SPARQL), `owlrl` (raisonneur OWL 2 RL), `pysheds` (comblement des cuvettes, directions D8), `scikit-image` (temps de marche), `scikit-learn` (DBSCAN), Graphviz (schéma).

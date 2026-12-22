@@ -1,0 +1,173 @@
+id,altitude_m,position,dans_zone,vallee_025,territoire,unite,site_territoire,x,y
+S003,1306.8,bas de pente ou fond,True,46,0,3,B008,750915.0,7925355.0
+S004,1258.0,bas de pente ou fond,True,32,32,3,D04,745065.0,7925265.0
+S005,1268.3,bas de pente ou fond,True,21,25,3,B003,748365.0,7925025.0
+S008,1265.8,bas de pente ou fond,True,31,3,3,B024,747945.0,7924275.0
+S009,1302.8,bas de pente ou fond,True,55,20,3,B018,750135.0,7924095.0
+S010,1247.5,replat,True,25,21,4,B021,745035.0,7923615.0
+S011,1247.9,bas de pente ou fond,True,32,21,4,B021,745605.0,7923465.0
+S012,1280.4,bas de pente ou fond,True,59,4,3,B026,747465.0,7923315.0
+S013,1247.8,bas de pente ou fond,True,11,21,4,B021,745575.0,7923255.0
+S014,1273.9,bas de pente ou fond,True,15,5,3,B028,749085.0,7923075.0
+S015,1267.1,bas de pente ou fond,True,4,20,3,B018,750855.0,7922625.0
+S018,1252.0,replat,True,40,19,1,B051,745335.0,7921965.0
+S019,1261.7,replat,True,10,33,1,D05,746235.0,7921845.0
+S020,1251.9,bas de pente ou fond,True,13,33,4,D05,746745.0,7921815.0
+S021,1260.4,bas de pente ou fond,True,2,17,4,B045,747555.0,7921455.0
+S022,1251.1,bas de pente ou fond,True,48,8,4,B055,750795.0,7921365.0
+S023,1260.7,bas de pente ou fond,True,11,14,4,B049,748995.0,7921155.0
+S024,1277.3,bas de pente ou fond,True,2,29,2,Z427,747465.0,7920855.0
+S025,1265.9,replat,True,11,8,3,B055,750645.0,7920795.0
+S026,1276.9,bas de pente ou fond,True,40,23,2,B053,746505.0,7920645.0
+S034,1309.0,bas de pente ou fond,True,46,0,3,B008,750555.0,7925415.0
+S035,1248.4,replat,True,3,32,4,D04,745815.0,7924725.0
+S036,1252.4,bas de pente ou fond,True,3,26,3,B013,746115.0,7924485.0
+S037,1249.1,bas de pente ou fond,True,32,26,3,B013,745905.0,7924335.0
+S038,1294.2,bas de pente ou fond,True,17,1,3,B017,749175.0,7924035.0
+S040,1302.2,bas de pente ou fond,True,12,5,3,B028,749475.0,7923285.0
+S042,1247.3,replat,True,25,21,4,B021,745185.0,7923225.0
+S043,1286.7,bas de pente ou fond,True,15,5,3,B028,749145.0,7923225.0
+S044,1249.8,bas de pente ou fond,True,11,21,4,B021,746445.0,7922925.0
+S045,1267.7,bas de pente ou fond,True,49,20,3,B018,750495.0,7922865.0
+S046,1258.8,bas de pente ou fond,True,45,13,2,B031,748695.0,7922625.0
+S047,1247.8,bas de pente ou fond,True,11,4,4,B026,747105.0,7922535.0
+S048,1253.9,bas de pente ou fond,True,12,5,4,B028,749415.0,7922445.0
+S049,1253.5,replat,True,43,33,1,D05,745755.0,7922175.0
+S050,1248.7,bas de pente ou fond,True,11,15,4,B035,747825.0,7922055.0
+S051,1254.8,bas de pente ou fond,True,11,34,2,D21,748005.0,7921725.0
+S052,1258.7,bas de pente ou fond,True,2,17,4,B045,747375.0,7921485.0
+S055,1278.0,bas de pente ou fond,True,54,14,2,B049,749265.0,7920855.0
+S056,1280.2,bas de pente ou fond,True,53,24,3,B052,748695.0,7920705.0
+S062,1264.3,bas de pente ou fond,True,32,25,3,B003,747885.0,7925955.0
+S064,1257.9,bas de pente ou fond,True,27,32,3,D04,745125.0,7925715.0
+S065,1348.0,bas de pente ou fond,True,46,0,3,B008,750765.0,7925685.0
+S066,1248.5,replat,True,32,32,4,D04,745545.0,7925235.0
+S067,1315.3,bas de pente ou fond,True,46,28,3,Z134,750975.0,7925115.0
+S068,1273.6,versant,True,21,25,3,B003,748335.0,7924995.0
+S069,1267.1,bas de pente ou fond,True,32,0,3,B008,750225.0,7924875.0
+S070,1251.4,replat,True,6,32,4,D04,745095.0,7924635.0
+S071,1290.1,bas de pente ou fond,True,32,28,3,Z134,750345.0,7924335.0
+S072,1269.3,bas de pente ou fond,True,34,26,2,B013,746625.0,7924275.0
+S073,1291.5,bas de pente ou fond,True,18,20,4,B018,750735.0,7924095.0
+S074,1307.2,bas de pente ou fond,True,18,20,3,B018,750795.0,7924005.0
+S076,1266.8,bas de pente ou fond,True,11,4,3,B026,746715.0,7922955.0
+S077,1265.8,bas de pente ou fond,True,15,5,2,B028,749115.0,7922925.0
+S078,1246.8,replat,True,32,21,4,B021,745305.0,7922595.0
+S080,1251.0,bas de pente ou fond,True,48,8,4,B055,750705.0,7921245.0
+S081,1260.0,bas de pente ou fond,True,13,7,4,B048,747015.0,7921065.0
+S083,1261.3,bas de pente ou fond,True,23,11,4,B060,750705.0,7920195.0
+S087,1334.9,bas de pente ou fond,True,20,0,3,B008,750855.0,7926075.0
+S088,1276.3,bas de pente ou fond,True,33,25,3,B003,748605.0,7925895.0
+S089,1287.8,bas de pente ou fond,True,33,25,3,B003,749055.0,7925745.0
+S090,1258.5,bas de pente ou fond,True,17,25,3,B003,748665.0,7925055.0
+S091,1297.0,bas de pente ou fond,True,18,20,3,B018,750825.0,7924065.0
+S092,1304.7,bas de pente ou fond,True,9,20,3,B018,750135.0,7923675.0
+S093,1288.8,bas de pente ou fond,True,59,3,3,B024,747765.0,7923375.0
+S094,1253.2,bas de pente ou fond,True,11,21,2,B021,746055.0,7923225.0
+S095,1252.4,replat,True,32,19,1,B051,745545.0,7922265.0
+S098,1260.7,replat,True,40,19,1,B051,745215.0,7921275.0
+S101,1247.6,bas de pente ou fond,True,47,19,4,B051,745065.0,7920615.0
+S102,1293.3,bas de pente ou fond,True,26,29,4,Z427,747555.0,7920315.0
+S103,1291.1,bas de pente ou fond,True,53,24,3,B052,748725.0,7920255.0
+S107,1259.4,bas de pente ou fond,True,32,25,3,B003,747615.0,7926135.0
+S108,1278.4,bas de pente ou fond,True,33,25,3,B003,748305.0,7926075.0
+S109,1252.8,replat,True,27,32,4,D04,745575.0,7926045.0
+S112,1317.9,bas de pente ou fond,True,31,1,2,B017,749325.0,7923825.0
+S113,1313.3,bas de pente ou fond,True,49,20,3,B018,749895.0,7923525.0
+S114,1288.3,bas de pente ou fond,True,49,20,3,B018,749955.0,7923225.0
+S115,1254.5,bas de pente ou fond,True,11,21,3,B021,746355.0,7923105.0
+S116,1263.8,bas de pente ou fond,True,11,4,3,B026,747405.0,7922895.0
+S117,1246.7,replat,True,40,21,4,B021,745005.0,7922325.0
+S118,1246.6,replat,True,40,19,4,B051,745095.0,7922235.0
+S119,1255.6,bas de pente ou fond,True,13,33,4,D05,746895.0,7921545.0
+S120,1258.4,bas de pente ou fond,True,13,7,2,B048,746865.0,7921185.0
+S123,1249.2,replat,True,32,32,4,D04,746145.0,7925985.0
+S124,1314.8,bas de pente ou fond,True,42,30,3,Z075,749775.0,7925595.0
+S126,1259.8,bas de pente ou fond,True,32,25,3,B003,747765.0,7925025.0
+S127,1279.3,bas de pente ou fond,True,52,2,2,B020,746835.0,7923345.0
+S128,1280.6,bas de pente ou fond,True,9,20,3,B018,750645.0,7923315.0
+S129,1278.0,bas de pente ou fond,True,12,5,3,B028,749535.0,7923135.0
+S130,1247.1,replat,True,11,21,4,B021,745515.0,7922985.0
+S131,1268.7,bas de pente ou fond,True,11,4,3,B026,746955.0,7922985.0
+S132,1263.7,bas de pente ou fond,True,45,31,2,Z252,748635.0,7922865.0
+S133,1264.1,bas de pente ou fond,True,4,20,3,B018,750825.0,7922535.0
+S136,1249.1,replat,True,32,32,4,D04,746475.0,7926105.0
+S137,1271.6,bas de pente ou fond,True,32,30,3,Z075,749355.0,7924965.0
+S138,1281.3,bas de pente ou fond,True,32,1,3,B017,749115.0,7924635.0
+S139,1312.7,bas de pente ou fond,True,31,3,3,B024,748455.0,7923375.0
+S140,1309.8,versant,True,45,3,3,B024,748215.0,7923075.0
+S142,1247.5,replat,True,43,21,4,B021,745905.0,7922385.0
+S144,1265.5,bas de pente ou fond,True,16,27,3,Z480,749595.0,7920345.0
+S151,1256.7,bas de pente ou fond,True,32,25,4,B003,747915.0,7925865.0
+S153,1291.4,bas de pente ou fond,True,32,1,3,B017,749475.0,7924545.0
+S154,1249.6,bas de pente ou fond,True,52,21,4,B021,745935.0,7924005.0
+S155,1307.6,bas de pente ou fond,True,55,1,2,B017,749625.0,7923945.0
+S156,1258.2,bas de pente ou fond,True,52,21,2,B021,746235.0,7923525.0
+S158,1249.3,replat,True,32,32,4,D04,745575.0,7925415.0
+S160,1295.3,bas de pente ou fond,True,9,20,3,B018,750345.0,7923555.0
+S161,1295.8,bas de pente ou fond,True,36,3,3,B024,748155.0,7923495.0
+S162,1254.2,bas de pente ou fond,True,49,22,3,B041,750105.0,7922415.0
+S163,1257.9,replat,True,10,33,1,D05,746055.0,7922115.0
+S170,1249.2,replat,True,41,32,4,D04,746175.0,7926135.0
+S171,1249.6,bas de pente ou fond,True,31,32,4,D04,746625.0,7925655.0
+S172,1264.1,bas de pente ou fond,True,17,25,4,B003,748665.0,7924725.0
+S174,1248.4,replat,True,11,34,4,D21,748125.0,7922265.0
+S177,1257.7,bas de pente ou fond,True,22,32,2,D04,746295.0,7924665.0
+S178,1249.2,bas de pente ou fond,True,19,34,4,D21,748335.0,7922175.0
+S179,1249.5,replat,True,28,19,1,B051,745065.0,7921785.0
+S180,1256.5,bas de pente ou fond,True,11,22,2,B041,749445.0,7921305.0
+S184,1251.2,bas de pente ou fond,True,32,25,4,B003,747075.0,7925985.0
+S185,1274.0,bas de pente ou fond,True,31,25,3,B003,748185.0,7924485.0
+S188,1281.5,bas de pente ou fond,True,8,2,3,B020,747165.0,7923585.0
+S189,1283.8,bas de pente ou fond,True,53,24,3,B052,748365.0,7920405.0
+S191,1296.0,bas de pente ou fond,True,55,1,3,B017,749625.0,7924215.0
+S192,1250.1,replat,True,13,33,4,D05,746685.0,7922085.0
+S194,1252.4,bas de pente ou fond,True,29,26,3,B013,746235.0,7924035.0
+S196,1285.9,bas de pente ou fond,True,12,5,3,B028,749295.0,7923165.0
+S197,1248.4,bas de pente ou fond,True,11,34,4,D21,748035.0,7922085.0
+S198,1262.6,replat,True,40,33,1,D05,746145.0,7921665.0
+S200,1249.2,replat,True,32,32,4,D04,746595.0,7925895.0
+S201,1269.3,bas de pente ou fond,True,32,30,4,Z075,749535.0,7925385.0
+S203,1255.8,bas de pente ou fond,True,11,8,2,B055,749895.0,7920885.0
+S205,1256.7,replat,True,27,32,4,D04,745335.0,7926045.0
+S206,1276.7,bas de pente ou fond,True,32,28,2,Z134,750585.0,7924695.0
+S207,1269.5,bas de pente ou fond,True,40,9,2,B056,746295.0,7920825.0
+S210,1264.2,bas de pente ou fond,True,59,18,3,B014,747075.0,7924125.0
+S211,1284.4,bas de pente ou fond,True,9,20,3,B018,750915.0,7923555.0
+S212,1249.8,bas de pente ou fond,True,45,31,4,Z252,748095.0,7922655.0
+S213,1250.7,bas de pente ou fond,True,48,8,4,B055,750525.0,7921185.0
+S215,1330.6,bas de pente ou fond,True,50,0,3,B008,750525.0,7926135.0
+S216,1252.6,bas de pente ou fond,True,32,25,4,B003,747495.0,7925565.0
+S217,1253.8,bas de pente ou fond,True,31,32,3,D04,747075.0,7925235.0
+S218,1255.4,replat,True,35,16,4,B042,747105.0,7921845.0
+S221,1285.9,bas de pente ou fond,True,46,0,2,B008,750255.0,7925265.0
+S222,1247.6,replat,True,25,21,4,B021,745185.0,7923915.0
+S223,1263.6,bas de pente ou fond,True,11,4,3,B026,747735.0,7922955.0
+S224,1249.6,bas de pente ou fond,True,11,22,4,B041,749055.0,7921605.0
+S226,1279.4,bas de pente ou fond,True,59,4,3,B026,747405.0,7923345.0
+S227,1270.7,bas de pente ou fond,True,53,24,3,B052,748185.0,7920645.0
+S228,1248.2,bas de pente ou fond,True,32,21,4,B021,745695.0,7923765.0
+S229,1314.9,bas de pente ou fond,True,30,30,3,Z075,749385.0,7925715.0
+S230,1263.6,bas de pente ou fond,True,52,2,3,B020,746535.0,7923645.0
+S232,1261.6,bas de pente ou fond,True,12,5,3,B028,749115.0,7922385.0
+S233,1250.9,bas de pente ou fond,True,12,22,4,B041,749355.0,7922055.0
+S234,1266.6,bas de pente ou fond,True,53,24,3,B052,748695.0,7920915.0
+S236,1255.8,bas de pente ou fond,True,11,22,3,B041,748845.0,7921725.0
+S237,1345.9,bas de pente ou fond,True,50,30,3,Z075,749865.0,7926135.0
+S238,1248.7,replat,True,32,32,4,D04,746205.0,7925265.0
+S243,1292.9,versant,True,59,3,3,B024,747795.0,7923675.0
+S246,1252.1,bas de pente ou fond,True,11,22,3,B041,749805.0,7921785.0
+S247,1280.4,bas de pente ou fond,True,16,27,3,Z480,749445.0,7920345.0
+S249,1320.7,bas de pente ou fond,True,33,25,3,B003,748935.0,7926135.0
+S252,1258.2,bas de pente ou fond,True,53,24,4,B052,748005.0,7921125.0
+S255,1255.9,bas de pente ou fond,True,19,13,2,B031,748635.0,7922175.0
+S256,1307.2,bas de pente ou fond,True,26,29,3,Z427,747555.0,7920195.0
+S259,1339.1,bas de pente ou fond,True,50,30,3,Z075,750195.0,7926045.0
+S260,1250.6,bas de pente ou fond,True,13,33,4,D05,746535.0,7921965.0
+S261,1276.6,bas de pente ou fond,True,54,14,3,B049,749355.0,7920525.0
+S262,1262.1,bas de pente ou fond,True,12,5,3,B028,749475.0,7922805.0
+S263,1264.3,bas de pente ou fond,True,29,2,3,B020,746625.0,7923915.0
+S264,1252.7,bas de pente ou fond,True,48,11,4,B060,750885.0,7920945.0
+S265,1251.2,bas de pente ou fond,True,32,25,4,B003,747315.0,7925745.0
+S268,1294.2,bas de pente ou fond,True,42,30,3,Z075,749985.0,7925505.0
+S269,1260.0,replat,True,40,19,1,B051,745575.0,7921305.0

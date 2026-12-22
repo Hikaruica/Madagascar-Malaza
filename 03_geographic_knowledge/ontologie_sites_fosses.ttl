@@ -138,7 +138,7 @@ mlz:indetermine a mlz:UsageActuel ; rdfs:label "indéterminé (lecteurs en désa
 mlz:aPourPosition a owl:ObjectProperty , owl:FunctionalProperty ; rdfs:label "est situé sur"@fr ;
     rdfs:domain mlz:SiteAFosses ; rdfs:range mlz:PositionTopographique ; mlz:pointDeVue mlz:Morphologique .
 mlz:domine a owl:ObjectProperty ; rdfs:label "domine"@fr ;
-    skos:definition "Le site voit au moins 0,5 ha de la rizière de la vallée dans 2 km, depuis plus haut qu'elle (P2)."@fr ;
+    skos:definition "Le site a vue sur la vallée : il voit au moins 0,5 ha de sa rizière dans un rayon de 2 km (P2)."@fr ;
     rdfs:domain mlz:SiteAFosses ; rdfs:range mlz:Vallee .
 mlz:estAdjacenteA a owl:ObjectProperty , owl:SymmetricProperty ; rdfs:label "est adjacente à"@fr ;
     skos:definition "Deux vallées dont les bassins se touchent."@fr ; rdfs:domain mlz:Vallee ; rdfs:range mlz:Vallee .
@@ -182,7 +182,7 @@ mlz:aPourEnceinte a owl:ObjectProperty ; rdfs:label "a pour enceinte"@fr ; owl:i
 mlz:enceinteDe a owl:ObjectProperty ; rdfs:subPropertyOf mlz:faitPartieDe .
 mlz:aPourTerritoire a owl:ObjectProperty , owl:FunctionalProperty ; rdfs:label "a pour territoire"@fr ;
     rdfs:domain mlz:SiteAFosses ; rdfs:range mlz:Territoire .
-mlz:aPourUsage a owl:ObjectProperty ; rdfs:label "a pour usage actuel"@fr ; rdfs:range mlz:UsageActuel ; mlz:pointDeVue mlz:Semantique .
+mlz:aPourUsage a owl:ObjectProperty ; rdfs:label "a pour usage actuel"@fr ; rdfs:domain mlz:SiteAFosses ; rdfs:range mlz:UsageActuel ; mlz:pointDeVue mlz:Semantique .
 
 #################################################################
 # Attributs (propriétés de données), rangés par point de vue
