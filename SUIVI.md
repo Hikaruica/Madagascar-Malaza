@@ -2,7 +2,7 @@
 
 > **À lire en reprenant le travail**, par Lou, Martin ou un Claude, après une pause ou quand la limite d'utilisation est atteinte. Le détail des règles est dans `BRIEF_AGENTS.md` ; l'état de chaque production dans `etat_projet.json`.
 
-## ▶ P2 ET P3 (MARTIN) – FAITES LE 22-23/12/2026 (reste : rédaction)
+## ▶ P2 ET P3 (MARTIN) – FAITES LE 22-23/12/2026, VALIDÉES PAR LE VÉRIFICATEUR (3e contrôle) – reste : rédaction
 **À dire à Claude** : « Fais `git pull`, lis `SUIVI.md` et les README de `02_geodata_processing/` et `03_geographic_knowledge/`. »
 
 **P2 – organisation territoriale** (`02_geodata_processing/`, 3 notebooks exécutés, contrôles automatiques OK, revus après le vérificateur du 23/12) :

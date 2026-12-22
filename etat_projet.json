@@ -107,7 +107,7 @@
     "P2_organisation_territoriale": {
       "fichier": "02_geodata_processing/",
       "version": "v2 (23/12)",
-      "statut": "fait",
+      "statut": "valide",
       "depend_de": [
         "inventaire_sites",
         "typologie",
@@ -115,19 +115,19 @@
         "eau_systeme"
       ],
       "responsable": "Martin",
-      "note": "3 notebooks, contrôles OK ; vérificateur 23/12 : a_corriger (13 défauts) → tous corrigés (hauteurs = sommets et replats à TPI > 0, Holm sur 8 tests du système, conclusions nuancées, figures) ; 2e contrôle en cours"
+      "note": "3 notebooks, contrôles OK ; vérificateur : a_corriger (23/12, 13 défauts) → a_corriger (4 défauts) → valide au 3e contrôle (commit ce54333) ; reste : rédaction"
     },
     "P3_ontologie": {
       "fichier": "03_geographic_knowledge/",
       "version": "v2 (23/12)",
-      "statut": "fait",
+      "statut": "valide",
       "depend_de": [
         "inventaire_sites",
         "typologie",
         "P2_organisation_territoriale"
       ],
       "responsable": "Martin",
-      "note": "ontologie + graphe + OWL 2 RL (contrôle d'erreurs owlrl avec auto-test) + 6 requêtes ; défauts du vérificateur corrigés ; 2e contrôle en cours"
+      "note": "ontologie + graphe (4 427 triplets) + OWL 2 RL (0 erreur, auto-test) + 6 requêtes SPARQL ; vérificateur : valide au 3e contrôle (ce54333) ; reste : rédaction"
     },
     "inventaire_provisoire": {
       "fichier": "data/annexes/sites_inventaire_provisoire.gpkg",
