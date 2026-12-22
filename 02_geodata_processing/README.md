@@ -33,7 +33,7 @@ Il n'y a **pas d'eau permanente visible à 10 m** dans la zone (P1 : 0 ha, confi
 
 **Pourquoi deux hasards ?** 31 des 35 sites sont sur un sommet ou un replat. Comparés à des points pris n'importe où, ils sembleront forcément « au-dessus des vallées ». Le vrai test de l'hypothèse 1 est donc : *parmi les hauteurs, les sites choisissent-ils celles qui sont les mieux placées pour l'eau ?*
 
-**Quelles hauteurs ?** On garde les sommets et les replats **au-dessus de leur voisinage** (TPI > 0). La règle de la P1 classe aussi en « replat » des fonds de plaine plats. 75 % des replats tirés au hasard avaient un TPI négatif et 63 % étaient dans la rizière, alors que les 6 sites sur replat ont tous un TPI de +2,3 à +4,6 m. Sur les 400 points tirés, 279 sont gardés, ce qui reste un tirage uniforme sur ces hauteurs. **Ce choix compte** : avec les fonds de plaine, les sites semblaient plus loin de la rizière que les hauteurs (p brute 0,013), ce qui n'était qu'un artefact (`resultats/sensibilite_definition_hauteurs.csv`).
+**Quelles hauteurs ?** On garde les sommets et les replats **au-dessus de leur voisinage** (TPI > 0) : une hauteur est un lieu plus haut que ce qui l'entoure. *Cette condition est une correction faite le 23/12/2026, après une première lecture des résultats* : la règle de la P1 classe aussi en « replat » des fonds de plaine plats (75 % des replats tirés au hasard avaient un TPI négatif et 63 % étaient dans la rizière). Elle n'écarte aucun site (les 6 sites sur replat ont un TPI de +2,3 à +4,6 m). Sur les 400 points tirés, 279 sont gardés, ce qui reste un tirage uniforme sur ces hauteurs. **Ce choix compte** : avec les fonds de plaine, les sites semblaient plus loin de la rizière que les hauteurs (p brute 0,013), ce qui n'était qu'un artefact (`resultats/sensibilite_definition_hauteurs.csv`).
 
 ## Résultats
 
@@ -52,9 +52,9 @@ Il n'y a **pas d'eau permanente visible à 10 m** dans la zone (P1 : 0 ha, confi
 | Vallées rizicoles contrôlées | 3 | 2 | 2 | 1,00 / 1,00 (p brute 0,27) |
 
 - **Contre toute la zone**, les sites sont en position dominante (TPI), au-dessus des sources probables et un peu à l'écart de la rizière : au-dessus des fonds, pas dedans.
-- **Contre les hauteurs, aucun écart ne reste net après correction.** La seule tendance va dans le sens de l'hypothèse 1 : les sites voient deux fois plus de rizière à moins de 1 km (20 ha contre 10 ha ; p brute 0,006, p de Holm 0,08 ; Kolmogorov-Smirnov, ajouté après relecture : p de Holm 0,15). Elle n'est **pas établie**.
+- **Contre les hauteurs, aucun écart ne reste net après correction.** La seule tendance va dans le sens de l'hypothèse 1 : les sites voient deux fois plus de rizière à moins de 1 km (20 ha contre 10 ha ; p brute 0,006, p de Holm 0,08 ; Kolmogorov-Smirnov, ajouté après relecture : p de Holm 0,15). Elle n'est **pas établie**, et elle **n'apparaît qu'avec la définition corrigée des hauteurs** : avec les replats de fond, les hauteurs voient autant de rizière proche que les sites (19 ha contre 20 ha, p brute 0,85).
 - 57 % des sites [41 ; 72] contrôlent une à trois vallées, contre 63 % des hauteurs [58 ; 69] (p = 0,47).
-- Le seuil des sources (têtes de vallon de 2, 5 ou 10 ha) ne fait jamais apparaître de sites plus proches des sources que les hauteurs.
+- Le seuil des sources (têtes de vallon de 2, 5 ou 10 ha) ne fait jamais apparaître de sites **nettement** plus proches des sources que les hauteurs (un peu plus proches en médiane à 5 et 10 ha, sans signification).
 - **Malaza** est un poste de vue. Parmi les hauteurs au hasard, il est au 95e centile pour le TPI, au 98-99e pour l'éloignement et le dénivelé au-dessus de la rizière, et au 96e pour l'étendue de la vue. Il n'est qu'au 38e centile pour la rizière à moins de 15 min.
 
 ### 2. Organisation du système (`figures/repartition_sites.png`, `figures/territoires_vallees_controlees.png`, `resultats/tests_systeme_holm.csv`)
@@ -87,9 +87,9 @@ Corrigées ensemble (Holm, 8 tests), **aucune p n'est sous 0,05 : la plus petite
 
 ## Ce qu'on peut conclure
 
-À cette échelle et avec ces données, **les sites occupent les hauteurs qui dominent un réseau dense de vallées rizicoles, mais on ne montre pas qu'ils choisissent les hauteurs les mieux placées pour l'eau.** Parmi les hauteurs, ils ne sont ni plus près des sources probables, ni plus près de la rizière.
+À cette échelle et avec ces données, **les sites occupent les hauteurs qui dominent un réseau dense de vallées rizicoles, mais on ne montre pas qu'ils choisissent les hauteurs les mieux placées pour l'eau.** Parmi les hauteurs, ils ne sont pas nettement plus près des sources probables ni de la rizière : on ne les distingue pas des autres hauteurs.
 
-L'hypothèse 1 n'est pas réfutée pour autant : les sources réelles sont inconnues, le MNT est de 30 m, et l'eau et les forêts ont pu changer depuis l'occupation (hypothèse 3 de Gadal). Les tendances qui vont dans son sens, aucune établie, portent toutes sur la **vue** : plus de rizière visible à moins de 1 km, plus d'autres sites visibles, Malaza au premier rang. C'est la piste à tester ensuite (MNT Pléiades, vérification de terrain, autres inventaires).
+L'hypothèse 1 n'est pas réfutée pour autant : les sources réelles sont inconnues, le MNT est de 30 m, et l'eau et les forêts ont pu changer depuis l'occupation (hypothèse 3 de Gadal). Les tendances qui vont dans son sens, aucune établie, portent toutes sur la **vue** : plus de rizière visible à moins de 1 km (seulement avec la définition corrigée des hauteurs), plus d'autres sites visibles, Malaza au premier rang. C'est la piste à tester ensuite (MNT Pléiades, vérification de terrain, autres inventaires).
 
 ## Limites
 

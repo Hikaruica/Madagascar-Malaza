@@ -107,7 +107,7 @@ mlz:Territoire a owl:Class ; rdfs:subClassOf mlz:ObjetGeographique ; rdfs:label 
     skos:definition "Cellules plus proches de ce site que de tout autre en temps de marche (Tobler), à moins de 30 min (P2)."@fr .
 mlz:UnitePaysagere a owl:Class ; rdfs:subClassOf mlz:ObjetGeographique ; rdfs:label "unité paysagère de Gadal"@fr .
 mlz:UniteS1 a owl:Class ; rdfs:subClassOf mlz:UnitePaysagere ; rdfs:label "S1 : replat en hauteur"@fr ;
-    skos:definition "Replat en hauteur avec l'habitat, les tombes, les sources et une vue étendue (Gadal) ; P2 : sommet ou replat d'un seul tenant autour du site."@fr .
+    skos:definition "Replat en hauteur avec l'habitat, les tombes, les sources et une vue étendue (Gadal) ; P2 : sommet ou replat à TPI > 0, d'un seul tenant autour du site."@fr .
 mlz:UniteS2 a owl:Class ; rdfs:subClassOf mlz:UnitePaysagere ; rdfs:label "S2 : populations dominées (hypothèse)"@fr ;
     skos:definition "Zone des populations « dominées » (Gadal) ; P2 : pentes hors S1 et hors rizière à moins de 5 min du site. Unité sociale non visible sur les images : approximation."@fr .
 mlz:UniteS3 a owl:Class ; rdfs:subClassOf mlz:UnitePaysagere ; rdfs:label "S3 : cultures sèches"@fr ;
