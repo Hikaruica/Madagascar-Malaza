@@ -1,6 +1,20 @@
-# Suivi du projet – où on en est (mis à jour le 18/12/2026)
+# Suivi du projet – où on en est (mis à jour le 23/12/2026)
 
 > **À lire en reprenant le travail**, par Lou, Martin ou un Claude, après une pause ou quand la limite d'utilisation est atteinte. Le détail des règles est dans `BRIEF_AGENTS.md` ; l'état de chaque production dans `etat_projet.json`.
+
+## ▶ P2 ET P3 (MARTIN) – FAITES LE 22-23/12/2026 (reste : rédaction)
+**À dire à Claude** : « Fais `git pull`, lis `SUIVI.md` et les README de `02_geodata_processing/` et `03_geographic_knowledge/`. »
+
+**P2 – organisation territoriale** (`02_geodata_processing/`, 3 notebooks exécutés, contrôles automatiques OK) :
+1. `01_couches_eau_vallees` : mesures de la P1 retrouvées (écart ≤ 0,5 m) ; réseau d'eau tiré du MNT (D8, seuil 0,25 km², comparé à OSM) ; 60 vallées dont 38 rizicoles ; 172 sources probables (têtes de vallon de 5 ha).
+2. `02_sites_contre_hasard` : 35 sites contre 400 points au hasard sur la zone et 400 sur les hauteurs. Contre la zone : sites en position dominante (TPI 9,6 m contre −1,1 m, p corrigée 0,02). **Contre les hauteurs : aucune différence** (eau, sources, rizière vue ou accessible, vallées contrôlées).
+3. `03_organisation_territoriale` : ni regroupement ni régularité au-delà du relief ; pas de hiérarchie autour des sites emboîtés ; **les sites se voient entre eux plus que le hasard (40 % contre 28 % des paires de 1 à 3 km, p = 0,025, non significatif après Holm)** ; Malaza voit 21 sites (le plus haut du réseau) ; 34/38 vallées rizicoles contrôlées (hasard : 31 [27 ; 36]) ; territoires en temps de marche ; S1-S4 ; 10 réglages testés.
+
+**P3 – ontologie** (`03_geographic_knowledge/`) : schéma Turtle (37 classes, 20 relations, 22 attributs, 3 points de vue de Gadal), graphe rempli depuis la P1 et la P2 (4 427 triplets), raisonnement OWL 2 RL (6 810 triplets déduits, cohérent), 6 requêtes SPARQL, schéma PNG. 31 sites sur 35 sont « seigneuriaux possibles » : le critère du type 2 trie peu.
+
+**Pour Lou** : la P2 n'a **pas** de résultat qui dépend fortement des rizières de versant (les conclusions tiennent sur 10 réglages) ; mais « rizière vue » et « vallées contrôlées » sous-estiment la rizière de terrasse (limite écrite). Chiffres de la P1 utilisés : `data/sites_inventaire.gpkg` (35 sites), `riziere_rf_optique_systeme.tif`, `MNT_altitude_GLO30_systeme.tif`.
+
+**Reste à faire (Martin)** : rédaction de la P2 et de la P3 à partir des README ; vérifier les 2 références « à vérifier » de la section P3 de `REFERENCES.md` (OWL 2 Profiles, SPARQL 1.1) et l'année de GeoSPARQL 1.1.
 
 ## ▶ REPRENDRE ICI (19/12/2026) – ANALYSE DE LA P1 FINIE (reste : rédaction, rangement)
 **À dire à Claude** : « Fais `git pull`, lis `SUIVI.md` (REPRENDRE ICI) et `BRIEF_AGENTS.md`. »

@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-19",
+  "mis_a_jour": "2026-12-23",
   "cadre": "système territorial des sites à fossés autour de Malaza (depuis le 17/12/2026)",
   "regle": "quand une production change, toutes celles qui en dépendent passent à 'a_revalider'",
   "productions": {
@@ -106,26 +106,28 @@
     },
     "P2_organisation_territoriale": {
       "fichier": "02_geodata_processing/",
-      "version": null,
-      "statut": "a_faire",
+      "version": "v1 (23/12)",
+      "statut": "fait",
       "depend_de": [
         "inventaire_sites",
         "typologie",
         "rizieres_systeme",
         "eau_systeme"
       ],
-      "responsable": "Martin"
+      "responsable": "Martin",
+      "note": "3 notebooks exécutés, contrôles OK ; 35 sites contre 800 points aléatoires ; tests du système ; 10 réglages ; en attente du vérificateur"
     },
     "P3_ontologie": {
       "fichier": "03_geographic_knowledge/",
-      "version": null,
-      "statut": "a_faire",
+      "version": "v1 (23/12)",
+      "statut": "fait",
       "depend_de": [
         "inventaire_sites",
         "typologie",
         "P2_organisation_territoriale"
       ],
-      "responsable": "Martin"
+      "responsable": "Martin",
+      "note": "ontologie Turtle + graphe (4 427 triplets) + OWL 2 RL + 6 requêtes SPARQL ; en attente du vérificateur"
     },
     "inventaire_provisoire": {
       "fichier": "data/annexes/sites_inventaire_provisoire.gpkg",
