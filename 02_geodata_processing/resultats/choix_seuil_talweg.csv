@@ -1,0 +1,6 @@
+seuil_km2,n_vallees,n_vallees_rizicoles_2ha,longueur_talwegs_km,part_talwegs_avec_riziere,osm_retrouve_60m,osm_retrouve_150m,osm_retrouve_250m
+0.05,270,82,116.2,0.823,0.62,0.97,1.0
+0.1,150,68,90.3,0.893,0.56,0.91,1.0
+0.25,60,38,57.6,0.95,0.45,0.78,0.93
+0.5,26,24,43.6,0.96,0.38,0.68,0.88
+1.0,17,17,30.4,0.969,0.28,0.57,0.79
