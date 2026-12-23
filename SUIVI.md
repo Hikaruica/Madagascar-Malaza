@@ -14,7 +14,7 @@
 
 **Pour Lou** : la règle de position de la P1 classe en « replat » des fonds de plaine plats (TPI ≤ 0) ; la P2 les écarte des hauteurs (`outils_p2.masque_hauteurs`). Les 6 sites sur replat ne sont pas concernés (TPI de +2,3 à +4,6 m). La P2 n'a **pas** de résultat qui dépend fortement des rizières de versant (comparaison sites / hasard stable sur 10 réglages) ; mais « rizière vue » et « vallées contrôlées » sous-estiment la rizière de terrasse (limite écrite). Chiffres de la P1 utilisés : `data/sites_inventaire.gpkg` (35 sites), `riziere_rf_optique_systeme.tif`, `MNT_altitude_GLO30_systeme.tif`.
 
-**Reste à faire (Martin)** : rédaction de la P2 et de la P3 à partir des README ; vérifier les 2 références « à vérifier » de la section P3 de `REFERENCES.md` (OWL 2 Profiles, SPARQL 1.1) et l'année de GeoSPARQL 1.1.
+**Rédaction (23/12)** : P2 et P3 rédigées (introduction, données, méthodes, résultats avec figures, discussion, conclusion, références APA 7) dans deux documents Claude de Martin, exportables en Word ou PDF. Les références P3 (OWL 2 Profiles, SPARQL 1.1, GeoSPARQL 1.1 publié le 29/01/2024) sont vérifiées. **Reste (Martin)** : relire les deux textes ; reprendre le titre exact du document de Gadal sur l'original.
 
 ## ▶ REPRENDRE ICI (19/12/2026) – ANALYSE DE LA P1 FINIE (reste : rédaction, rangement)
 **À dire à Claude** : « Fais `git pull`, lis `SUIVI.md` (REPRENDRE ICI) et `BRIEF_AGENTS.md`. »

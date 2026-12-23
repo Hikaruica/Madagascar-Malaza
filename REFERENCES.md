@@ -32,6 +32,7 @@ Le contrôle confirme que la référence existe ; il ne dit pas si elle soutient
 - ✓ European Space Agency. (2022). *Copernicus DEM* [Jeu de données, GLO-30, version 2024 utilisée]. https://doi.org/10.5270/ESA-c5d3d65
 - **À vérifier** – European Space Agency. (s. d.). *Copernicus Sentinel-2 MSI Level-2A* et *Sentinel-1 GRD* [Jeux de données, 2022-2025, via Google Earth Engine].
 - **À vérifier** – Esri. (2025). *World Imagery* [Image Vantor/Maxar WorldView-3 du 24/05/2025] et *World Imagery Wayback* [version du 15/03/2017]. https://livingatlas.arcgis.com/wayback/
+- OpenStreetMap contributors. (2025). *OpenStreetMap* [Jeu de données, extrait de la zone d'étude fait en P1]. https://www.openstreetmap.org (cité en P2)
 - **À vérifier** – Planet Team. (2017). *Planet application program interface: In space for life on Earth*. Planet (mosaïques NICFI).
 
 ## Méthodes
@@ -58,7 +59,7 @@ Le contrôle confirme que la référence existe ; il ne dit pas si elle soutient
 - Tobler (1993) : voir « Méthodes » (vérifié) ; Weiss (2001) : toujours à vérifier. Vita-Finzi et al. (1970), méthode du *site catchment* : voir « Télédétection archéologique » (6 auteurs : appel « Vita-Finzi et al., 1970 »).
 
 ## P3 – Ontologie (Martin)
-- ✓ Open Geospatial Consortium. (2024). *OGC GeoSPARQL – A geographic query language for RDF data* (Version 1.1, OGC 22-047r1; N. J. Car, T. Homburg, M. Perry et al., Eds.). https://docs.ogc.org/is/22-047r1/22-047r1.html (**année de publication à vérifier** : soumis le 20/04/2023)
-- **À vérifier** – W3C OWL Working Group. (2012). *OWL 2 Web Ontology Language: Profiles (Second Edition)*. W3C Recommendation. https://www.w3.org/TR/owl2-profiles/ (profil OWL 2 RL, utilisé par le raisonneur `owlrl`)
-- **À vérifier** – Harris, S., & Seaborne, A. (Eds.). (2013). *SPARQL 1.1 Query Language*. W3C Recommendation. https://www.w3.org/TR/sparql11-query/
+- ✓ Car, N. J., Homburg, T., Perry, M., Knibbe, F., Cox, S. J. D., Abhayaratna, J., Bonduel, M., Cripps, P. J., & Janowicz, K. (Eds.). (2024). *OGC GeoSPARQL – A geographic query language for RDF data* (Version 1.1, OGC 22-047r1). Open Geospatial Consortium. https://docs.ogc.org/is/22-047r1/22-047r1.html (soumis le 20/04/2023, publié le 29/01/2024 ; vérifié le 23/12/2026)
+- ✓ Motik, B., Cuenca Grau, B., Horrocks, I., Wu, Z., Fokoue, A., & Lutz, C. (Eds.). (2012, 11 décembre). *OWL 2 Web Ontology Language: Profiles (Second Edition)*. W3C Recommendation. https://www.w3.org/TR/2012/REC-owl2-profiles-20121211/ (profil OWL 2 RL, utilisé par le raisonneur `owlrl` ; vérifié le 23/12/2026)
+- ✓ Harris, S., & Seaborne, A. (Eds.). (2013, 21 mars). *SPARQL 1.1 Query Language*. W3C Recommendation. https://www.w3.org/TR/2013/REC-sparql11-query-20130321/ (vérifié le 23/12/2026)
 - Logiciels : `rdflib` (graphe et SPARQL), `owlrl` (raisonneur OWL 2 RL), `pysheds` (comblement des cuvettes, directions D8), `scikit-image` (temps de marche), `scikit-learn` (DBSCAN), Graphviz (schéma).
